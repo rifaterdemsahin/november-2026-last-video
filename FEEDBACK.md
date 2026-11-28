@@ -82,3 +82,13 @@ Use **https://november-2026-last-video.fly.dev/review.html** (now on v3).
 | Request | Change |
 |---|---|
 | After the hook, a friendly section introducing who I am: Rifat Erdem Sahin, at IBM, UK-based, helping people build and fix AI systems to adapt to the new economy | New scene **s02i** (after s02): white intro card, RES monogram (drop `assets/me.jpg` to use a photo), "Hi, I'm Rifat 👋" with a waving hand, chips for UK · IBM · build & fix AI systems, mission line, "views are my own". Voiced with George (1 paid call); music act A regenerated for the longer act (1 paid call) |
+
+
+## Round 5 (2026-11-28) → draft-v6
+
+| Request | Change |
+|---|---|
+| Retry Lovable with the Cloudflare browser token (Key Vault) | Works: Cloudflare Browser Rendering gets the real lovable.dev. 10 typing frames + full-page shot → eased 30 fps scroll to "Millions count on Lovable" (`scripts/record_broll_cf.py`) |
+| Image-search + zoom fallback; document strategies | `scripts/kenburns.py` + MASTER_SPEC §10b B-roll ladder (5 rungs, licence rules) |
+| Keys in Key Vault, documented without exposing | MASTER_SPEC §1.4 (vault name, secret names, fetch command) |
+| Upload to YouTube (rifaterdemsahin channel) | `scripts/publish_youtube.py` (private, channel guard) + `youtube_auth.py` (token in Key Vault); MASTER_SPEC §9b |

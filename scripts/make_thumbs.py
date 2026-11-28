@@ -6,7 +6,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(root / "scripts"))
 
 if "--paid" not in sys.argv and "--remix" not in sys.argv:
-    sys.exit("This step spends fal.ai credits. Pass --paid after the spend gate (MASTER_SPEC §1.1).")
+    sys.exit("This step spends fal.ai credits. Pass --paid after the spend gate (MASTER_SPEC §1.2).")
 from fal_client import run, download, first_url
 P = {
  "a": "photoreal close-up of a US one hundred dollar bill torn into two uneven halves, the left smaller half lit with warm burnt-orange light, the right half in cool dark shadow, dramatic studio lighting, dark navy background, high contrast, empty space at the top and right for a headline, 16:9, no added text",

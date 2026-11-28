@@ -1,6 +1,6 @@
 # 🎙️ FINAL SCRIPT: The New Rules of the AI Economy
 
-**Version:** draft-v5 · **Runtime:** 05:31.7 · **Scenes:** 18 · **Narration:** 811 words · **Voice:** elevenlabs · George · see [TODO.md](TODO.md)
+**Version:** draft-v6 · **Runtime:** 05:31.7 · **Scenes:** 18 · **Narration:** 811 words · **Voice:** elevenlabs · George · see [TODO.md](TODO.md)
 
 **Based on:** a Turkish-language talk, rewritten for English viewers (v2: retention edit + round-1 feedback). Style and process: [MASTER_SPEC.md](MASTER_SPEC.md) · figures to verify: [SPEC.md §5](SPEC.md).
 
@@ -172,7 +172,7 @@ And if you want to train as a delivery pilot, join our Delivery Pilot community 
 
 **On screen:** BUILDING IS NEARLY FREE · *The product is cheap. The customer is expensive.*
 
-**Visual:** B-roll slot: Lovable screen recording (placeholder frame); counters 1.2M projects/week, apps 2×, downloads +2%.
+**Visual:** Screen recording of lovable.dev via Cloudflare Browser Rendering: prompt typed (never submitted), scroll to the showcase, then 'Millions count on Lovable: 1 Million+ new projects every week'; counters 1.2M projects/week, apps 2×, downloads +2%.
 
 **Narrator:** Because building is nearly free now. Lovable sees over a million new projects every week. App launches doubled. Downloads grew two percent. The product is cheap. The customer is expensive.
 

@@ -14,7 +14,7 @@ sys.path.insert(0, str(root / "scripts"))
 args = sys.argv[1:]
 engine = args[args.index("--engine") + 1] if "--engine" in args else "kokoro"
 if engine != "kokoro" and "--paid" not in args:
-    sys.exit("Paid engine requested without --paid. Phase 1 uses Kokoro; pass --paid after the spend gate (MASTER_SPEC §1.1).")
+    sys.exit("Paid engine requested without --paid. Phase 1 uses Kokoro; pass --paid after the spend gate (MASTER_SPEC §1.2).")
 only = args[args.index("--only") + 1] if "--only" in args else None
 VOICE = {"elevenlabs": "George", "kokoro": "bm_george"}[engine]
 

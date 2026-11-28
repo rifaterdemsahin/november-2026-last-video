@@ -18,7 +18,7 @@ Status after **draft-v3** (2026-11-28). Done items are listed so the gap is clea
 |---|---|---|---|
 | 1 | **Fact-check every number** | It's a numbers video; one wrong figure costs credibility. On-screen VERIFY lines were removed, so this is the only safeguard | Go through `SPEC.md §5`, replace the `[ADD VERIFIED SOURCES]` block in the description (`/thumbnails.html`) |
 | 2 | **Rights to the source** | The structure and examples come from a third-party Turkish video, and the on-screen credit was removed | Get the creator's OK, or credit them in the description |
-| 3 | **Lovable screen recording (s13, ~3:53)** | lovable.dev blocks automated browsers with a Cloudflare check, so this one needs you. Base44 (s14) is done ✅ | Follow `docs/SCREEN_RECORDING.md` Option B (⌘⇧5, ~15 s), send me the file path |
+| 3 | ~~Lovable screen recording~~ ✅ done in v6 via Cloudflare Browser Rendering | | |
 | 4 | **Skool + Eventbrite links** | The CTA and description point to them | Paste them into the description's `[ADD LINK]` lines |
 | 5 | **Pick the thumbnail and title** | Packaging drives click-through | Recommended: thumbnail **A** + title "The 4 New Rules of the AI Economy"; A/B test with B |
 | 6 | **Personal story (10 s) in Rule 2** | The one thing an AI-made channel can't copy | Record one Delivery Pilot / onboarding anecdote → insert after scene 09 |

@@ -1,0 +1,13 @@
+{
+ "source": "https://lovable.dev/",
+ "method": "Cloudflare Browser Rendering REST (self-identified Cloudflare service): 10 progressive viewport screenshots + 1 full-page screenshot, composed to 30 fps with ffmpeg (eased scroll)",
+ "prompt_typed_not_submitted": "Build a disposable-camera app for weddings: guests snap photos, the couple sees them the next morning",
+ "cookie_banner": "Reject all",
+ "scroll_stops_y": [
+  1080,
+  3750
+ ],
+ "seconds": 15.0,
+ "api_calls": 13,
+ "recorded_at": "2026-11-28T16:12:53"
+}

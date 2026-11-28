@@ -69,13 +69,34 @@ Every paid script **refuses to run without `--paid`**, and every fal call is app
 | 11 | Re-compose | `python3 scripts/build_composition.py` (word cues now **exact**) | 0 | timings follow the new voice |
 | 12 | Music + SFX | `python3 scripts/make_audio.py --paid` (after VO changes, only `--remix`, which is free) | 4 music cues + 8 SFX, cached | `assets/music.mp3`, `assets/sfx/*.wav` |
 | 13 | Hero media | `python3 scripts/make_media.py --paid` (`--only sNN`) | 1 still + 1 image-to-video clip per hero scene | `assets/media/sNN.mp4` |
-| 13b | Screen-recorded B-roll (**free**, can run in Phase 1) | `~/.local/pipx/venvs/playwright/bin/python -I scripts/record_broll.py <shot>` (see `docs/SCREEN_RECORDING.md`) | 0 | `assets/media/sNN.mp4` + `.recording.json` |
+| 13b | Real B-roll (**free**, can run in Phase 1): ladder in §10b | `record_broll.py` → `record_broll_cf.py` → creator ⌘⇧5 → `kenburns.py` | 0 fal (rung 2 uses Cloudflare Browser Rendering) | `assets/media/sNN.mp4` + `.recording.json` |
 | 14 | Thumbnails | `python3 scripts/make_thumbs.py --paid` → `/thumbnails.html` → headless-Chrome export | 3 stills | `renders/thumb-*.png` |
 | 15 | Captions | `python3 scripts/make_captions.py` (free; uses the word timings) | 0 | `captions/en.srt` |
 | 16 | Render, ship, review | as steps 6–9, **one** review round on the polish (levels, music, media) | 0 | `draft-vN.mp4` |
 | 17 | Delivery | `npx hyperframes render -q delivery -o renders/final.mp4` | 0 | publishable MP4 |
 
 **Re-spend rules in Phase 2:** a wording change re-voices only the changed scenes (`--only`), then `make_audio.py --remix` (free). A layout change is free. A new hero clip costs one still plus one clip. Never regenerate cached SFX or music (`--force`) unless the creator asks.
+
+### 1.4 Where the keys are
+
+All API keys live in the creator's **Azure Key Vault `dp-kv-deliverypilot`** (resource group `deliverypilot-rg`). Access needs the creator's Azure sign-in (`az login`), so the name alone exposes nothing. Load keys **into a session-only env file** (scratchpad, `umask 077`) and never into git, docs, memory or chat:
+
+```bash
+az keyvault secret show --vault-name dp-kv-deliverypilot --name <SECRET-NAME> --query value -o tsv
+```
+
+| Purpose | Secret name(s) | Env var used by scripts |
+|---|---|---|
+| fal.ai (voice, music, SFX, media, thumbnails) | `FAL-AI-KEY` (also `fal-key`) | `FAL_KEY` |
+| Cloudflare Browser Rendering (B-roll rung 2) | `CLOUDFLARE-BROWSER-TOKEN` + `cloudflare-account-id` | `CF_BROWSER_TOKEN`, `CF_ACCOUNT_ID` |
+| YouTube OAuth desktop client (used to mint channel tokens) | `youtube-client-secret` (JSON, `installed` client) | read directly by `scripts/youtube_auth.py` |
+| YouTube upload token, **rifaterdemsahin** channel | `youtube-token-rifaterdemsahin` (JSON: client_id, client_secret, refresh_token) | read directly by `scripts/publish_youtube.py` |
+| YouTube upload token, *Pexabo LTD Admin* channel (**not** this channel) | `youtube-token` | (other projects) |
+| YouTube Data API key (read-only public data, e.g. stats) | `YOUTUBE-API-KEY` | |
+
+Note: the generic `google-oauth-*` set is **Gmail-only** (no YouTube scope). One Google login (info@pexabo.com) manages several brand channels, and **every channel needs its own token**. Name new ones `youtube-token-<channel>`.
+
+Before every commit, scan for leaked keys: `grep -rIl "<key prefix>" . --exclude-dir=.git` must return nothing.
 
 > **Rule: always commit, push and deploy after every change, in both phases.** No local-only states.
 
@@ -343,6 +364,21 @@ S.append(dict(
 
 ---
 
+## 9b. Publishing to YouTube (private first)
+
+Ported from `live-overlay-video/scripts/publish.py`; tokens come from the Key Vault (§1.4) and are never printed or saved to disk.
+
+| Step | Command | Notes |
+|---|---|---|
+| Metadata | `python3 scripts/make_youtube_meta.py` | `youtube.json`: title, description with **chapters from `scenes.json`**, intro and "views are my own", CTA link, AI disclosure, tags |
+| One-time auth (**creator** clicks consent) | `uv run --with google-auth-oauthlib python3 scripts/youtube_auth.py` | uses the Key Vault client `youtube-client-secret`; consent page → info@pexabo.com → the **rifaterdemsahin** brand channel; stored in the Key Vault as `youtube-token-rifaterdemsahin` **only if the channel title matches**. Done once per channel; future projects reuse it |
+| Check (read-only) | `python3 -I scripts/publish_youtube.py check` | prints which channel the token belongs to; mismatch = exit 1 |
+| Dry run | `python3 -I scripts/publish_youtube.py upload` | prints exactly what would be sent |
+| Upload | `python3 -I scripts/publish_youtube.py upload --go` | **always PRIVATE**, plus `containsSyntheticMedia: true`; thumbnail A and `captions/en.srt` best-effort; logged in `perf/youtube_uploads.jsonl` |
+| Go public (**creator**) | YouTube Studio | after the sources and links in the description are final; the creator flips visibility |
+
+Channel guard: the uploader **refuses** any channel whose title doesn't contain `YT_EXPECT_CHANNEL` (default `rifaterdemsahin`). For another channel in a future project, set `YT_EXPECT_CHANNEL` and `YT_TOKEN_SECRET=youtube-token-<channel>`, and run `youtube_auth.py` once for it. All YouTube credentials live in the Key Vault (§1.4); nothing goes in `~/.config` or the repo.
+
 ## 10. Review loop
 
 1. Reviewer opens `/review.html`, plays the MP4, presses **N** at a moment, picks a type (visual / voice / script / timing / fact / other) and a priority (must / should / nice), writes the note, then **⌘+Enter**.
@@ -356,16 +392,27 @@ S.append(dict(
 
 ---
 
-## 10b. Screen recordings
+## 10b. Real footage: the B-roll strategy ladder
 
-Real product footage comes from `scripts/record_broll.py` (Playwright + system Chrome headless, DevTools screencast → ffmpeg). Full method: `docs/SCREEN_RECORDING.md`. Rules:
-- **Public pages only:** never sign up, log in or enter credentials. A prompt may be typed but is **never submitted**.
-- **Cookie banners:** the privacy-preserving choice.
-- **Bot check or CAPTCHA:** stop, and hand the shot to the creator (manual ⌘⇧5 recording, Option B). Never work around it.
-- **Cosmetic hiding** (e.g. a time-limited promo bar) is allowed only for small, non-content elements, and is recorded in `<scene>.recording.json`.
-- Logged-in content (social feeds, dashboards) is always the creator's recording.
+Every `.broll` slot gets **real** footage of the real product. Work down the ladder and stop at the first rung that works; record the method in `assets/media/<scene>.recording.json`.
 
-## 11. Banned in this style
+| Rung | Method | When | Tool |
+|---|---|---|---|
+| 1 | **Local headless Chrome** recording (DevTools screencast → ffmpeg 30 fps) | public site that lets automated browsers in (e.g. base44.com) | `scripts/record_broll.py <shot>` |
+| 2 | **Cloudflare Browser Rendering**: a self-identified Cloudflare service; progressive screenshots for typing + one full-page shot, composed into eased scrolls | the site challenges local headless browsers but serves Cloudflare's service (e.g. lovable.dev) | `scripts/record_broll_cf.py <shot>` (needs the Cloudflare keys, §1.4) |
+| 3 | **Creator recording**: ⌘⇧5 in the creator's own Chrome, optionally logged in | logged-in views (your own project, social posts) or rungs 1–2 both blocked | `docs/SCREEN_RECORDING.md` Option B → I convert it |
+| 4 | **Stills + Ken Burns**: images found via Google / Bing Images, official press kits, Wikimedia, Unsplash / Pexels, animated with slow zoom/pan and crossfades | nothing above works, or a still tells it better | `scripts/kenburns.py <scene> img1 img2 … --seconds N` |
+| 5 | Keep the **labelled placeholder** | last resort; never fake a UI | `.broll` |
+
+Rules on every rung:
+- **Public pages only** for automated rungs: never sign up, log in or enter credentials. A prompt may be typed but is **never submitted**.
+- **Cookie banners:** the privacy-preserving choice (reject / necessary only).
+- **Bot checks:** never click, solve or evade a challenge. If a site challenges a rung, move down the ladder. Rung 2 is acceptable because Cloudflare's service identifies itself and the site chooses whether to serve it.
+- **Cosmetic hiding** (a time-limited promo bar) only for small non-content elements, recorded in provenance (`hide_text`).
+- **Rung 4 images need clearance:** image search finds pictures, it doesn't license them. Prefer the company's press kit, your own screenshots, Creative Commons (Bing: *License* filter; Google: *Tools → Usage rights*), Unsplash or Pexels; otherwise use only under UK fair dealing for criticism/review with on-screen or description credit. Log each image's URL and licence in `assets/media/<scene>.sources.json`.
+- The generator drops a scene's `.broll` placeholder automatically once `assets/media/<scene>.mp4` exists.
+
+## 11. Banned in this style## 11. Banned in this style
 
 neon, glow, lens flares, particles · purple/blue gradients, glass cards · everything appearing at once · text that moves while it's read · KPI grids of decorative numbers · logos docked in corners · profanity · `VERIFY`/source lower-thirds on screen (keep sources in SPEC + description) · a finished diagram dropped on screen in one go (build it as the voice names each part).
 
@@ -384,9 +431,12 @@ neon, glow, lens flares, particles · purple/blue gradients, glass cards · ever
 
 **💳 Gate (§1.2):** explicit go-ahead, a budget, a `FAL_KEY`
 
+**Reusable across projects (once per machine / account):** Azure CLI signed in (`az login`) for the Key Vault (§1.4); Playwright pipx venv and Kokoro venv (§1 tooling); YouTube channel tokens in the Key Vault (§9b).
+
 **Phase 2 · paid**
 - [ ] `make_vo.py --engine elevenlabs --paid` → build (exact word cues)
 - [ ] `make_audio.py --paid` → `make_media.py --paid` → `make_thumbs.py --paid` → `make_captions.py`
 - [ ] Wire hero media (`media={...}` in `scenes.py`) → QA gate → render → ship
 - [ ] One polish review → fix → `render -q delivery`
-- [ ] Reconcile spend from `perf/fal_calls.jsonl`; fill in the description links and sources; mark AI content on upload
+- [ ] Reconcile spend from `perf/fal_calls.jsonl`
+- [ ] `make_youtube_meta.py` → `publish_youtube.py check` → dry run → `upload --go` (**private**); creator fills sources and links, then makes it public in Studio

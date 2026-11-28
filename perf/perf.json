@@ -59,6 +59,12 @@
  ],
  "historical": [
   {
+   "step": "Render draft-v6 (5:32, + Lovable via Cloudflare Browser Rendering)",
+   "seconds": 289,
+   "media_seconds": 331.7,
+   "note": ""
+  },
+  {
    "step": "Render draft-v5 (5:32, + creator intro)",
    "seconds": 289,
    "media_seconds": 331.7,

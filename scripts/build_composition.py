@@ -3,7 +3,7 @@
 Each scene's reveals are cued as a fraction of its voiceover length (draft v1: no word-level timing yet).
 Re-run after regenerating the voiceover:  python3 scripts/make_vo.py && python3 scripts/build_composition.py
 """
-import json, pathlib
+import json, pathlib, re
 
 root = pathlib.Path(__file__).resolve().parent.parent
 vo = {s["id"]: s for s in json.load(open(root / "scripts/vo.json"))}
@@ -69,6 +69,9 @@ def cue_time(sid, c):
     return round(VO_LEAD + float(c) * N[sid], 2)
 
 # ---------------------------------------------------------------- html
+for _s in S:   # real footage replaces its labelled placeholder
+    if _s.get("media") and (root / f"assets/media/{_s['id']}.mp4").exists():
+        _s["html"] = re.sub(r'<div class="broll[^"]*"[^>]*>.*?</div>\n?', "", _s["html"], flags=re.S)
 sections, audios = [], []
 for i, s in enumerate(S):
     sid = s["id"]

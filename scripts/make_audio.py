@@ -13,7 +13,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(root / "scripts"))
 
 if "--paid" not in sys.argv and "--remix" not in sys.argv:
-    sys.exit("This step spends fal.ai credits. Pass --paid after the spend gate (MASTER_SPEC §1.1).")
+    sys.exit("This step spends fal.ai credits. Pass --paid after the spend gate (MASTER_SPEC §1.2).")
 args = sys.argv[1:]
 force, remix = "--force" in args, "--remix" in args
 

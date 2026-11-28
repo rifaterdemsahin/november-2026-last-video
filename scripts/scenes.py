@@ -212,7 +212,7 @@ S.append(dict(id="s12", dark=False, rule=3, kick="WHAT THE CUSTOMER PAYS FOR", h
             (".l3", "riseX", 0.56, None), (".l4", "riseX", 0.68, None), (".g9", "rise", 0.8, None)]))
 
 # 13 ── Lovable ─────────────────────────────────────────────────────────────
-S.append(dict(id="s13", dark=False, rule=3, kick="BUILDING IS NEARLY FREE", html="""
+S.append(dict(id="s13", dark=False, rule=3, kick="BUILDING IS NEARLY FREE", media={"kind": "frame", "fit": "contain", "rect": [96, 380, 900, 506]}, html="""
 <div class="h">The product is cheap. <em>The customer</em> is expensive.</div>
 <div class="broll" style="left:96px;top:380px;width:900px;height:506px"><span>B-ROLL · Lovable screen recording</span></div>
 <div class="card v1" style="left:1060px;top:380px;width:764px;height:150px;padding:28px 40px"><div class="mono gr" style="font-size:28px">NEW PROJECTS / WEEK</div><div class="num" style="font-size:72px;margin-top:6px">1.2M</div></div>
