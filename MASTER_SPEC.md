@@ -377,7 +377,9 @@ Ported from `live-overlay-video/scripts/publish.py`; tokens come from the Key Va
 | Check (read-only) | `python3 -I scripts/publish_youtube.py check` | prints which channel the token belongs to; mismatch = exit 1 |
 | Dry run | `python3 -I scripts/publish_youtube.py upload` | prints exactly what would be sent |
 | Upload | `python3 -I scripts/publish_youtube.py upload --go` | **always PRIVATE**, plus `containsSyntheticMedia: true`; thumbnail A and `captions/en.srt` best-effort; logged in `perf/youtube_uploads.jsonl` |
-| Go public (**creator**) | YouTube Studio | after the sources and links in the description are final; the creator flips visibility |
+| Post-upload metadata | `python3 -I scripts/publish_youtube.py update <id> --go [--thumb renders/ab/thumb-B.jpg]` · `verify <id>` | re-push title, description, tags, status (embeddable, AI disclosure); `verify` shows processing, thumbnail, captions |
+| A/B kit | `renders/ab/thumb-{A,B,C}.jpg` (1280×720 JPG, under 2 MB) + [`docs/AB_TEST.md`](docs/AB_TEST.md) | three thumbnail angles (number · identity · emotion) + three titles; Test & Compare is started **in Studio** (no API) |
+| Go public (**creator**) | YouTube Studio | after the sources and links in the description are final, "Altered or synthetic content: Yes" is set and the A/B test is started; the creator flips visibility |
 
 Channel guard: the uploader **refuses** any channel whose title doesn't contain `YT_EXPECT_CHANNEL` (default `rifaterdemsahin`). For another channel in a future project, set `YT_EXPECT_CHANNEL` and `YT_TOKEN_SECRET=youtube-token-<channel>`, and run `youtube_auth.py` once for it. All YouTube credentials live in the Key Vault (§1.4); nothing goes in `~/.config` or the repo.
 

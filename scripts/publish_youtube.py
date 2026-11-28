@@ -54,6 +54,39 @@ go = "--go" in sys.argv
 f = sys.argv[sys.argv.index("--file") + 1] if "--file" in sys.argv else sorted(glob.glob(str(root / "renders/draft-v*.mp4")), key=lambda p: int(p.rsplit("-v", 1)[1].split(".")[0]))[-1]
 meta = json.load(open(root / "youtube.json"))
 
+if cmd in ("verify", "update"):
+    vid = sys.argv[2]
+    tok, _ = token(); H = {"Authorization": f"Bearer {tok}"}
+    cid, title = channel(H)
+    if EXPECT not in title.lower().replace(" ", ""):
+        sys.exit(f'REFUSING: token belongs to "{title}"')
+    _, _, v = http("GET", f"https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails&id={vid}", H)
+    it = v["items"][0]; sn, st = it["snippet"], it["status"]
+    if cmd == "update":
+        body = {"id": vid, "snippet": {"title": meta["title"][:100], "description": meta["description"][:5000], "tags": meta["tags"],
+                                       "categoryId": meta["categoryId"], "defaultLanguage": "en", "defaultAudioLanguage": "en"}}
+        print(f"update {vid}: title + description ({len(meta['description'])} chars) + {len(meta['tags'])} tags")
+        if "--go" in sys.argv:
+            http("PUT", "https://www.googleapis.com/youtube/v3/videos?part=snippet", H, data=body); print("  metadata updated")
+            http("PUT", "https://www.googleapis.com/youtube/v3/videos?part=status", H, soft=True,
+                 data={"id": vid, "status": {"privacyStatus": st["privacyStatus"], "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True,
+                                              "embeddable": True, "publicStatsViewable": True, "license": "youtube"}}) and print("  status set: embeddable, AI disclosure requested (confirm in Studio)")
+            if "--thumb" in sys.argv:
+                th = sys.argv[sys.argv.index("--thumb") + 1]
+                http("POST", f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}", {**H, "Content-Type": "image/jpeg" if th.endswith("jpg") else "image/png"},
+                     data=open(root / th, "rb").read(), soft=True); print("  thumbnail set:", th)
+            _, _, v = http("GET", f"https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails&id={vid}", H)
+            it = v["items"][0]; sn, st = it["snippet"], it["status"]
+        else:
+            print("  dry run (add --go)")
+    _, _, caps = http("GET", f"https://www.googleapis.com/youtube/v3/captions?part=snippet&videoId={vid}", H, soft=True)
+    thumbs = sn.get("thumbnails", {})
+    print(json.dumps({"title": sn["title"], "privacy": st["privacyStatus"], "upload": st.get("uploadStatus"), "duration": it["contentDetails"]["duration"],
+                      "tags": len(sn.get("tags", [])), "description_chars": len(sn.get("description", "")), "synthetic": st.get("containsSyntheticMedia"),
+                      "thumbnail": (thumbs.get("maxres") or thumbs.get("high") or {}).get("url"),
+                      "captions": [c["snippet"]["language"] + ":" + c["snippet"].get("status", "") for c in (caps or {}).get("items", [])] if isinstance(caps, dict) else caps}, indent=1))
+    sys.exit(0)
+
 if cmd == "check":
     tok, scope = token(); cid, title = channel({"Authorization": f"Bearer {tok}"})
     ok = EXPECT in title.lower().replace(" ", "")
@@ -74,7 +107,7 @@ if EXPECT not in title.lower().replace(" ", ""):
 print(f"channel verified: {title} ({cid})")
 body = {"snippet": {"title": meta["title"][:100], "description": meta["description"][:5000], "tags": meta["tags"], "categoryId": meta["categoryId"],
                     "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-        "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+        "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True, "publicStatsViewable": True}}
 _, hd, _ = http("POST", "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                 {**H, "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)}, data=body)
 loc = hd.get("Location") or hd.get("location")

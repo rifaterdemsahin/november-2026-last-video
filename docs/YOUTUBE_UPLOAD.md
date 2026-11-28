@@ -53,6 +53,10 @@ Why it's needed: one Google login manages several brand channels, and a token is
 
 The dry run (`upload` without `--go`) prints exactly this payload and sends nothing.
 
+## After the upload: metadata and A/B test
+
+`publish_youtube.py update <id> --go` re-pushes metadata; `verify <id>` shows the live state. Thumbnail and title A/B kit and Studio steps: **[docs/AB_TEST.md](AB_TEST.md)**.
+
 ## Before you flip it to public (in YouTube Studio)
 
 - [ ] Replace "📚 Sources: being verified…" with the checked sources (`SPEC.md §5`).
