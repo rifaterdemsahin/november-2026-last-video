@@ -22,6 +22,7 @@ An English explainer adapted from a Turkish-language video ([source](https://www
 |---|---|
 | `MASTER_SPEC.md` | 🧭 Reusable recipe for this video style: pipeline, design system, components, script rules, QA, deploy, review loop |
 | `SPEC.md` | 📐 Pipeline, look, structure, translation rules, sources to verify |
+| `FINAL_SCRIPT.md` | 🎙️ Final English script: read-through + scene-by-scene narration, on-screen text, timecodes (`scripts/make_final_script.py`) |
 | `SCRIPT.en.md` | 🇬🇧 English script per scene (generated from `scripts/vo.json`) |
 | `FEEDBACK.md` | 📝 Feedback rounds and known gaps |
 | `transcripts/` | 🇹🇷 Whisper Turkish transcript (`.txt .srt .vtt .json .tsv`); the mp3 is not committed |
