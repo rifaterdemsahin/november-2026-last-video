@@ -39,6 +39,13 @@
   pre{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;white-space:pre-wrap;font:500 14px/1.6 'JetBrains Mono',monospace;color:#d6e2e8}
   .btn{background:var(--teal);color:#06101c;border:none;border-radius:8px;padding:8px 14px;font:700 13px 'JetBrains Mono',monospace;cursor:pointer;margin-bottom:10px}
   .note{color:var(--muted);font-size:14px}
+  .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap}
+  .row .label{margin:0}
+  .acts{display:flex;gap:8px}
+  .acts a{font:700 13px 'JetBrains Mono',monospace;text-decoration:none;padding:8px 14px;border-radius:8px}
+  .acts .dl{background:var(--teal);color:#06101c}
+  .acts .op{color:var(--ink);border:1px solid rgba(255,255,255,.2)}
+  .acts a:hover{filter:brightness(1.15)}
   body.export header,body.export main>*:not(#exportTarget){display:none}
 </style>
 </head>
@@ -46,13 +53,13 @@
 <header><b>🖼️ Thumbnails · Titles · Description</b><span><a href="/">▶️ Player</a><a href="/review.html">📝 Review</a></span></header>
 <main>
   <h2>Thumbnails (1280×720)</h2>
-  <p class="note">Backgrounds generated with fal.ai (Nano Banana, no text in the image); headlines are live HTML so they stay crisp. PNG exports: <a style="color:#0bb5a4" href="/renders/thumb-a.png">A</a> · <a style="color:#0bb5a4" href="/renders/thumb-b.png">B</a> · <a style="color:#0bb5a4" href="/renders/thumb-c.png">C</a></p>
+  <p class="note">Backgrounds generated with fal.ai (Nano Banana, no text in the image); headlines are live HTML so they stay crisp. PNG exports: <a style="color:#0bb5a4" href="/renders/thumb-a.png" target="_blank" rel="noopener">A</a> · <a style="color:#0bb5a4" href="/renders/thumb-b.png" target="_blank" rel="noopener">B</a> · <a style="color:#0bb5a4" href="/renders/thumb-c.png" target="_blank" rel="noopener">C</a></p>
   <div class="grid">
-    <div><div class="label">A · THE SPLIT (recommended: number-led, curiosity)</div>
+    <div><div class="row"><div class="label">A · THE SPLIT (recommended: number-led, curiosity)</div><div class="acts"><a class="dl" href="/renders/thumb-a.png" download="thumbnail-A.png">⬇️ Download PNG</a><a class="op" href="/renders/thumb-a.png" target="_blank" rel="noopener">↗ Open</a></div></div>
       <div class="wrap"><div class="thumb t-a" id="ta"><div class="shade"></div><div class="big">$65 → <span class="o">$53</span></div><div class="tag">4 NEW RULES</div></div></div></div>
-    <div><div class="label">B · THE PILOT (identity, Delivery Pilot brand)</div>
+    <div><div class="row"><div class="label">B · THE PILOT (identity, Delivery Pilot brand)</div><div class="acts"><a class="dl" href="/renders/thumb-b.png" download="thumbnail-B.png">⬇️ Download PNG</a><a class="op" href="/renders/thumb-b.png" target="_blank" rel="noopener">↗ Open</a></div></div>
       <div class="wrap"><div class="thumb t-b" id="tb"><div class="shade"></div><div class="big">Learn to <span class="t">pilot</span> the AI</div><div class="tag">OR GET LEFT BEHIND</div></div></div></div>
-    <div><div class="label">C · THE UNKNOWN (emotional, rule 4)</div>
+    <div><div class="row"><div class="label">C · THE UNKNOWN (emotional, rule 4)</div><div class="acts"><a class="dl" href="/renders/thumb-c.png" download="thumbnail-C.png">⬇️ Download PNG</a><a class="op" href="/renders/thumb-c.png" target="_blank" rel="noopener">↗ Open</a></div></div>
       <div class="wrap"><div class="thumb t-c" id="tc"><div class="shade"></div><div class="big">The <span class="t">4 new rules</span> of the AI <span class="o">economy</span></div><div class="tag">PILOTS GO WHERE THE MAP ENDS</div></div></div></div>
   </div>
 
