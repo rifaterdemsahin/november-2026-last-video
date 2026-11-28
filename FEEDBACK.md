@@ -65,3 +65,13 @@ Implemented with fal.ai: ElevenLabs voice (George) with word timings, 4-act duck
 ## Draft v3: your notes
 
 Use **https://november-2026-last-video.fly.dev/review.html** (now on v3).
+
+
+## Round 3 (2026-11-28) → draft-v4
+
+| Request | Change |
+|---|---|
+| Screen recording for the Lovable scene (3:53) | Blocked by Cloudflare bot verification → handed to you (docs/SCREEN_RECORDING.md, Option B). Placeholder kept |
+| Same technique for the Base44 scene (4:11) | Recorded automatically: base44.com, prompt typed (not submitted), scroll to apps built with Base44; promo bar hidden |
+| Last scene: focus on the CTA, centre the Skool part | New s17: centred "Delivery Pilot on Skool" end card; s16 is now a centred recap + "tell me in the comments" |
+| Update the master spec | Screen-recording rules (§10b), media modes, CTA end card, recap/CTA split |

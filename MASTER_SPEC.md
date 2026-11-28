@@ -69,6 +69,7 @@ Every paid script **refuses to run without `--paid`**, and every fal call is app
 | 11 | Re-compose | `python3 scripts/build_composition.py` (word cues now **exact**) | 0 | timings follow the new voice |
 | 12 | Music + SFX | `python3 scripts/make_audio.py --paid` (after VO changes, only `--remix`, which is free) | 4 music cues + 8 SFX, cached | `assets/music.mp3`, `assets/sfx/*.wav` |
 | 13 | Hero media | `python3 scripts/make_media.py --paid` (`--only sNN`) | 1 still + 1 image-to-video clip per hero scene | `assets/media/sNN.mp4` |
+| 13b | Screen-recorded B-roll (**free**, can run in Phase 1) | `~/.local/pipx/venvs/playwright/bin/python -I scripts/record_broll.py <shot>` (see `docs/SCREEN_RECORDING.md`) | 0 | `assets/media/sNN.mp4` + `.recording.json` |
 | 14 | Thumbnails | `python3 scripts/make_thumbs.py --paid` → `/thumbnails.html` → headless-Chrome export | 3 stills | `renders/thumb-*.png` |
 | 15 | Captions | `python3 scripts/make_captions.py` (free; uses the word timings) | 0 | `captions/en.srt` |
 | 16 | Render, ship, review | as steps 6–9, **one** review round on the polish (levels, music, media) | 0 | `draft-vN.mp4` |
@@ -186,6 +187,9 @@ Headline emphasis: `<em>` = orange word, `<strong>` = teal word. One emphasised 
 | **Emoji / icon rider** | `.emo` or `.plane` + `ride` cue on an SVG path id | a character travelling along a line (rich 🤑 vs poor 😟, a plane on a route) |
 | **Old vs new price** | `.cmp.old` (struck through) + `.receipt` | pricing-model shift |
 | **B-roll slot** | `.broll` (dashed, labelled) | a real screen recording to capture: never fake a real product UI or a real person's post |
+| **Hero / B-roll media** | `media={"kind": "bg"}` · `{"kind": "frame", "rect": [x,y,w,h]}` · `{"kind": "frame", "fit": "contain", "rect": …}` on the scene | `bg`: full-bleed behind a dark scene (scene background transparent). `frame`: a window onto full-frame footage. `frame` + `contain`: a whole screen recording shrunk into a 16:9 rect. The generator puts media at the root (never inside a timed scene) and adds a last-frame hold |
+| **CTA end card** | `.cta` (centred card: kicker, `.cta-title`, `.cta-sub`, `.cta-pill`s, `.cta-link`) + plane on a route | the final scene: one centred call to action, nothing else competing |
+| **Centred recap** | `.h.center` + `.rules.center` | the rules recap and the comment question, before the CTA |
 | **Star field** | `stars(seed, n, w, h)` (deterministic) | the unknown / scale / ambition |
 | **CTA card** | `.skool` | community invite in the final scene |
 
@@ -218,7 +222,8 @@ Allowed **as characters** (riders on a chart, a 🎓 in a CTA) when they carry m
     - **Signpost every rule** as its section starts ("Rule two: …").
     - **A pattern interrupt** every ~60 s or after 3+ data scenes ("Too many numbers? Remember one.").
     - **An open loop** at the end of a section that bridges into the next rule.
-    - **Last scene:** recap the rules → ask "which rule is yours this year?" → community CTA (Delivery Pilot on Skool; students free at Eventbrite meetups + Skool).
+    - **Second-last scene:** centred recap of the rules → "Which rule is yours this year? Tell me in the comments."
+    - **Last scene:** a dedicated, **centred CTA end card**: Delivery Pilot on Skool, free for students (Eventbrite meetups + Skool community), "link in the description", "see you in the cockpit". The CTA gets its own scene and voice line; never share it with the recap.
 11. **Credit the source** in the description (the creator prefers no on-screen credit). If the source is a third party, confirm the rights or frame the piece as commentary before publishing.
 
 ### `scripts/vo.json` format
@@ -348,6 +353,15 @@ S.append(dict(
 5. A larger rewrite (a retention brief) → keep the previous `vo.json` as `scripts/vo.vN.json` and log the brief and each note → change in `FEEDBACK.md`.
 
 ---
+
+## 10b. Screen recordings
+
+Real product footage comes from `scripts/record_broll.py` (Playwright + system Chrome headless, DevTools screencast → ffmpeg). Full method: `docs/SCREEN_RECORDING.md`. Rules:
+- **Public pages only:** never sign up, log in or enter credentials. A prompt may be typed but is **never submitted**.
+- **Cookie banners:** the privacy-preserving choice.
+- **Bot check or CAPTCHA:** stop, and hand the shot to the creator (manual ⌘⇧5 recording, Option B). Never work around it.
+- **Cosmetic hiding** (e.g. a time-limited promo bar) is allowed only for small, non-content elements, and is recorded in `<scene>.recording.json`.
+- Logged-in content (social feeds, dashboards) is always the creator's recording.
 
 ## 11. Banned in this style
 

@@ -1,0 +1,9 @@
+{
+ "source": "https://base44.com/",
+ "method": "Playwright (Python) + system Chrome headless 1920x1080; DevTools screencast frames \u2192 ffmpeg 30 fps",
+ "frames_captured": 219,
+ "prompt_typed_not_submitted": "A simple app where my team logs customer requests and votes on what to build next",
+ "cookie_banner_declined": true,
+ "hidden_element": "Black Friday",
+ "recorded_at": "2026-11-28T14:59:21"
+}

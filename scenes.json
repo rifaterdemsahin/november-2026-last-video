@@ -1,5 +1,5 @@
 {
- "total": 313.75,
+ "total": 314.32,
  "scenes": [
   {
    "id": "s01",
@@ -79,7 +79,12 @@
   {
    "id": "s16",
    "start": 285.27,
-   "label": "16 \u00b7 The four rules + join Delivery Pilot"
+   "label": "16 \u00b7 The four rules: which is yours?"
+  },
+  {
+   "id": "s17",
+   "start": 299.71,
+   "label": "17 \u00b7 CTA: join Delivery Pilot on Skool"
   }
  ]
 }

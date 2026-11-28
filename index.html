@@ -127,10 +127,21 @@ svg{overflow:visible}
 .media,.mediahold{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;background-size:cover;background-position:center}
 #s09.scene,#s15.scene{background-color:transparent}
 
+/* v4: centred recap + CTA end card */
+.h.center{left:0;width:1920px;max-width:none;text-align:center}
+.rules.center{left:50%;transform:translateX(-50%);top:300px;align-items:flex-start}
+.cta{position:absolute;left:50%;top:150px;width:1240px;margin-left:-620px;text-align:center;background:rgba(11,181,164,.1);border:4px solid #0BB5A4;border-radius:40px;padding:56px 60px 50px}
+.cta-kicker{font-size:30px;color:#0BB5A4;letter-spacing:.16em}
+.cta-title{font:800 130px/1 Outfit,sans-serif;letter-spacing:-.03em;margin:26px 0 18px;color:#EAF2F5}
+.cta-sub{font:500 40px/1.3 Inter,sans-serif;color:#9FB3BD}
+.cta-row{display:flex;justify-content:center;gap:28px;margin-top:40px}
+.cta-pill{font:700 38px Inter,sans-serif;color:#0A1020;background:#0BB5A4;padding:18px 34px;border-radius:999px}
+.cta-link{margin-top:40px;font-size:30px;color:#EAF2F5;letter-spacing:.14em}
+
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="313.75" data-width="1920" data-height="1080">
+<div id="root" data-composition-id="main" data-start="0" data-duration="314.32" data-width="1920" data-height="1080">
 <section id="s01" class="scene clip" data-start="0.0" data-duration="18.22" data-track-index="0" data-track-kind="graphics">
 <div class="kick">OF EVERY $100 A US COMPANY EARNS</div><div class="h">Not wealthy today? You may <em>never</em> be.</div>
 <div class="bill">
@@ -274,8 +285,6 @@ svg{overflow:visible}
 <div class="card v2" style="left:1060px;top:558px;width:764px;height:150px;padding:28px 40px"><div class="mono gr" style="font-size:28px">APP LAUNCHES</div><div class="num" style="font-size:72px;margin-top:6px">2×</div></div>
 <div class="card v3" style="left:1060px;top:736px;width:764px;height:150px;padding:28px 40px;border-color:#E5470E"><div class="mono org" style="font-size:28px">DOWNLOADS</div><div class="num org" style="font-size:72px;margin-top:6px">+2%</div></div><div class="tracker"><span class="pill done">1 OWN</span><span class="pill done">2 PILOT</span><span class="pill on">3 OUTCOMES</span><span class="pill">4 MEANING</span></div>
 </section>
-<video id="vs15" class="clip media" src="assets/media/s15.mp4" data-start="262.14" data-duration="9.93" data-track-index="40" muted playsinline></video>
-<div id="hs15" class="clip mediahold" data-start="272.07" data-duration="13.9" data-track-index="42" style="background-image:url(assets/media/s15.last.jpg)"></div>
 <section id="s14" class="scene clip dark" data-start="241.15" data-duration="21.69" data-track-index="1" data-track-kind="graphics">
 <div class="kick">BASE44 · BUILT IN PUBLIC</div><div class="h">Distribution <strong>beat</strong> the product.</div>
 <div class="broll dark" style="left:96px;top:330px;width:800px;height:450px"><span>B-ROLL · build-in-public posts (LinkedIn / X)</span></div>
@@ -287,6 +296,9 @@ svg{overflow:visible}
   <div class="st"><div class="num">8</div><p>people on the team</p></div>
 </div><div class="tracker"><span class="pill done">1 OWN</span><span class="pill done">2 PILOT</span><span class="pill on">3 OUTCOMES</span><span class="pill">4 MEANING</span></div>
 </section>
+<video id="vs15" class="clip media" src="assets/media/s15.mp4" data-start="262.14" data-duration="9.93" data-track-index="40" muted playsinline></video>
+<div id="hs15" class="clip mediahold" data-start="272.07" data-duration="13.9" data-track-index="42" style="background-image:url(assets/media/s15.last.jpg)"></div>
+<video id="vs14" class="clip media" src="assets/media/s14.mp4" data-start="241.75" data-duration="20.39" data-track-index="41" muted playsinline style="transform-origin:0 0;transform:translate(96px,330px) scale(0.41667);border-radius:67px"></video>
 <section id="s15" class="scene clip dark" data-start="262.14" data-duration="23.83" data-track-index="0" data-track-kind="graphics">
 <div class="kick">THE UNKNOWN IS BIGGER THAN THE KNOWN</div><div class="bgshade light"></div><div class="rule-banner"><span class="rn">RULE 4</span><span class="rt">Chase meaningful things.</span></div>
 <svg class="sky" width="1920" height="760" viewBox="0 0 1920 760" style="position:absolute;left:0;top:320px">
@@ -299,20 +311,32 @@ svg{overflow:visible}
 <svg class="plane" width="84" height="84" viewBox="0 0 64 64" style="position:absolute;left:0;top:0;color:#EAF2F5"><path d="M32 2 Q35 2 36 8 L37 24 L61 38 L61 44 L37 37 L36 53 L44 58 L44 62 L32 59 L20 62 L20 58 L28 53 L27 37 L3 44 L3 38 L27 24 L28 8 Q29 2 32 2 Z" fill="currentColor"/></svg>
 <div class="chip brave" style="left:1000px;top:964px;background:transparent">Piloting takes courage. Pilots fly where the map ends.</div><div class="tracker"><span class="pill done">1 OWN</span><span class="pill done">2 PILOT</span><span class="pill done">3 OUTCOMES</span><span class="pill on">4 MEANING</span></div>
 </section>
-<section id="s16" class="scene clip dark" data-start="285.27" data-duration="28.48" data-track-index="1" data-track-kind="graphics">
-<div class="kick">THE FOUR NEW RULES</div><div class="h">Which rule is <strong>yours</strong> this year?</div>
-<div class="rules">
+<section id="s16" class="scene clip dark" data-start="285.27" data-duration="15.14" data-track-index="1" data-track-kind="graphics">
+<div class="kick">THE FOUR NEW RULES</div><div class="h center">Which rule is <strong>yours</strong> this year?</div>
+<div class="rules center">
   <div class="r"><span class="n">1</span>Own a piece of the work.</div>
   <div class="r"><span class="n">2</span>Learn to pilot the machine.</div>
   <div class="r"><span class="n">3</span>Sell outcomes, not hours.</div>
   <div class="r"><span class="n">4</span>Chase meaningful things.</div>
 </div>
-<div class="skool">
-  <div class="mono tl" style="font-size:28px">JOIN THE COCKPIT</div>
-  <h3>Delivery Pilot<br>on Skool</h3>
-  <p>🎓 Students are <b>free</b>: Eventbrite meetups + the Skool community.</p>
-  <p class="lnk">Link in the description · See you in the cockpit ✈️</p>
-</div><div class="tracker"><span class="pill on">1 OWN</span><span class="pill on">2 PILOT</span><span class="pill on">3 OUTCOMES</span><span class="pill on">4 MEANING</span></div>
+<div class="sub comments" style="left:0;width:1920px;max-width:none;text-align:center;top:900px">💬 Tell me in the comments.</div><div class="tracker"><span class="pill on">1 OWN</span><span class="pill on">2 PILOT</span><span class="pill on">3 OUTCOMES</span><span class="pill on">4 MEANING</span></div>
+</section>
+<section id="s17" class="scene clip dark" data-start="299.71" data-duration="14.61" data-track-index="0" data-track-kind="graphics">
+<div class="kick">JOIN THE COCKPIT</div><div class="cta">
+  <div class="cta-kicker mono">FREE FOR STUDENTS</div>
+  <div class="cta-title">Delivery Pilot<br><span class="tl">on Skool</span></div>
+  <div class="cta-sub">Train as a delivery pilot with us.</div>
+  <div class="cta-row">
+    <div class="cta-pill">🎓 Eventbrite meetups</div>
+    <div class="cta-pill">🧑‍✈️ Skool community</div>
+  </div>
+  <div class="cta-link mono">LINK IN THE DESCRIPTION</div>
+</div>
+<svg width="1920" height="200" viewBox="0 0 1920 200" style="position:absolute;left:0;top:860px">
+<path class="ln route" id="s17route" pathLength="1" d="M-60 150 C500 40 1400 40 1980 120" fill="none" stroke="#0BB5A4" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 18"/>
+</svg>
+<svg class="plane" width="72" height="72" viewBox="0 0 64 64" style="position:absolute;left:0;top:0;color:#EAF2F5"><path d="M32 2 Q35 2 36 8 L37 24 L61 38 L61 44 L37 37 L36 53 L44 58 L44 62 L32 59 L20 62 L20 58 L28 53 L27 37 L3 44 L3 38 L27 24 L28 8 Q29 2 32 2 Z" fill="currentColor"/></svg>
+<div class="sub bye" style="left:0;width:1920px;max-width:none;text-align:center;top:1000px;color:#EAF2F5;font-weight:700">See you in the cockpit.</div>
 </section>
 <audio id="vo01" class="clip" src="assets/vo-01.wav" data-start="0.4" data-duration="16.12" data-track-index="20" data-volume="0.9"></audio>
 <audio id="vo02" class="clip" src="assets/vo-02.wav" data-start="17.92" data-duration="14.58" data-track-index="21" data-volume="0.9"></audio>
@@ -329,7 +353,8 @@ svg{overflow:visible}
 <audio id="vo13" class="clip" src="assets/vo-13.wav" data-start="227.72" data-duration="12.43" data-track-index="20" data-volume="0.9"></audio>
 <audio id="vo14" class="clip" src="assets/vo-14.wav" data-start="241.55" data-duration="19.59" data-track-index="21" data-volume="0.9"></audio>
 <audio id="vo15" class="clip" src="assets/vo-15.wav" data-start="262.54" data-duration="21.73" data-track-index="20" data-volume="0.9"></audio>
-<audio id="vo16" class="clip" src="assets/vo-16.wav" data-start="285.67" data-duration="24.08" data-track-index="21" data-volume="0.9"></audio>
+<audio id="vo16" class="clip" src="assets/vo-16.wav" data-start="285.67" data-duration="13.04" data-track-index="21" data-volume="0.9"></audio>
+<audio id="vo17" class="clip" src="assets/vo-17.wav" data-start="300.11" data-duration="10.21" data-track-index="20" data-volume="0.9"></audio>
 <audio id="sfx000" class="clip" src="assets/sfx/thud.wav" data-start="4.38" data-duration="0.8" data-track-index="30" data-volume="0.32"></audio>
 <audio id="sfx001" class="clip" src="assets/sfx/tick.wav" data-start="7.05" data-duration="1.48" data-track-index="31" data-volume="0.22"></audio>
 <audio id="sfx002" class="clip" src="assets/sfx/tick.wav" data-start="12.93" data-duration="1.48" data-track-index="32" data-volume="0.22"></audio>
@@ -369,7 +394,10 @@ svg{overflow:visible}
 <audio id="sfx036" class="clip" src="assets/sfx/jet.wav" data-start="270.46" data-duration="3.0" data-track-index="30" data-volume="0.28"></audio>
 <audio id="sfx037" class="clip" src="assets/sfx/whoosh.wav" data-start="285.27" data-duration="1.2" data-track-index="31" data-volume="0.18"></audio>
 <audio id="sfx038" class="clip" src="assets/sfx/rise.wav" data-start="285.46999999999997" data-duration="2.48" data-track-index="32" data-volume="0.22"></audio>
-<audio id="music" class="clip" src="assets/music.mp3" data-start="0" data-duration="313.75" data-track-index="19" data-volume="1"></audio>
+<audio id="sfx039" class="clip" src="assets/sfx/whoosh.wav" data-start="299.71" data-duration="1.2" data-track-index="30" data-volume="0.18"></audio>
+<audio id="sfx040" class="clip" src="assets/sfx/thud.wav" data-start="300.31" data-duration="0.8" data-track-index="31" data-volume="0.32"></audio>
+<audio id="sfx041" class="clip" src="assets/sfx/jet.wav" data-start="308.98" data-duration="3.0" data-track-index="32" data-volume="0.28"></audio>
+<audio id="music" class="clip" src="assets/music.mp3" data-start="0" data-duration="314.32" data-track-index="19" data-volume="1"></audio>
 </div>
 <script>
 gsap.registerPlugin(MotionPathPlugin);
@@ -377,9 +405,9 @@ window.__timelines=window.__timelines||{};
 const master=gsap.timeline({paused:true});
 let tl=master;
 const q=s=>{const m=s.split("@");const a=Array.from(document.querySelectorAll(m[0]));return m.length>1?[a[+m[1]]]:a};
-const T={"s01": 0.0, "s02": 17.52, "s03": 33.5, "s04": 51.75, "s05": 71.38, "s06": 86.05, "s07": 109.55, "s08": 126.65, "s09": 144.25, "s10": 162.86, "s11": 185.18, "s12": 204.79, "s13": 227.32, "s14": 241.15, "s15": 262.14, "s16": 285.27};
-const N={"s01": 16.12, "s02": 14.58, "s03": 16.85, "s04": 18.23, "s05": 13.27, "s06": 22.1, "s07": 15.7, "s08": 16.2, "s09": 17.21, "s10": 20.92, "s11": 18.21, "s12": 21.13, "s13": 12.43, "s14": 19.59, "s15": 21.73, "s16": 24.08};
-const D={"s01": 18.22, "s02": 16.68, "s03": 18.95, "s04": 20.33, "s05": 15.37, "s06": 24.2, "s07": 17.8, "s08": 18.3, "s09": 19.31, "s10": 23.02, "s11": 20.31, "s12": 23.23, "s13": 14.53, "s14": 21.69, "s15": 23.83, "s16": 28.48};
+const T={"s01": 0.0, "s02": 17.52, "s03": 33.5, "s04": 51.75, "s05": 71.38, "s06": 86.05, "s07": 109.55, "s08": 126.65, "s09": 144.25, "s10": 162.86, "s11": 185.18, "s12": 204.79, "s13": 227.32, "s14": 241.15, "s15": 262.14, "s16": 285.27, "s17": 299.71};
+const N={"s01": 16.12, "s02": 14.58, "s03": 16.85, "s04": 18.23, "s05": 13.27, "s06": 22.1, "s07": 15.7, "s08": 16.2, "s09": 17.21, "s10": 20.92, "s11": 18.21, "s12": 21.13, "s13": 12.43, "s14": 19.59, "s15": 21.73, "s16": 13.04, "s17": 10.21};
+const D={"s01": 18.22, "s02": 16.68, "s03": 18.95, "s04": 20.33, "s05": 15.37, "s06": 24.2, "s07": 17.8, "s08": 18.3, "s09": 19.31, "s10": 23.02, "s11": 20.31, "s12": 23.23, "s13": 14.53, "s14": 21.69, "s15": 23.83, "s16": 15.14, "s17": 14.61};
 const ids=Object.keys(T);
 const SC={};
 ids.forEach(id=>{SC[id]=gsap.timeline()});
@@ -509,11 +537,20 @@ draw("#s15 .route",8.32,6);
 ride("#s15 .plane","#s15route",8.32,6,90);
 rise("#s15 .brave",19.2);
 tl=SC.s16;
-riseX("#s16 .r@0",2.34);
-riseX("#s16 .r@1",3.8);
-riseX("#s16 .r@2",5.45);
-riseX("#s16 .r@3",7.74);
-riseX("#s16 .skool",15.93);
+rise("#s16 .r@0",2.2);
+rise("#s16 .r@1",3.66);
+rise("#s16 .r@2",5.64);
+rise("#s16 .r@3",8.01);
+rise("#s16 .comments",12.06);
+tl=SC.s17;
+pop("#s17 .cta",0.6);
+rise("#s17 .cta-title",2.65);
+rise("#s17 .cta-pill@0",6.86);
+rise("#s17 .cta-pill@1",3.86);
+fade("#s17 .cta-link",3.86,0.6);
+draw("#s17 .route",9.27,3);
+ride("#s17 .plane","#s17route",9.27,3,90);
+rise("#s17 .bye",9.27);
 ids.forEach(id=>{master.add(SC[id],T[id])});
 window.__timelines["main"]=master;
 </script>

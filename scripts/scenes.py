@@ -197,7 +197,7 @@ S.append(dict(id="s13", dark=False, rule=3, kick="BUILDING IS NEARLY FREE", html
 """, anims=[(".broll", "fade", 0.05, .8), (".v1", "riseX", 0.22, None), (".v2", "riseX", 0.42, None), (".v3", "riseX", 0.56, None)]))
 
 # 14 ── Base44 ──────────────────────────────────────────────────────────────
-S.append(dict(id="s14", dark=True, rule=3, kick="BASE44 · BUILT IN PUBLIC", html="""
+S.append(dict(id="s14", dark=True, rule=3, kick="BASE44 · BUILT IN PUBLIC", media={"kind": "frame", "fit": "contain", "rect": [96, 330, 800, 450]}, html="""
 <div class="h">Distribution <strong>beat</strong> the product.</div>
 <div class="broll dark" style="left:96px;top:330px;width:800px;height:450px"><span>B-ROLL · build-in-public posts (LinkedIn / X)</span></div>
 <div class="stats2">
@@ -224,24 +224,38 @@ S.append(dict(id="s15", dark=True, rule=4, kick="THE UNKNOWN IS BIGGER THAN THE 
 """, anims=[(".known", "pop", 0.12, None), (".unk", "fade", 0.24, 1), (".route", "draw", 0.4, 6),
             (".plane", "ride", 0.4, ["#s15route", 6, 90]), (".brave", "rise", 0.82, None)]))
 
-# 16 ── recap + CTA ─────────────────────────────────────────────────────────
+# 16 ── recap + question ────────────────────────────────────────────────────
 S.append(dict(id="s16", dark=True, rule=5, kick="THE FOUR NEW RULES", html="""
-<div class="h">Which rule is <strong>yours</strong> this year?</div>
-<div class="rules">
+<div class="h center">Which rule is <strong>yours</strong> this year?</div>
+<div class="rules center">
   <div class="r"><span class="n">1</span>Own a piece of the work.</div>
   <div class="r"><span class="n">2</span>Learn to pilot the machine.</div>
   <div class="r"><span class="n">3</span>Sell outcomes, not hours.</div>
   <div class="r"><span class="n">4</span>Chase meaningful things.</div>
 </div>
-<div class="skool">
-  <div class="mono tl" style="font-size:28px">JOIN THE COCKPIT</div>
-  <h3>Delivery Pilot<br>on Skool</h3>
-  <p>🎓 Students are <b>free</b>: Eventbrite meetups + the Skool community.</p>
-  <p class="lnk">Link in the description · See you in the cockpit ✈️</p>
-</div>
-""", anims=[(".r@0", "riseX", 0.04, None), (".r@1", "riseX", 0.1, None), (".r@2", "riseX", 0.16, None), (".r@3", "riseX", 0.22, None),
-            (".skool", "riseX", 0.5, None)]))
+<div class="sub comments" style="left:0;width:1920px;max-width:none;text-align:center;top:900px">💬 Tell me in the comments.</div>
+""", anims=[(".r@0", "rise", 0.04, None), (".r@1", "rise", 0.1, None), (".r@2", "rise", 0.16, None), (".r@3", "rise", 0.22, None),
+            (".comments", "rise", 0.8, None)]))
 
+# 17 ── CTA end card (centred) ───────────────────────────────────────────────
+S.append(dict(id="s17", dark=True, rule=0, kick="JOIN THE COCKPIT", html=f"""
+<div class="cta">
+  <div class="cta-kicker mono">FREE FOR STUDENTS</div>
+  <div class="cta-title">Delivery Pilot<br><span class="tl">on Skool</span></div>
+  <div class="cta-sub">Train as a delivery pilot with us.</div>
+  <div class="cta-row">
+    <div class="cta-pill">🎓 Eventbrite meetups</div>
+    <div class="cta-pill">🧑‍✈️ Skool community</div>
+  </div>
+  <div class="cta-link mono">LINK IN THE DESCRIPTION</div>
+</div>
+<svg width="1920" height="200" viewBox="0 0 1920 200" style="position:absolute;left:0;top:860px">
+<path class="ln route" id="s17route" pathLength="1" d="M-60 150 C500 40 1400 40 1980 120" fill="none" stroke="#0BB5A4" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 18"/>
+</svg>
+<svg class="plane" width="72" height="72" viewBox="0 0 64 64" style="position:absolute;left:0;top:0;color:#EAF2F5">{PLANE}</svg>
+<div class="sub bye" style="left:0;width:1920px;max-width:none;text-align:center;top:1000px;color:#EAF2F5;font-weight:700">See you in the cockpit.</div>
+""", anims=[(".cta", "pop", 0.02, None), (".cta-title", "rise", 0.1, None), (".cta-pill@0", "rise", 0.45, None), (".cta-pill@1", "rise", 0.62, None),
+            (".cta-link", "fade", 0.75, .6), (".route", "draw", 0.82, 3), (".plane", "ride", 0.82, ["#s17route", 3, 90]), (".bye", "rise", 0.86, None)]))
 
 # ── word cues (v3): reveal on the spoken word. selector → cue, or a list of cues for repeated selectors (in order).
 WORD_CUES = {
@@ -261,7 +275,8 @@ WORD_CUES = {
  "s13": {".broll": "w:lovable", ".v1": "w:million", ".v2": "w:app", ".v3": "w:downloads"},
  "s14": {".st@0": "w:founder", ".st@1": "w:outside", ".broll": "w:public", ".st@2": "w:quarter", ".st@3": "w:wix", ".st@4": "w:team"},
  "s15": {".known": "w:known", ".unk": "w:unknown", ".route": "w:reaching", ".plane": "w:reaching", ".brave": "w:courage"},
- "s16": {".r@0": "w:own", ".r@1": "w:learn", ".r@2": "w:sell", ".r@3": "w:chase", ".skool": "w:join"},
+ "s16": {".r@0": "w:own", ".r@1": "w:learn", ".r@2": "w:sell", ".r@3": "w:chase", ".comments": "w:tell"},
+ "s17": {".cta-title": "w:join", ".cta-pill@0": "w:eventbrite", ".cta-pill@1": "w:community", ".cta-link": "w:community", ".route": "w:see", ".plane": "w:see", ".bye": "w:see"},
 }
 
 for _sc in S:

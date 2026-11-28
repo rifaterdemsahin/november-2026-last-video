@@ -18,12 +18,17 @@ Status after **draft-v3** (2026-11-28). Done items are listed so the gap is clea
 |---|---|---|---|
 | 1 | **Fact-check every number** | It's a numbers video; one wrong figure costs credibility. On-screen VERIFY lines were removed, so this is the only safeguard | Go through `SPEC.md §5`, replace the `[ADD VERIFIED SOURCES]` block in the description (`/thumbnails.html`) |
 | 2 | **Rights to the source** | The structure and examples come from a third-party Turkish video, and the on-screen credit was removed | Get the creator's OK, or credit them in the description |
-| 3 | **Real B-roll for scenes 13 and 14** | The placeholders say "B-ROLL · …"; viewers will notice | Screen-record Lovable (making a project) and Base44's public build-in-public posts → `assets/media/s13.mp4`, `s14.mp4` |
+| 3 | **Lovable screen recording (s13, ~3:53)** | lovable.dev blocks automated browsers with a Cloudflare check, so this one needs you. Base44 (s14) is done ✅ | Follow `docs/SCREEN_RECORDING.md` Option B (⌘⇧5, ~15 s), send me the file path |
 | 4 | **Skool + Eventbrite links** | The CTA and description point to them | Paste them into the description's `[ADD LINK]` lines |
 | 5 | **Pick the thumbnail and title** | Packaging drives click-through | Recommended: thumbnail **A** + title "The 4 New Rules of the AI Economy"; A/B test with B |
 | 6 | **Personal story (10 s) in Rule 2** | The one thing an AI-made channel can't copy | Record one Delivery Pilot / onboarding anecdote → insert after scene 09 |
 | 7 | **Voice: your own clone?** | George is good; your voice builds the channel | ElevenLabs Professional Voice Clone → set `VOICE` in `scripts/make_vo.py`, re-run, and everything re-times |
 | 8 | **Listen-through on headphones** | Generated music can have odd moments; SFX levels are first guesses | Note anything on `/review.html` (type: voice/other) |
+
+## Done in v4
+
+- [x] **Base44 screen recording (s14):** automated, public site, prompt typed but not submitted, promo bar hidden (`scripts/record_broll.py`, `docs/SCREEN_RECORDING.md`)
+- [x] **CTA scene:** the ending split into a centred recap (s16) and a centred **Delivery Pilot on Skool** end card (s17); both lines re-voiced with George (2 paid calls, logged)
 
 ## Open: Claude can do next
 

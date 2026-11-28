@@ -14,7 +14,7 @@ eng = f"{_e['engine']} · {_e['voice']}"
 out = [
  "# 🎙️ FINAL SCRIPT: The New Rules of the AI Economy",
  "",
- f"**Version:** draft-v3 · **Runtime:** {tc(sc['total'])} · **Scenes:** {len(vo)} · **Narration:** {words} words · **Voice:** {eng} · see [TODO.md](TODO.md)",
+ f"**Version:** draft-v4 · **Runtime:** {tc(sc['total'])} · **Scenes:** {len(vo)} · **Narration:** {words} words · **Voice:** {eng} · see [TODO.md](TODO.md)",
  "",
  "**Based on:** a Turkish-language talk, rewritten for English viewers (v2: retention edit + round-1 feedback). Style and process: [MASTER_SPEC.md](MASTER_SPEC.md) · figures to verify: [SPEC.md §5](SPEC.md).",
  "",

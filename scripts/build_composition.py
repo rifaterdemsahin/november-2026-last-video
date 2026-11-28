@@ -91,7 +91,11 @@ def media_elems(s, i):
     vlen = round(float(_sp2.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)], capture_output=True, text=True).stdout) - 0.1, 2)
     if m["kind"] == "frame":
         x, y, w, h = m["rect"]
-        clip = f"clip-path:inset({y}px {1920 - x - w}px {1080 - y - h}px {x}px round 28px)"
+        if m.get("fit") == "contain":   # whole 16:9 frame shrunk into the rect (screen recordings)
+            k = w / 1920
+            clip = f"transform-origin:0 0;transform:translate({x}px,{y}px) scale({k:.5f});border-radius:{round(28 / k)}px"
+        else:                           # full-frame clip shown through a window (abstract footage)
+            clip = f"clip-path:inset({y}px {1920 - x - w}px {1080 - y - h}px {x}px round 28px)"
         t0 = round(T[sid] + .6, 2); end = T[sid] + D[sid] - OVERLAP
         vd = min(vlen, round(end - t0, 2))
         out = f'<video id="v{sid}" class="clip media" src="assets/media/{sid}.mp4" data-start="{t0}" data-duration="{vd}" data-track-index="{40 + i % 2}" muted playsinline style="{clip}"></video>'

@@ -1,6 +1,6 @@
 # 🎙️ FINAL SCRIPT: The New Rules of the AI Economy
 
-**Version:** draft-v3 · **Runtime:** 05:13.8 · **Scenes:** 16 · **Narration:** 763 words · **Voice:** elevenlabs · George · see [TODO.md](TODO.md)
+**Version:** draft-v4 · **Runtime:** 05:14.3 · **Scenes:** 17 · **Narration:** 763 words · **Voice:** elevenlabs · George · see [TODO.md](TODO.md)
 
 **Based on:** a Turkish-language talk, rewritten for English viewers (v2: retention edit + round-1 feedback). Style and process: [MASTER_SPEC.md](MASTER_SPEC.md) · figures to verify: [SPEC.md §5](SPEC.md).
 
@@ -40,7 +40,9 @@ Base44 proves it. One founder. No outside money. Up against bigger rivals. His e
 
 Rule four: chase meaningful things. AI makes the known cheap. But there is far more unknown in the universe than known, and reaching it takes pilots. Delivery pilots, who direct the machines toward something that matters. The resources will go to pilots with a mission, who genuinely need them. And piloting takes courage. Pilots fly where the map ends.
 
-So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sell outcomes, not hours. Chase meaningful things. Which rule are you focusing on this year? Tell me in the comments. And if you want to train as a delivery pilot, join our Delivery Pilot community on Skool. Students are free, at our Eventbrite meetups and in the community. See you in the cockpit.
+So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sell outcomes, not hours. Chase meaningful things. Which rule are you focusing on this year? Tell me in the comments.
+
+And if you want to train as a delivery pilot, join our Delivery Pilot community on Skool. Students are free, at our Eventbrite meetups and in the community. See you in the cockpit.
 
 ---
 
@@ -168,7 +170,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 
 **On screen:** BASE44 · BUILT IN PUBLIC · *Distribution beat the product.*
 
-**Visual:** B-roll slot: build-in-public posts (placeholder frame); stat strip 1 founder · $0 raised · 250k users · $80M · 8 people.
+**Visual:** Screen recording of base44.com (prompt typed, never submitted; scroll through apps built with Base44) in a frame; stat strip 1 founder · $0 raised · 250k users · $80M · 8 people.
 
 **Narrator:** Base44 proves it. One founder. No outside money. Up against bigger rivals. His edge was distribution. He built in public, every single day, on LinkedIn and X. A quarter of a million users in six months. Then Wix bought it for eighty million dollars upfront. Team size: eight.
 
@@ -181,11 +183,20 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 
 **Narrator:** Rule four: chase meaningful things. AI makes the known cheap. But there is far more unknown in the universe than known, and reaching it takes pilots. Delivery pilots, who direct the machines toward something that matters. The resources will go to pilots with a mission, who genuinely need them. And piloting takes courage. Pilots fly where the map ends.
 
-### 16 · The four rules + join Delivery Pilot
-`04:45.3 → 05:09.7` · 24.1 s voice · 69 words · dark scene
+### 16 · The four rules: which is yours?
+`04:45.3 → 04:58.7` · 13.0 s voice · 36 words · dark scene
 
 **On screen:** THE FOUR NEW RULES · *Which rule is yours this year?*
 
-**Visual:** The four rules stack up; question 'Which rule is yours this year?'; Delivery Pilot Skool invite with 'Students free: Eventbrite meetups + Skool'.
+**Visual:** The four rules stack up, centred; question 'Which rule is yours this year?' + 'Tell me in the comments'.
 
-**Narrator:** So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sell outcomes, not hours. Chase meaningful things. Which rule are you focusing on this year? Tell me in the comments. And if you want to train as a delivery pilot, join our Delivery Pilot community on Skool. Students are free, at our Eventbrite meetups and in the community. See you in the cockpit.
+**Narrator:** So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sell outcomes, not hours. Chase meaningful things. Which rule are you focusing on this year? Tell me in the comments.
+
+### 17 · CTA: join Delivery Pilot on Skool
+`04:59.7 → 05:10.3` · 10.2 s voice · 33 words · dark scene
+
+**On screen:** JOIN THE COCKPIT · **
+
+**Visual:** Centred end card: Delivery Pilot on Skool, students free (Eventbrite meetups + Skool community), plane flies across, 'See you in the cockpit'.
+
+**Narrator:** And if you want to train as a delivery pilot, join our Delivery Pilot community on Skool. Students are free, at our Eventbrite meetups and in the community. See you in the cockpit.
