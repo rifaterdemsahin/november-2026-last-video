@@ -59,6 +59,12 @@
  ],
  "historical": [
   {
+   "step": "Render draft-v4 (5:14, + Base44 recording, CTA scene)",
+   "seconds": 279,
+   "media_seconds": 314.3,
+   "note": "0.89× realtime"
+  },
+  {
    "step": "Render draft-v3 (5:14, with 3 hero videos, music + 40 SFX tracks)",
    "seconds": 303,
    "media_seconds": 313.8,
