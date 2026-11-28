@@ -1,5 +1,7 @@
 # 📐 SPEC: The New Rules of the AI Economy (Draft v1)
 
+> Style, pipeline and rules: see [MASTER_SPEC.md](MASTER_SPEC.md). This file holds only what is specific to this video.
+
 This spec follows the same pipeline as [junior-dev-pilots](https://github.com/rifaterdemsahin/junior-dev-pilots): a plan → an English script → a HyperFrames composition (`index.html`) → a web player (`player.html`) on Fly.io → an MP4 render.
 
 ## 1. Pipeline

@@ -20,6 +20,7 @@ An English explainer adapted from a Turkish-language video ([source](https://www
 
 | Path | What |
 |---|---|
+| `MASTER_SPEC.md` | 🧭 Reusable recipe for this video style: pipeline, design system, components, script rules, QA, deploy, review loop |
 | `SPEC.md` | 📐 Pipeline, look, structure, translation rules, sources to verify |
 | `SCRIPT.en.md` | 🇬🇧 English script per scene (generated from `scripts/vo.json`) |
 | `FEEDBACK.md` | 📝 Feedback rounds and known gaps |
