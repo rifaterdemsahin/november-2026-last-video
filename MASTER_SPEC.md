@@ -70,7 +70,7 @@ Every paid script **refuses to run without `--paid`**, and every fal call is app
 | 12 | Music + SFX | `python3 scripts/make_audio.py --paid` (after VO changes, only `--remix`, which is free) | 4 music cues + 8 SFX, cached | `assets/music.mp3`, `assets/sfx/*.wav` |
 | 13 | Hero media | `python3 scripts/make_media.py --paid` (`--only sNN`) | 1 still + 1 image-to-video clip per hero scene | `assets/media/sNN.mp4` |
 | 13b | Real B-roll (**free**, can run in Phase 1): ladder in §10b | `record_broll.py` → `record_broll_cf.py` → creator ⌘⇧5 → `kenburns.py` | 0 fal (rung 2 uses Cloudflare Browser Rendering) | `assets/media/sNN.mp4` + `.recording.json` |
-| 14 | Thumbnails | `python3 scripts/make_thumbs.py --paid` → `/thumbnails.html` → headless-Chrome export | 3 stills | `renders/thumb-*.png` |
+| 14 | Thumbnails | `python3 scripts/make_thumbs.py --paid` → `/thumbnails.html` → headless-Chrome export | 3 stills | `renders/thumb-*.png`; each card on `/thumbnails.html` has **⬇️ Download PNG** (`?dl=<name>` → nginx sends `Content-Disposition: attachment`, so it downloads on any browser) and **↗ Open** (new tab) |
 | 15 | Captions | `python3 scripts/make_captions.py` (free; uses the word timings) | 0 | `captions/en.srt` |
 | 16 | Render, ship, review | as steps 6–9, **one** review round on the polish (levels, music, media) | 0 | `draft-vN.mp4` |
 | 17 | Delivery | `npx hyperframes render -q delivery -o renders/final.mp4` | 0 | publishable MP4 |
