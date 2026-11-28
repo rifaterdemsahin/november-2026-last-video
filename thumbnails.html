@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🖼️ Thumbnails, titles & description · The New Rules of the AI Economy</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#070b14;--panel:#0e1626;--teal:#0bb5a4;--orange:#e5470e;--ink:#eaf2f5;--muted:#8fa3b0;--line:rgba(255,255,255,.1)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.5}
+  header{display:flex;justify-content:space-between;align-items:center;padding:10px 20px;background:rgba(14,22,38,.92);border-bottom:1px solid rgba(11,181,164,.25);position:sticky;top:0;z-index:5}
+  header b{font:800 16px Outfit,sans-serif}
+  header a{color:var(--ink);text-decoration:none;font:500 12px 'JetBrains Mono',monospace;padding:6px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.12);margin-left:6px}
+  main{max-width:1340px;margin:0 auto;padding:28px 20px 60px}
+  h2{font:800 26px Outfit,sans-serif;margin:34px 0 14px}
+  .grid{display:flex;flex-direction:column;gap:28px}
+  .label{font:600 13px 'JetBrains Mono',monospace;color:var(--muted);margin-bottom:8px}
+  /* a thumbnail is exactly 1280x720; it is scaled down on screen */
+  .wrap{width:100%;max-width:1280px;aspect-ratio:16/9;position:relative;overflow:hidden;border-radius:14px;box-shadow:0 0 0 1px var(--line)}
+  .thumb{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0;background-size:cover;background-position:center;overflow:hidden}
+  .thumb .shade{position:absolute;inset:0}
+  .t-a{background-image:url(assets/thumbs/bg-a.png)}
+  .t-a .shade{background:linear-gradient(180deg,rgba(7,11,20,.85) 0%,rgba(7,11,20,.1) 45%,rgba(7,11,20,.0) 70%,rgba(7,11,20,.55) 100%)}
+  .t-a .big{position:absolute;left:44px;top:26px;font:400 150px/1 'Archivo Black',sans-serif;letter-spacing:-.03em;color:#fff;text-shadow:0 8px 30px rgba(0,0,0,.6)}
+  .t-a .big .o{color:#ff5a1f}
+  .t-a .tag{position:absolute;right:40px;bottom:36px;background:#0bb5a4;color:#06101c;font:400 74px/1 'Archivo Black',sans-serif;padding:16px 28px;border-radius:18px;transform:rotate(-3deg)}
+  .t-b{background-image:url(assets/thumbs/bg-b.png)}
+  .t-b .shade{background:linear-gradient(270deg,rgba(7,11,20,.9) 0%,rgba(7,11,20,.55) 42%,rgba(7,11,20,0) 70%)}
+  .t-b .big{position:absolute;right:46px;top:150px;width:600px;text-align:right;font:800 118px/0.95 Outfit,sans-serif;letter-spacing:-.03em;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.6)}
+  .t-b .big .t{color:#0bb5a4}
+  .t-b .tag{position:absolute;right:46px;bottom:60px;font:700 34px 'JetBrains Mono',monospace;color:#ff7a45;letter-spacing:.08em}
+  .t-c{background-image:url(assets/thumbs/bg-c.png)}
+  .t-c .shade{background:linear-gradient(90deg,rgba(7,11,20,.88) 0%,rgba(7,11,20,.4) 50%,rgba(7,11,20,0) 75%)}
+  .t-c .big{position:absolute;left:50px;top:90px;width:640px;font:800 112px/0.95 Outfit,sans-serif;letter-spacing:-.03em;color:#fff}
+  .t-c .big .t{color:#0bb5a4}.t-c .big .o{color:#ff5a1f}
+  .t-c .tag{position:absolute;left:52px;bottom:70px;font:700 32px 'JetBrains Mono',monospace;color:#cfe;letter-spacing:.1em}
+  ol.titles li{margin:6px 0 6px 22px;font-size:18px}
+  pre{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;white-space:pre-wrap;font:500 14px/1.6 'JetBrains Mono',monospace;color:#d6e2e8}
+  .btn{background:var(--teal);color:#06101c;border:none;border-radius:8px;padding:8px 14px;font:700 13px 'JetBrains Mono',monospace;cursor:pointer;margin-bottom:10px}
+  .note{color:var(--muted);font-size:14px}
+  body.export header,body.export main>*:not(#exportTarget){display:none}
+</style>
+</head>
+<body>
+<header><b>🖼️ Thumbnails · Titles · Description</b><span><a href="/">▶️ Player</a><a href="/review.html">📝 Review</a></span></header>
+<main>
+  <h2>Thumbnails (1280×720)</h2>
+  <p class="note">Backgrounds generated with fal.ai (Nano Banana, no text in the image); headlines are live HTML so they stay crisp. PNG exports: <a style="color:#0bb5a4" href="/renders/thumb-a.png">A</a> · <a style="color:#0bb5a4" href="/renders/thumb-b.png">B</a> · <a style="color:#0bb5a4" href="/renders/thumb-c.png">C</a></p>
+  <div class="grid">
+    <div><div class="label">A · THE SPLIT (recommended: number-led, curiosity)</div>
+      <div class="wrap"><div class="thumb t-a" id="ta"><div class="shade"></div><div class="big">$65 → <span class="o">$53</span></div><div class="tag">4 NEW RULES</div></div></div></div>
+    <div><div class="label">B · THE PILOT (identity, Delivery Pilot brand)</div>
+      <div class="wrap"><div class="thumb t-b" id="tb"><div class="shade"></div><div class="big">Learn to <span class="t">pilot</span> the AI</div><div class="tag">OR GET LEFT BEHIND</div></div></div></div>
+    <div><div class="label">C · THE UNKNOWN (emotional, rule 4)</div>
+      <div class="wrap"><div class="thumb t-c" id="tc"><div class="shade"></div><div class="big">The <span class="t">4 new rules</span> of the AI <span class="o">economy</span></div><div class="tag">PILOTS GO WHERE THE MAP ENDS</div></div></div></div>
+  </div>
+
+  <h2>Title options</h2>
+  <ol class="titles">
+    <li>⭐ <b>The 4 New Rules of the AI Economy</b></li>
+    <li>AI Broke the Old Deal. Here Are the New Rules.</li>
+    <li>$65 → $53: Why Working Hard Stopped Paying (and What Does)</li>
+    <li>Learn to Pilot the Machine: 4 Rules for Your Career in the AI Economy</li>
+  </ol>
+
+  <h2>Description (copy-paste)</h2>
+  <button class="btn" onclick="navigator.clipboard.writeText(document.getElementById('desc').textContent)">📋 Copy description</button>
+  <pre id="desc">Loading…</pre>
+</main>
+<script>
+function fit(){document.querySelectorAll('.wrap').forEach(w=>{const t=w.querySelector('.thumb');t.style.transform=`scale(${w.clientWidth/1280})`})}
+addEventListener('resize',fit);fit();
+const p=new URLSearchParams(location.search).get('export');
+if(p){document.body.classList.add('export');const t=document.getElementById('t'+p);document.body.innerHTML='';document.body.style.margin='0';t.style.transform='none';document.body.appendChild(t);}
+const mmss=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+fetch('/scenes.json').then(r=>r.json()).then(d=>{
+  const keep=['s01','s02','s06','s07','s09','s12','s13','s14','s15','s16'];
+  const ch=d.scenes.filter(s=>keep.includes(s.id)).map(s=>`${mmss(s.start)} ${s.label.replace(/^\d+ · /,'')}`);
+  ch[0]='0:00 '+ch[0].split(' ').slice(1).join(' ');
+  document.getElementById('desc').textContent=
+`If you're not wealthy today, the odds are you never will be. In 1947, $65 of every $100 an American company earned went to workers. Today it's $53, the lowest ever recorded. AI didn't start this, but it's finishing the old deal. Here are the four new rules of the AI economy, with the data behind each one.
+
+🧑‍✈️ Want to train as a Delivery Pilot? Join our Delivery Pilot community on Skool. Students are free at our Eventbrite meetups and in the community.
+👉 Skool: [ADD LINK]
+👉 Eventbrite: [ADD LINK]
+
+Which rule are you focusing on this year? Tell me in the comments.
+
+⏱️ Chapters
+${ch.join('\n')}
+
+📚 Sources
+[ADD VERIFIED SOURCES FROM SPEC.md §5: BLS labour share, Goldman Sachs, Block Q-reports, KKR/Ecolab CoolIT, Indeed Hiring Lab, Harvard study, IBM, Shopify, Salesforce/Intercom/HubSpot pricing, G2 survey, Lovable, Wix/Base44]
+
+#AI #FutureOfWork #DeliveryPilot`;
+});
+</script>
+</body>
+</html>

@@ -1,5 +1,7 @@
 # 🚀 IMPROVEMENTS: taking "The New Rules of the AI Economy" from draft to publish
 
+> **Status (draft-v3, 2026-11-28):** #1 voice ✅ (ElevenLabs George) · #2 music + SFX ✅ · #3 word-timed reveals ✅ · #5 hero imagery ✅ (scenes 06, 09, 15) · #6 thumbnail kit ✅ · #7 captions file ✅ (burned-in still open). What's left: **[TODO.md](TODO.md)**.
+
 Where v2 stands: a clean, readable, data-driven explainer (5:08, 16 scenes) with a **placeholder voice**, **no music or sound design**, **two empty B-roll slots** and **flat vector visuals only**. Most of the remaining gap to a channel-quality video is **sound** and **real imagery**. This doc ranks what to do, how to do it in this repo, and where fal.ai fits.
 
 > Model names and slugs on fal.ai change often. Check [fal.ai/models](https://fal.ai/models) for the current slug and price before wiring one in.

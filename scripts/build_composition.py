@@ -41,6 +41,33 @@ for i, s in enumerate(S):
     t += VO_LEAD + n + GAP
 total = round(T[S[-1]["id"]] + D[S[-1]["id"]], 2)
 
+
+import re as _re
+WORDS = {}
+for _s in S:
+    _f = root / "assets" / f"vo-{_s['id'][1:]}.words.json"
+    WORDS[_s["id"]] = json.load(open(_f)) if _f.exists() else []
+
+def _norm(w):
+    return _re.sub(r"[^a-z0-9]", "", w.lower())
+
+def cue_time(sid, c):
+    """c = fraction of the VO line (float) or 'w:word' / 'w:word#2' (n-th occurrence) → seconds in the scene."""
+    if isinstance(c, str) and c.startswith("w:"):
+        target, _, nth = c[2:].partition("#")
+        nth = int(nth or 1)
+        hits = [w for w in WORDS.get(sid, []) if _norm(w["w"]) == _norm(target)]
+        if len(hits) >= nth:
+            return round(VO_LEAD + hits[nth - 1]["start"], 2)
+        if not WORDS.get(sid):   # phase 1 (Kokoro, no timings): estimate from the word's position in the line
+            toks = vo[sid]["text"].split()
+            idx = [k for k, w in enumerate(toks) if _norm(w) == _norm(target)]
+            if len(idx) >= nth:
+                return round(VO_LEAD + idx[nth - 1] / len(toks) * N[sid], 2)
+        print(f"  ! cue word '{target}' not found in {sid}; using 0.5", flush=True)
+        c = 0.5
+    return round(VO_LEAD + float(c) * N[sid], 2)
+
 # ---------------------------------------------------------------- html
 sections, audios = [], []
 for i, s in enumerate(S):
@@ -51,13 +78,69 @@ for i, s in enumerate(S):
     audios.append(f'<audio id="vo{sid[1:]}" class="clip" src="assets/vo-{sid[1:]}.wav" data-start="{round(T[sid] + VO_LEAD, 2)}" '
                   f'data-duration="{N[sid]}" data-track-index="{20 + i % 2}" data-volume="0.9"></audio>')
 
+import subprocess as _sp2
+def media_elems(s, i):
+    """Root-level hero media for a scene (videos may not nest inside timed sections)."""
+    m = s.get("media"); sid = s["id"]
+    mp4 = root / f"assets/media/{sid}.mp4"
+    if not m or not mp4.exists():
+        return ""
+    last = root / f"assets/media/{sid}.last.jpg"
+    if not last.exists():
+        _sp2.run(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.1", "-i", str(mp4), "-frames:v", "1", "-q:v", "3", str(last)], check=True)
+    vlen = round(float(_sp2.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)], capture_output=True, text=True).stdout) - 0.1, 2)
+    if m["kind"] == "frame":
+        x, y, w, h = m["rect"]
+        clip = f"clip-path:inset({y}px {1920 - x - w}px {1080 - y - h}px {x}px round 28px)"
+        t0 = round(T[sid] + .6, 2); end = T[sid] + D[sid] - OVERLAP
+        vd = min(vlen, round(end - t0, 2))
+        out = f'<video id="v{sid}" class="clip media" src="assets/media/{sid}.mp4" data-start="{t0}" data-duration="{vd}" data-track-index="{40 + i % 2}" muted playsinline style="{clip}"></video>'
+        if end - (t0 + vd) > .05:
+            out += f'\n<div id="h{sid}" class="clip mediahold" data-start="{round(t0 + vd, 2)}" data-duration="{round(end - t0 - vd, 2)}" data-track-index="{42 + i % 2}" style="background-image:url(assets/media/{sid}.last.jpg);{clip}"></div>'
+        return out
+    t0 = T[sid]; end = T[sid] + D[sid]
+    vd = min(vlen, round(D[sid], 2))
+    out = f'<video id="v{sid}" class="clip media" src="assets/media/{sid}.mp4" data-start="{t0}" data-duration="{vd}" data-track-index="{40 + i % 2}" muted playsinline></video>'
+    if end - (t0 + vd) > .05:
+        out += f'\n<div id="h{sid}" class="clip mediahold" data-start="{round(t0 + vd, 2)}" data-duration="{round(end - t0 - vd, 2)}" data-track-index="{42 + i % 2}" style="background-image:url(assets/media/{sid}.last.jpg)"></div>'
+    return out
+
+_ordered = []
+for i, s in enumerate(S):
+    m = media_elems(s, i)
+    if m and s["media"]["kind"] == "bg":
+        _ordered.insert(max(len(_ordered) - 1, 0), m)   # before the previous scene: hidden under it during the wipe
+        _ordered.append(sections[i])
+    elif m:
+        _ordered.append(sections[i]); _ordered.append(m)  # framed: above its own scene
+    else:
+        _ordered.append(sections[i])
+sections = _ordered
+
 js = []
+SFX_FOR = {"pop": ("thud", .32), "count": ("tick", .22), "grow": ("swell", .22), "growX": ("swell", .2), "drain": ("swell", .2)}
+sfx_events = []  # (abs time, name, volume)
+for i, s in enumerate(S):
+    sid = s["id"]
+    if i > 0:
+        sfx_events.append((T[sid], "whoosh", .18))
+    if 'class="rule-banner"' in s["html"] or "rule_banner" in s["html"]:
+        sfx_events.append((T[sid] + .5, "chime", .3))
+    if sid == "s16":
+        sfx_events.append((T[sid] + .2, "rise", .22))
 for s in S:
     sid = s["id"]
     js.append(f'tl=SC.{sid};')
     for sel, kind, frac, extra in s["anims"]:
-        at = round(VO_LEAD + frac * N[sid], 2)
+        at = cue_time(sid, frac)
         full = f'#{sid} {sel}'
+        snd = SFX_FOR.get(kind)
+        if kind == "ride" and "plane" in sel:
+            snd = ("jet", .28)
+        if kind == "fade" and ".cmp .x" in sel:
+            snd = ("marker", .3)
+        if snd and not any(abs(e[0] - (T[sid] + at)) < .35 and e[1] == snd[0] for e in sfx_events):
+            sfx_events.append((round(T[sid] + at, 2), snd[0], snd[1]))
         if kind == "count":
             to, pre, suf, dec = extra[:4]
             frm = extra[4] if len(extra) > 4 else 0
@@ -74,6 +157,21 @@ for s in S:
             js.append(f'fade({json.dumps(full)},{at},{extra});')
         else:
             js.append(f'{kind}({json.dumps(full)},{at});')
+
+sfx_dir = root / "assets/sfx"
+if sfx_dir.exists():
+    import subprocess as _sp
+    _len = {}
+    for k, (t_abs, name, vol) in enumerate(sorted(sfx_events)):
+        f = sfx_dir / f"{name}.wav"
+        if not f.exists():
+            continue
+        if name not in _len:
+            _len[name] = round(float(_sp.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)], capture_output=True, text=True).stdout), 2)
+        audios.append(f'<audio id="sfx{k:03d}" class="clip" src="assets/sfx/{name}.wav" data-start="{t_abs}" data-duration="{min(_len[name], round(total - t_abs, 2))}" data-track-index="{30 + k % 3}" data-volume="{vol}"></audio>')
+if (root / "assets/music.mp3").exists():
+    audios.append(f'<audio id="music" class="clip" src="assets/music.mp3" data-start="0" data-duration="{total}" data-track-index="19" data-volume="1"></audio>')
+(root / "assets/vo.starts.json").write_text(json.dumps({s["id"]: round(T[s["id"]] + VO_LEAD, 2) for s in S}))
 
 CSS = open(root / "scripts/composition.css").read()
 html = f"""<!DOCTYPE html>

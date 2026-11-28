@@ -1,0 +1,23 @@
+{
+ "s06": {
+  "image_model": "fal-ai/nano-banana-2",
+  "video_model": "fal-ai/kling-video/v2.1/standard/image-to-video",
+  "image_prompt": "cinematic macro photograph of a liquid-cooled data centre server rack, transparent coolant tubes with teal liquid, copper cold plates, dark navy environment, soft burnt-orange rim light, shallow depth of field, documentary still, 16:9, no text, no logos",
+  "video_prompt": "very slow smooth camera dolly along the server rack, coolant gently flowing through the tubes, subtle light flicker, calm, cinematic",
+  "image_url": "https://v3b.fal.media/files/b/0ab44a19/8wAEfbYvn7vD1p3PfZf2u_8WHhA3ht.png"
+ },
+ "s09": {
+  "image_model": "fal-ai/nano-banana-2",
+  "video_model": "fal-ai/kling-video/v2.1/standard/image-to-video",
+  "image_prompt": "cinematic view from an airliner cockpit flying above a sea of clouds at dusk, instrument panel softly lit in teal, deep navy sky with a burnt-orange horizon glow, calm and focused, documentary still, 16:9, no text, no logos, no people",
+  "video_prompt": "aircraft flies steadily forward above the clouds, clouds slowly passing below, gentle motion, horizon stays level, cinematic, calm",
+  "image_url": "https://v3b.fal.media/files/b/0ab44a19/npm658xlwlFcTWGJEV3Tm_5293OBaQ.png"
+ },
+ "s15": {
+  "image_model": "fal-ai/nano-banana-2",
+  "video_model": "fal-ai/kling-video/v2.1/standard/image-to-video",
+  "image_prompt": "deep space vista, vast dark navy void with distant stars and a faint teal and amber nebula, a tiny lit planet on the left edge representing the known, enormous unexplored darkness, awe and courage, cinematic, 16:9, no text, no spacecraft",
+  "video_prompt": "slow forward flight through deep space toward the nebula, stars drifting past gently, smooth continuous motion, awe, cinematic",
+  "image_url": "https://v3b.fal.media/files/b/0ab44a19/zLD5bcBRcXcRKyyg28IK8_qtQ6r1j0.png"
+ }
+}

@@ -59,6 +59,12 @@
  ],
  "historical": [
   {
+   "step": "Render draft-v3 (5:14, with 3 hero videos, music + 40 SFX tracks)",
+   "seconds": 303,
+   "media_seconds": 313.8,
+   "note": "0.97× realtime; heavier than v2 because of video decoding and extra audio tracks"
+  },
+  {
    "step": "Download audio (yt-dlp)",
    "seconds": 5,
    "note": "14.5 MB at ~15 MB/s (from the yt-dlp log)"
@@ -70,9 +76,14 @@
    "note": "≈10.5 min for 15.6 min of audio (approx., from the session log)"
   },
   {
-   "step": "Render draft-v1 (5:42)",
-   "seconds": null,
-   "note": "not timed"
+   "step": "fal.ai: ElevenLabs voice (16 lines)",
+   "seconds": 75,
+   "note": "≈4–5 s per line"
+  },
+  {
+   "step": "fal.ai: Kling hero clips (3 in parallel)",
+   "seconds": 240,
+   "note": "≈4 min wall-clock incl. Nano Banana stills"
   }
  ]
 }

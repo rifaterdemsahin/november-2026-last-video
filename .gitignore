@@ -4,3 +4,8 @@ transcripts/*.mp3
 .thumbnails/
 player.template.html.bak
 renders/.*
+.env*
+*.env
+assets/music/
+__pycache__/
+*.pyc

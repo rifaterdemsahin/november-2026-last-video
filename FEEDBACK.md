@@ -56,3 +56,12 @@ Use **https://november-2026-last-video.fly.dev/review.html**: press **N** at any
 ## Draft v2: your notes
 
 Use **https://november-2026-last-video.fly.dev/review.html** (now on v2): press **N**, note, **⌘+Enter**, then **📋 Copy for Claude**.
+
+
+## Round 2 (2026-11-28): "implement the improvements" → draft-v3
+
+Implemented with fal.ai: ElevenLabs voice (George) with word timings, 4-act ducked music bed, 8 auto-placed SFX, 3 Kling hero clips, 3 thumbnails, title/description kit, SRT captions. Remaining gaps → [TODO.md](TODO.md).
+
+## Draft v3: your notes
+
+Use **https://november-2026-last-video.fly.dev/review.html** (now on v3).

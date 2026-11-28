@@ -20,26 +20,63 @@ Follow it top to bottom for a new video. A per-video `SPEC.md` only records what
 
 ---
 
-## 1. Pipeline (inputs → outputs)
+## 1. Pipeline: free first, then pay
+
+**Principle: no money is spent until the words, the structure and the layout are approved.** Every change in Phase 1 costs nothing, so iterate there as much as needed. Paid assets (voice, music, footage) are expensive to throw away: a script change after Phase 2 means paying again for the voice of every changed scene, plus a music remix.
 
 ```
-YouTube URL ─▶ 1 download ─▶ 2 transcribe ─▶ 3 translate+adapt ─▶ 4 voiceover ─▶ 5 compose
-            ─▶ 6 check+snapshot ─▶ 7 render ─▶ 8 ship (commit·push·fly deploy) ─▶ 9 review ─▶ back to 3/4/5
+PHASE 1 · FREE DRAFTS (Kokoro)                                   ┃ GATE ┃  PHASE 2 · PAID POLISH (fal.ai)
+URL → download → transcribe → script → Kokoro VO → compose       ┃  💳  ┃  ElevenLabs VO (+word timings) → music + SFX
+    → check → render draft-vN → ship → review ─┐                 ┃      ┃  → hero media → thumbnails + captions
+                     ▲                          │ (repeat until   ┃      ┃  → render → ship → 1 review → delivery render
+                     └──────── feedback ────────┘  approved)      ┃      ┃
 ```
+
+### 1.1 Phase 1 · free drafts (iterate here)
 
 | # | Step | Command / file | Output |
 |---|---|---|---|
 | 1 | Download audio | `yt-dlp -x --audio-format mp3 -o "%(id)s.%(ext)s" "<URL>"` (inside `transcripts/`) | `transcripts/<id>.mp3` (**git-ignored**) |
 | 2 | Transcribe | `whisper <id>.mp3 --language <tr\|..> --model small --output_format all --output_dir .` | `transcripts/<id>.{txt,srt,vtt,json,tsv}` |
-| 3 | Translate + adapt | Write `scripts/vo.json` by the rules in §4 | 1 English line per scene |
-| 4 | Voiceover | `python3 scripts/make_vo.py` | `assets/vo-NN.wav`, `assets/vo.durations.json` |
-| 5 | Compose | `python3 scripts/build_composition.py` | `index.html`, `scenes.json`, `player.html` |
-| 6 | Check | `npx hyperframes check` then `npx hyperframes snapshot --at <t1,t2,…>` and **look at the frames** | 0 errors; frames read |
-| 7 | Render | `npx hyperframes render -q draft -o renders/draft-vN.mp4` (final: `-q delivery`) | MP4 with AAC audio |
-| 8 | Ship | `git add -A && git commit && git push` → `fly deploy --ha=false` | live at `https://<app>.fly.dev/` |
-| 9 | Review | Reviewer uses `/review.html` → **📋 Copy for Claude** → paste in chat → log in `FEEDBACK.md` | next version |
+| 3 | Script | Write `scripts/vo.json` (§4); visual notes in `visual` | 1 English line per scene |
+| 4 | Voiceover (**free**) | `python3 scripts/make_vo.py` (default `--engine kokoro`, voice `bm_george`) | `assets/vo-NN.wav`, `vo.durations.json` |
+| 5 | Compose | `python3 scripts/build_composition.py` (word cues `w:…` are **estimated** from word position; §6.3) | `index.html`, `scenes.json`, `player.html` |
+| 6 | Check | `npx hyperframes check` + `snapshot --at …`, then **look at the frames** | 0 errors |
+| 7 | Render | `npx hyperframes render -q draft -o renders/draft-vN.mp4` | MP4 |
+| 8 | Ship | commit → push → `fly deploy --ha=false` | live |
+| 9 | Review | `/review.html` → 📋 Copy for Claude → paste → `FEEDBACK.md` → back to 3 / 5 | next draft |
 
-> **Rule: always commit, push and deploy after every change.** No local-only states.
+Phase 1 visuals use only HTML/SVG plus labelled **B-roll placeholders** (`.broll`) where paid or recorded footage will go. No music or SFX yet (or silence): judge the story, not the polish.
+
+### 1.2 The spend gate 💳
+
+Move to Phase 2 only when **all** of these are true, and the creator says so explicitly ("go to fal" / "start spending"):
+
+- [ ] **Script locked:** no more wording changes expected in `vo.json` (each later change re-buys that scene's voice).
+- [ ] **Structure locked:** scene order, rules and CTA approved.
+- [ ] **Layout approved:** every scene's composition and its placeholder slots agreed (which scenes get hero media).
+- [ ] **Facts checked** (or accepted as-is by the creator).
+- [ ] **Budget agreed:** the creator states a limit; one full paid pass is a handful of dollars (see the table, and **check current prices on fal.ai** before the gate).
+- [ ] A `FAL_KEY` is provided for the session (kept in a session-only env file; never committed, never in memory or docs).
+
+### 1.3 Phase 2 · paid polish (fal.ai)
+
+Every paid script **refuses to run without `--paid`**, and every fal call is appended to `perf/fal_calls.jsonl` (endpoint, request id, characters / duration) for cost reconciliation.
+
+| # | Step | Command | fal calls per full pass | Output |
+|---|---|---|---|---|
+| 10 | Voice + word timings | `python3 scripts/make_vo.py --engine elevenlabs --paid` (one scene: `--only sNN`) | 1 per scene (~4–5k characters total) | `assets/vo-NN.wav` + `vo-NN.words.json` |
+| 11 | Re-compose | `python3 scripts/build_composition.py` (word cues now **exact**) | 0 | timings follow the new voice |
+| 12 | Music + SFX | `python3 scripts/make_audio.py --paid` (after VO changes, only `--remix`, which is free) | 4 music cues + 8 SFX, cached | `assets/music.mp3`, `assets/sfx/*.wav` |
+| 13 | Hero media | `python3 scripts/make_media.py --paid` (`--only sNN`) | 1 still + 1 image-to-video clip per hero scene | `assets/media/sNN.mp4` |
+| 14 | Thumbnails | `python3 scripts/make_thumbs.py --paid` → `/thumbnails.html` → headless-Chrome export | 3 stills | `renders/thumb-*.png` |
+| 15 | Captions | `python3 scripts/make_captions.py` (free; uses the word timings) | 0 | `captions/en.srt` |
+| 16 | Render, ship, review | as steps 6–9, **one** review round on the polish (levels, music, media) | 0 | `draft-vN.mp4` |
+| 17 | Delivery | `npx hyperframes render -q delivery -o renders/final.mp4` | 0 | publishable MP4 |
+
+**Re-spend rules in Phase 2:** a wording change re-voices only the changed scenes (`--only`), then `make_audio.py --remix` (free). A layout change is free. A new hero clip costs one still plus one clip. Never regenerate cached SFX or music (`--force`) unless the creator asks.
+
+> **Rule: always commit, push and deploy after every change, in both phases.** No local-only states.
 
 ### Tooling setup (macOS, once)
 
@@ -194,14 +231,28 @@ Allowed **as characters** (riders on a chart, a 🎓 in a CTA) when they carry m
 
 ---
 
+## 4b. fal.ai, Phase 2 only (FAL_KEY in a session-only env file, never committed)
+
+| Need | Endpoint | Notes |
+|---|---|---|
+| Voice | `fal-ai/elevenlabs/tts/multilingual-v2`, voice `George`, `timestamps: true` | character timestamps → word timings → `w:` cues + SRT |
+| SFX | `fal-ai/elevenlabs/sound-effects/v2` | ~4 s per effect; `fal-ai/elevenlabs/sound-effects` (v1) failed |
+| Music | `cassetteai/music-generator` (`prompt`, `duration` s) | one cue per act, 15–35 s generation each |
+| Stills | `fal-ai/nano-banana-2` (`aspect_ratio: 16:9`) | never ask for text inside images |
+| Motion | `fal-ai/kling-video/v2.1/standard/image-to-video` (`duration: "10"`) | animate an approved still; slow camera moves hold well on the last frame |
+
+Client: `scripts/fal_client.py` (stdlib queue client: submit → poll → download).
+
 ## 5. Voiceover
 
-| | Draft | Final |
+| | Phase 1 · free drafts | Phase 2 · paid polish |
 |---|---|---|
-| Engine | Kokoro (local, free): `npx hyperframes tts "<text>" -v bm_george -o assets/vo-NN.wav` | HeyGen Voice Turbo or a voice clone (`npx hyperframes auth login`) |
-| Voice | `bm_george` (British male), speed 1.0 | the creator's own voice |
+| Engine | **Kokoro** (local, free): `make_vo.py` default | **ElevenLabs George via fal**: `make_vo.py --engine elevenlabs --paid`, or the creator's voice clone |
+| Voice | `bm_george` (British male), speed 1.0 | `George` (British storyteller) or the creator's own voice |
+| Word timings | estimated (word position ÷ words × line length) | exact (ElevenLabs character timestamps) |
 | Level | track `data-volume="0.9"`, mean ≈ −22 dB, peak ≈ −5 dB | same |
-| Music | none in drafts | underscore bed at −18 dB under voice, ducked on lines |
+| Music | none (judge the story, not the polish) | 4 act cues, crossfaded 3 s, side-chain ducked (ratio 6, release 600 ms), bed at about −30 LUFS under a −18 LUFS voice |
+| SFX | auto-placed by cue kind: wipe → whoosh .18 · pop → thud .32 · count → tick .22 · bars → swell .2 · plane ride → jet .28 · strike → marker .3 · rule banner → chime .3 | |
 
 One WAV per scene. Durations are measured and written to `assets/vo.durations.json`; **timing is derived from them, never typed by hand.**
 
@@ -241,7 +292,7 @@ total      = start[last] + dur[last]
 
 ### 6.3 Cues
 
-Each reveal is cued as a **fraction of its scene's voice line**: `(selector, kind, fraction, extra)`. Reveal a thing **when the voice names it**: estimate where the word falls in the line (word index ÷ word count). v2+: transcribe the VO (`npx hyperframes transcribe`) and cue on word timestamps.
+Each reveal is cued `(selector, kind, cue, extra)`, where `cue` is a **fraction** of the voice line or a **word cue** `"w:word"` / `"w:word#2"` (n-th occurrence), resolved from the ElevenLabs word timings in Phase 2, and **estimated from the word's position in the line** in Phase 1 (Kokoro gives no timings). Write word cues from the start, so they become exact automatically when the paid voice arrives. Put them in `WORD_CUES` in `scenes.py`. **Reveal a thing on the word that names it.**
 
 Selector rules: scope everything under the scene id. To pick the *n*-th match use `"selector@n"` (0-based). **Never use `:nth-of-type` on `.card`**, because it counts every `div` in the scene and silently matches nothing.
 
@@ -293,7 +344,7 @@ S.append(dict(
    - voice / script → `vo.json` → `make_vo.py`
    - visual / timing → `build_composition.py` / `composition.css`
    - fact → `SPEC.md §Sources` + the scene's `.src`
-4. Rebuild → `make_final_script.py` → check → render `draft-v(N+1).mp4` → bump `VERSION` + MP4 path in `review.html` and the title in `player.template.html` → commit, push, deploy.
+4. **Phase 1:** rebuild with Kokoro (free). **Phase 2:** re-voice only the changed scenes (`make_vo.py --engine elevenlabs --paid --only sNN`), then `make_audio.py --remix`. Then `make_final_script.py` → check → render `draft-v(N+1).mp4` → bump `VERSION` + MP4 path in `review.html` and the title in `player.template.html` → commit, push, deploy.
 5. A larger rewrite (a retention brief) → keep the previous `vo.json` as `scripts/vo.vN.json` and log the brief and each note → change in `FEEDBACK.md`.
 
 ---
@@ -306,13 +357,20 @@ neon, glow, lens flares, particles · purple/blue gradients, glass cards · ever
 
 ## 12. New video checklist
 
-- [ ] New repo; copy `MASTER_SPEC.md`, `scripts/`, `player.template.html`, `review.html`, `nginx.conf`, `Dockerfile`, `.dockerignore`, `.gitignore`, `package.json`, `hyperframes.json`, `CLAUDE.md`; set the `fly.toml` app name
-- [ ] Download and transcribe the source (§1.1–2)
+**Phase 1 · free**
+- [ ] New repo; copy `MASTER_SPEC.md`, `scripts/`, `player.template.html`, `review.html`, `performance.html`, `thumbnails.html`, `nginx.conf`, `Dockerfile`, `.dockerignore`, `.gitignore`, `package.json`, `hyperframes.json`, `CLAUDE.md`; set the `fly.toml` app name
+- [ ] Download and transcribe the source (§1.1 steps 1–2)
 - [ ] Write `SPEC.md` (source, thesis, scene table, ASR fixes, sources to verify)
-- [ ] Write `scripts/vo.json` (§4) → `make_vo.py`
-- [ ] Write the scenes in `build_composition.py` (§3.5 components, §6 cues) → build
-- [ ] QA gate (§8)
-- [ ] Render `draft-v1.mp4`
-- [ ] Update README links; commit → push → `fly apps create` → `fly deploy`
-- [ ] Send `/review.html`; loop (§10)
-- [ ] Before publishing: verify every source, swap in the final voice, add music, confirm rights
+- [ ] Write `scripts/vo.json` (§4) → `make_vo.py` (Kokoro)
+- [ ] Write the scenes and `WORD_CUES` in `scripts/scenes.py` (§3.5 components, §6 cues), with `.broll` placeholders for future footage → build
+- [ ] QA gate (§8) → render `draft-v1.mp4` → commit, push, `fly apps create`, `fly deploy`
+- [ ] Review loop (§10) until the script, structure and layout are approved
+
+**💳 Gate (§1.2):** explicit go-ahead, a budget, a `FAL_KEY`
+
+**Phase 2 · paid**
+- [ ] `make_vo.py --engine elevenlabs --paid` → build (exact word cues)
+- [ ] `make_audio.py --paid` → `make_media.py --paid` → `make_thumbs.py --paid` → `make_captions.py`
+- [ ] Wire hero media (`media={...}` in `scenes.py`) → QA gate → render → ship
+- [ ] One polish review → fix → `render -q delivery`
+- [ ] Reconcile spend from `perf/fal_calls.jsonl`; fill in the description links and sources; mark AI content on upload

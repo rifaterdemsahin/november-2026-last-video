@@ -9,10 +9,12 @@ start = {s["id"]: s["start"] for s in sc["scenes"]}
 def tc(t): return f"{int(t//60):02d}:{t%60:04.1f}"
 def strip(s): return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
 words = sum(len(v["text"].split()) for v in vo)
+_e = json.load(open(root / "assets/vo.engine.json")) if (root / "assets/vo.engine.json").exists() else {"engine": "kokoro", "voice": "bm_george"}
+eng = f"{_e['engine']} · {_e['voice']}"
 out = [
  "# 🎙️ FINAL SCRIPT: The New Rules of the AI Economy",
  "",
- f"**Version:** draft-v2 · **Runtime:** {tc(sc['total'])} · **Scenes:** {len(vo)} · **Narration:** {words} words · **Voice:** Kokoro `bm_george` (placeholder) · see [IMPROVEMENTS.md](IMPROVEMENTS.md)",
+ f"**Version:** draft-v3 · **Runtime:** {tc(sc['total'])} · **Scenes:** {len(vo)} · **Narration:** {words} words · **Voice:** {eng} · see [TODO.md](TODO.md)",
  "",
  "**Based on:** a Turkish-language talk, rewritten for English viewers (v2: retention edit + round-1 feedback). Style and process: [MASTER_SPEC.md](MASTER_SPEC.md) · figures to verify: [SPEC.md §5](SPEC.md).",
  "",

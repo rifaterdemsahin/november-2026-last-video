@@ -1,6 +1,6 @@
 # 🎙️ FINAL SCRIPT: The New Rules of the AI Economy
 
-**Version:** draft-v2 · **Runtime:** 05:08.4 · **Scenes:** 16 · **Narration:** 763 words · **Voice:** Kokoro `bm_george` (placeholder) · see [IMPROVEMENTS.md](IMPROVEMENTS.md)
+**Version:** draft-v3 · **Runtime:** 05:13.8 · **Scenes:** 16 · **Narration:** 763 words · **Voice:** elevenlabs · George · see [TODO.md](TODO.md)
 
 **Based on:** a Turkish-language talk, rewritten for English viewers (v2: retention edit + round-1 feedback). Style and process: [MASTER_SPEC.md](MASTER_SPEC.md) · figures to verify: [SPEC.md §5](SPEC.md).
 
@@ -47,7 +47,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 ## Shooting script (scene by scene)
 
 ### 01 · Hook: the $100 split
-`00:00.0 → 00:17.2` · 16.8 s voice · 44 words · light scene
+`00:00.0 → 00:16.5` · 16.1 s voice · 44 words · light scene
 
 **On screen:** OF EVERY $100 A US COMPANY EARNS · *Not wealthy today? You may never be.*
 
@@ -56,7 +56,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** If you're not wealthy today, the odds are you never will be. Here's the proof. In 1947, out of every hundred dollars an American company earned, about sixty five went to the people doing the work. Today it's fifty three. The lowest ever recorded.
 
 ### 02 · The old deal is dead + four rules
-`00:18.2 → 00:32.6` · 14.1 s voice · 44 words · light scene
+`00:17.5 → 00:32.5` · 14.6 s voice · 44 words · light scene
 
 **On screen:** THE OLD DEAL · *Rich and poor grew together. Not anymore.*
 
@@ -65,7 +65,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** For decades, the rich and everyone else grew together. That deal is dead, and AI just finished it off. But this isn't a funeral. It's a new game, with four new rules. Learn them, and this could be the best decade of your career.
 
 ### 03 · 2050: still falling
-`00:33.6 → 00:49.9` · 15.8 s voice · 36 words · light scene
+`00:33.5 → 00:50.8` · 16.9 s voice · 36 words · light scene
 
 **On screen:** LABOUR'S SHARE IN 2050 · FORECASTS · *And it's still falling.*
 
@@ -74,7 +74,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** And it isn't bottoming out. Asked about 2050, economists expect labour's share to fall to fifty percent. If AI moves fast, forty five. The AI experts' own fast scenario? Forty. Goldman Sachs points the same way.
 
 ### 04 · Block: fewer people, more profit
-`00:50.9 → 01:07.6` · 16.3 s voice · 44 words · light scene
+`00:51.8 → 01:10.4` · 18.2 s voice · 44 words · light scene
 
 **On screen:** BLOCK (CASH APP) · *Fewer people. More profit.*
 
@@ -83,7 +83,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** You can already see it. Block, the company behind Cash App, cut staff by about forty percent and pointed to AI. Gross profit? Up twenty four percent. Some analysts call it plain cost cutting. Either way, the pattern is clear. Fewer people. More profit.
 
 ### 05 · Your price is the cheapest alternative
-`01:08.6 → 01:23.1` · 14.1 s voice · 40 words · dark scene
+`01:11.4 → 01:25.0` · 13.3 s voice · 40 words · dark scene
 
 **On screen:** HOW YOUR SALARY IS SET · *Your pay = the cheapest option that could do your job.*
 
@@ -92,7 +92,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** Here's why. Your pay is set by the cheapest option that could do your job. Every year, that option gets cheaper. So every year, your bargaining power melts. Your labour isn't worthless. But on its own, it's no longer enough.
 
 ### 06 · Rule 1: Own a piece of the work · CoolIT
-`01:24.1 → 01:45.7` · 21.2 s voice · 58 words · light scene
+`01:26.0 → 01:48.6` · 22.1 s voice · 58 words · light scene
 
 **On screen:** COOLIT SYSTEMS · CANADA · *RULE 1Own a piece of the work.*
 
@@ -101,7 +101,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** Rule one: own a piece of the work. CoolIT, in Canada, cools data centre chips with liquid. When KKR bought it, they gave employees a stake. Then Ecolab bought the company for four point seven five billion dollars. The average worker walked away with about two hundred and forty thousand. Same job. The difference? They owned a slice.
 
 ### 07 · Pattern interrupt: the one number
-`01:46.7 → 02:03.9` · 16.8 s voice · 40 words · light scene
+`01:49.5 → 02:05.7` · 15.7 s voice · 40 words · light scene
 
 **On screen:** QUICK BREATH · *Too many numbers? Remember one.*
 
@@ -110,7 +110,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** Okay. That's a lot of numbers. So here's the only one you need to remember. Since late 2022, American workers produced ten point six percent more per hour. Company profits rose thirty eight percent. Median pay, after inflation? Two percent.
 
 ### 08 · Who owns it + open loop
-`02:04.9 → 02:21.0` · 15.7 s voice · 46 words · light scene
+`02:06.7 → 02:23.2` · 16.2 s voice · 46 words · light scene
 
 **On screen:** WHO OWNS THE STOCK · USA · *The AI dividend went to owners.*
 
@@ -119,7 +119,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** The AI dividend went to owners. The top ten percent hold about eighty eight percent of all stock. The bottom half? Less than one percent. So what if you own nothing? No shares. No capital. You still have one source of leverage. And that's rule two.
 
 ### 09 · Rule 2: Learn to pilot the machine
-`02:22.0 → 02:39.0` · 16.6 s voice · 50 words · dark scene
+`02:24.2 → 02:41.9` · 17.2 s voice · 50 words · dark scene
 
 **On screen:** AI IS AN ENGINE · *RULE 2Learn to pilot the machine.*
 
@@ -128,7 +128,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** Rule two: learn to pilot the machine. AI is an engine. Powerful, tireless, and completely lost without a pilot. Put it in the hands of someone who knows the route, and they arrive at light speed. Put it in the hands of someone who doesn't, and it flies in circles.
 
 ### 10 · The market pays pilots
-`02:40.0 → 03:02.4` · 22.0 s voice · 56 words · light scene
+`02:42.9 → 03:04.2` · 20.9 s voice · 56 words · light scene
 
 **On screen:** THE JOB MARKET SAYS IT · *The market already pays pilots.*
 
@@ -137,7 +137,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** The job market already pays pilots. Senior postings on Indeed are up nineteen percent. Entry level postings are down four. Harvard researchers found junior headcount down about nine percent at firms using AI, while seniors held steady. And people who blindly trusted AI on the wrong task were nineteen points less likely to get it right.
 
 ### 11 · Who trains the next pilot?
-`03:03.4 → 03:21.3` · 17.6 s voice · 46 words · light scene
+`03:05.2 → 03:23.8` · 18.2 s voice · 46 words · light scene
 
 **On screen:** THE PIPELINE PROBLEM · *Who trains the next pilot?*
 
@@ -146,7 +146,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** But every pilot started as a trainee. If machines take the trainee work, who becomes the next pilot? A few companies get it. IBM is tripling graduate hiring. Shopify went from about a hundred interns to a thousand. Stop training juniors, and the well runs dry.
 
 ### 12 · Rule 3: Sell outcomes, not hours or code
-`03:22.3 → 03:43.6` · 20.8 s voice · 53 words · light scene
+`03:24.8 → 03:46.3` · 21.1 s voice · 53 words · light scene
 
 **On screen:** WHAT THE CUSTOMER PAYS FOR · *RULE 3Sell outcomes, not hours or code.*
 
@@ -155,7 +155,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** Rule three: sell outcomes and distribution, not hours or code. Salesforce charges two dollars when its AI agent resolves a case, and nothing if a human has to step in. Intercom charges ninety nine cents per resolution. HubSpot and Zendesk followed. Only nine percent of buyers still think paying per seat is fair.
 
 ### 13 · Building is cheap, customers are expensive
-`03:44.6 → 03:57.4` · 12.4 s voice · 30 words · light scene
+`03:47.3 → 04:00.2` · 12.4 s voice · 30 words · light scene
 
 **On screen:** BUILDING IS NEARLY FREE · *The product is cheap. The customer is expensive.*
 
@@ -164,7 +164,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** Because building is nearly free now. Lovable sees over a million new projects every week. App launches doubled. Downloads grew two percent. The product is cheap. The customer is expensive.
 
 ### 14 · Base44: distribution wins
-`03:58.4 → 04:17.9` · 19.1 s voice · 48 words · dark scene
+`04:01.2 → 04:21.1` · 19.6 s voice · 48 words · dark scene
 
 **On screen:** BASE44 · BUILT IN PUBLIC · *Distribution beat the product.*
 
@@ -173,7 +173,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** Base44 proves it. One founder. No outside money. Up against bigger rivals. His edge was distribution. He built in public, every single day, on LinkedIn and X. A quarter of a million users in six months. Then Wix bought it for eighty million dollars upfront. Team size: eight.
 
 ### 15 · Rule 4: Chase meaningful things
-`04:18.9 → 04:41.0` · 21.7 s voice · 59 words · dark scene
+`04:22.1 → 04:44.3` · 21.7 s voice · 59 words · dark scene
 
 **On screen:** THE UNKNOWN IS BIGGER THAN THE KNOWN · *RULE 4Chase meaningful things.*
 
@@ -182,7 +182,7 @@ So, the four new rules. Own a piece of the work. Learn to pilot the machine. Sel
 **Narrator:** Rule four: chase meaningful things. AI makes the known cheap. But there is far more unknown in the universe than known, and reaching it takes pilots. Delivery pilots, who direct the machines toward something that matters. The resources will go to pilots with a mission, who genuinely need them. And piloting takes courage. Pilots fly where the map ends.
 
 ### 16 · The four rules + join Delivery Pilot
-`04:42.0 → 05:04.4` · 21.9 s voice · 69 words · dark scene
+`04:45.3 → 05:09.7` · 24.1 s voice · 69 words · dark scene
 
 **On screen:** THE FOUR NEW RULES · *Which rule is yours this year?*
 

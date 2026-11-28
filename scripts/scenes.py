@@ -97,11 +97,11 @@ S.append(dict(id="s05", dark=True, rule=0, kick="HOW YOUR SALARY IS SET", html="
 """, anims=[(".ln", "draw", 0.3, 4), (".notenough", "rise", 0.8, None)]))
 
 # 06 ── RULE 1 · CoolIT ─────────────────────────────────────────────────────
-S.append(dict(id="s06", dark=False, rule=1, kick="COOLIT SYSTEMS · CANADA", html=rule_banner(1, "Own a piece of the work.") + """
-<svg width="460" height="460" viewBox="-230 -230 460 460" style="position:absolute;left:120px;top:360px">
+S.append(dict(id="s06", dark=False, rule=1, kick="COOLIT SYSTEMS · CANADA", media={"kind": "frame", "rect": [96, 330, 560, 600]}, html=rule_banner(1, "Own a piece of the work.") + """
+<svg width="220" height="220" viewBox="-230 -230 460 460" style="position:absolute;left:1590px;top:740px">
 <circle r="200" fill="#0E1626"/>
 <path class="slice" d="M0 0 L200 0 A200 200 0 0 1 61.8 190.2 Z" fill="#08897C"/>
-<text x="0" y="-10" text-anchor="middle" font-family="JetBrains Mono" font-size="28" fill="#F3F0E8">THE COMPANY</text>
+
 </svg>
 <div class="card e1" style="left:700px;top:360px;width:520px;height:300px"><div class="mono gr" style="font-size:28px">SOLD TO ECOLAB</div><div class="num" style="font-size:110px;margin-top:24px">$4.75B</div></div>
 <div class="card e2" style="left:1280px;top:360px;width:544px;height:300px;border-color:#08897C"><div class="mono tl" style="font-size:28px">AVG PER EMPLOYEE</div><div class="num tl c1" style="font-size:110px;margin-top:24px">$0k</div></div>
@@ -135,7 +135,7 @@ S.append(dict(id="s08", dark=False, rule=1, kick="WHO OWNS THE STOCK · USA", ht
             (".loop", "riseX", 0.62, None)]))
 
 # 09 ── RULE 2 · pilot the machine ──────────────────────────────────────────
-S.append(dict(id="s09", dark=True, rule=2, kick="AI IS AN ENGINE", html=rule_banner(2, "Learn to pilot the machine.") + f"""
+S.append(dict(id="s09", dark=True, rule=2, kick="AI IS AN ENGINE", media={"kind": "bg"}, html='<div class="bgshade"></div>' + rule_banner(2, "Learn to pilot the machine.") + f"""
 <svg width="1728" height="560" viewBox="0 0 1728 560" style="position:absolute;left:96px;top:380px">
 <path class="ln w" pathLength="1" d="M60 300 C160 120 300 120 300 260 S160 420 260 420 S480 300 420 200 S300 60 520 120 S700 420 600 440 S480 300 640 260" fill="none" stroke="#E5470E" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 18"/>
 <path class="ln s" id="s09route" pathLength="1" d="M60 300 C500 300 1100 300 1540 300" fill="none" stroke="#0BB5A4" stroke-width="10" stroke-linecap="round"/>
@@ -211,7 +211,7 @@ S.append(dict(id="s14", dark=True, rule=3, kick="BASE44 · BUILT IN PUBLIC", htm
             (".st@2", "riseX", 0.6, None), (".st@3", "riseX", 0.74, None), (".st@4", "riseX", 0.9, None)]))
 
 # 15 ── RULE 4 · meaningful ─────────────────────────────────────────────────
-S.append(dict(id="s15", dark=True, rule=4, kick="THE UNKNOWN IS BIGGER THAN THE KNOWN", html=rule_banner(4, "Chase meaningful things.") + f"""
+S.append(dict(id="s15", dark=True, rule=4, kick="THE UNKNOWN IS BIGGER THAN THE KNOWN", media={"kind": "bg"}, html='<div class="bgshade light"></div>' + rule_banner(4, "Chase meaningful things.") + f"""
 <svg class="sky" width="1920" height="760" viewBox="0 0 1920 760" style="position:absolute;left:0;top:320px">
 {stars(15, 140, 1920, 760)}
 <circle class="known" cx="360" cy="430" r="150" fill="rgba(11,181,164,.18)" stroke="#0BB5A4" stroke-width="4"/>
@@ -241,3 +241,38 @@ S.append(dict(id="s16", dark=True, rule=5, kick="THE FOUR NEW RULES", html="""
 </div>
 """, anims=[(".r@0", "riseX", 0.04, None), (".r@1", "riseX", 0.1, None), (".r@2", "riseX", 0.16, None), (".r@3", "riseX", 0.22, None),
             (".skool", "riseX", 0.5, None)]))
+
+
+# ── word cues (v3): reveal on the spoken word. selector → cue, or a list of cues for repeated selectors (in order).
+WORD_CUES = {
+ "s01": {".bill": "w:proof", ".y1": ["w:1947", "w:today#2"], ".c1": ["w:hundred", "w:today#2"], ".c2": ["w:hundred", "w:today#2"],
+         ".y2": "w:today#2", ".seg.wk": "w:today#2", ".seg.ow": "w:today#2"},
+ "s02": {".split": "w:dead", ".t3": "w:dead", ".stamp": "w:ai", ".la": "w:together", ".lb": "w:together", ".promise": "w:four"},
+ "s03": {".col@0": "w:2050", ".col@1": "w:fifty", ".col@2": "w:forty", ".col@3": "w:forty#2", ".gs": "w:goldman"},
+ "s04": {".k1": "w:block", ".c1": "w:cut", ".k2": "w:gross", ".c2": "w:up", ".chip": "w:analysts"},
+ "s05": {".ln": "w:every", ".notenough": "w:own"},
+ "s06": {".slice": "w:stake", ".e1": "w:ecolab", ".e2": "w:average", ".c1": "w:walked", ".s1": "w:same"},
+ "s07": {".r1": "w:since", ".r1 .hb": "w:produced", ".r2": "w:company", ".r2 .hb": "w:rose", ".r3": "w:median", ".r3 .hb": "w:two"},
+ "s08": {".own-bar .top": "w:top", ".own-bar .mid": "w:eighty", ".own-bar .bot": "w:bottom", ".loop": "w:nothing"},
+ "s09": {".ln.s": "w:knows", ".plane": "w:knows", ".dest": "w:arrive", ".ts": "w:arrive", ".ln.w": "w:doesnt", ".tw": "w:circles"},
+ "s10": {".m1": "w:senior", ".m2": "w:entry", ".m3": "w:harvard", ".m4": "w:blindly"},
+ "s11": {".water": "w:machines", ".w1": "w:ibm", ".w2": "w:shopify", ".w3": "w:stop"},
+ "s12": {".cmp.old": "w:not", ".cmp .x": "w:hours", ".l1": "w:salesforce", ".l2": "w:nothing", ".l3": "w:intercom", ".l4": "w:hubspot"},
+ "s13": {".broll": "w:lovable", ".v1": "w:million", ".v2": "w:app", ".v3": "w:downloads"},
+ "s14": {".st@0": "w:founder", ".st@1": "w:outside", ".broll": "w:public", ".st@2": "w:quarter", ".st@3": "w:wix", ".st@4": "w:team"},
+ "s15": {".known": "w:known", ".unk": "w:unknown", ".route": "w:reaching", ".plane": "w:reaching", ".brave": "w:courage"},
+ "s16": {".r@0": "w:own", ".r@1": "w:learn", ".r@2": "w:sell", ".r@3": "w:chase", ".skool": "w:join"},
+}
+
+for _sc in S:
+    _map = WORD_CUES.get(_sc["id"], {})
+    _seen = {}
+    _new = []
+    for sel, kind, cue, extra in _sc["anims"]:
+        c = _map.get(sel)
+        if isinstance(c, list):
+            i = _seen.get(sel, 0)
+            _seen[sel] = i + 1
+            c = c[i] if i < len(c) else None
+        _new.append((sel, kind, c or cue, extra))
+    _sc["anims"] = _new

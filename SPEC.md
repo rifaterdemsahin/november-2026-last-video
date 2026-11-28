@@ -1,6 +1,8 @@
-# 📐 SPEC: The New Rules of the AI Economy (Draft v2)
+# 📐 SPEC: The New Rules of the AI Economy (Draft v3)
 
 > Style, pipeline and rules: see [MASTER_SPEC.md](MASTER_SPEC.md). This file holds only what is specific to this video.
+
+**Phase history:** Phase 1 (free, Kokoro) = draft-v1 and draft-v2 (round 1 feedback + retention rewrite). Spend gate passed 2026-11-28 (creator: "implement improvements", FAL_KEY provided). Phase 2 (fal.ai) = draft-v3: ElevenLabs voice, music, SFX, hero media, thumbnails.
 
 This spec follows the same pipeline as [junior-dev-pilots](https://github.com/rifaterdemsahin/junior-dev-pilots): a plan → an English script → a HyperFrames composition (`index.html`) → a web player (`player.html`) on Fly.io → an MP4 render.
 

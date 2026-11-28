@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>💸 The New Rules of the AI Economy (Draft v2)</title>
+<title>💸 The New Rules of the AI Economy (Draft v3)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
@@ -236,22 +236,23 @@
 <div class="app">
   <header>
     <div class="brand">
-      <span>💸 The New Rules of the AI Economy (Draft v2)</span>
+      <span>💸 The New Rules of the AI Economy (Draft v3)</span>
       <span class="badge">HYPERFRAMES PLAYER</span>
     </div>
     <div class="header-links">
       <a href="/SPEC.md" target="_blank">📐 Spec</a>
       <a href="/review.html">📝 Give feedback</a>
       <a href="/performance.html">⏱️ Performance</a>
+      <a href="/thumbnails.html">🖼️ Thumbnails</a>
       <a href="/transcripts/RxfM8iWtZro.txt" target="_blank">🇹🇷 Transcript</a>
-      <a href="/renders/draft-v2.mp4" target="_blank">🎬 MP4</a>
+      <a href="/renders/draft-v3.mp4" target="_blank">🎬 MP4</a>
       <a href="https://github.com/rifaterdemsahin/november-2026-last-video" target="_blank">🐙 GitHub</a>
     </div>
   </header>
 
   <div class="stage-wrap" id="stageWrap">
     <div class="stage-box" id="stageBox">
-      <iframe id="compFrame" src="/index.html" title="The New Rules of the AI Economy (Draft v2)"></iframe>
+      <iframe id="compFrame" src="/index.html" title="The New Rules of the AI Economy (Draft v3)"></iframe>
       <div class="play-overlay" id="playOverlay">
         <div class="big-play">▶</div>
         <div class="play-hint">CLICK TO LAUNCH FLIGHT DECK (WITH AUDIO)</div>
@@ -308,6 +309,7 @@ let lastFrameTs = null;
 let timeline = null;
 let sceneEls = [];
 let audioEls = [];
+let videoEls = [];
 
 function fitStage() {
   const pad = 24;
@@ -354,6 +356,22 @@ function syncAudio(t, forceSeek = false) {
   }
 }
 
+function syncVideo(t, force = false) {
+  for (const v of videoEls) {
+    const active = t >= v.start && t < v.end;
+    if (active) {
+      const target = t - v.start;
+      if (force || !isPlaying || Math.abs(v.el.currentTime - target) > 0.3) {
+        try { v.el.currentTime = Math.max(0, target); } catch (_) {}
+      }
+      if (isPlaying && v.el.paused) v.el.play().catch(() => {});
+      if (!isPlaying && !v.el.paused) v.el.pause();
+    } else if (!v.el.paused) {
+      v.el.pause();
+    }
+  }
+}
+
 function seekTo(t, forceAudioSeek = true) {
   currentTime = Math.max(0, Math.min(TOTAL_DURATION, t));
   if (timeline) {
@@ -361,6 +379,7 @@ function seekTo(t, forceAudioSeek = true) {
   }
   updateSceneVisibility(currentTime);
   syncAudio(currentTime, forceAudioSeek);
+  syncVideo(currentTime, forceAudioSeek);
   scrubber.value = currentTime;
   timeDisplay.textContent = `${fmtTime(currentTime)} / ${fmtTime(TOTAL_DURATION)}`;
 
@@ -399,6 +418,9 @@ function setPlaying(play) {
     for (const a of audioEls) {
       if (!a.el.paused) a.el.pause();
     }
+    for (const v of videoEls) {
+      if (!v.el.paused) v.el.pause();
+    }
   } else {
     if (currentTime >= TOTAL_DURATION - 0.1) currentTime = 0;
     syncAudio(currentTime, true);
@@ -428,6 +450,13 @@ compFrame.addEventListener('load', () => {
     const volume = parseFloat(el.dataset.volume || '0.85');
     el.preload = 'auto';
     return { el, start, end: start + dur, volume };
+  });
+
+  videoEls = Array.from(doc.querySelectorAll('video.clip')).map(el => {
+    const start = parseFloat(el.dataset.start || '0');
+    const dur = parseFloat(el.dataset.duration || '10');
+    el.muted = true; el.preload = 'auto';
+    return { el, start, end: start + dur };
   });
 
   const waitForTimeline = () => {
