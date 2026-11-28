@@ -1,7 +1,11 @@
 # 🧪 A/B test kit: thumbnails and titles
 
 Part of the master spec ([MASTER_SPEC.md §9b](../MASTER_SPEC.md), [docs/YOUTUBE_UPLOAD.md](YOUTUBE_UPLOAD.md)).
-Video: **The 4 New Rules of the AI Economy**, https://studio.youtube.com/video/mJn4_SS80xc/edit (private).
+Video: **The 4 New Rules of the AI Economy**: ✅ **PUBLISHED (public)**
+- Watch: https://youtu.be/mJn4_SS80xc
+- Studio: https://studio.youtube.com/video/mJn4_SS80xc/edit
+
+> ⚠️ **Metadata A/B testing is a manual step for the creator (Rifat), done in YouTube Studio.** The YouTube Data API cannot start or read Test & Compare (thumbnail or title tests), so the pipeline only prepares the variants below. Starting the test, watching results and applying the winner are done by hand in Studio.
 
 ## What's already done via the API
 
@@ -14,7 +18,7 @@ Video: **The 4 New Rules of the AI Economy**, https://studio.youtube.com/video/m
 | Thumbnail | **A** set as the default |
 | Captions | English (`captions/en.srt`) serving |
 | Embedding | on (so the fly.io site can embed it) |
-| Visibility | **private** |
+| Visibility | **public** (published by the creator, 2026-11-28) |
 
 Re-push any metadata change: edit `scripts/make_youtube_meta.py` → `python3 scripts/make_youtube_meta.py` → `python3 -I scripts/publish_youtube.py update mJn4_SS80xc --go` (add `--thumb renders/ab/thumb-B.jpg` to swap the default thumbnail).
 
@@ -47,11 +51,11 @@ If your Studio offers title testing in Test & Compare, test 1 vs 2 vs 3. Otherwi
 
 Pairing that keeps title and thumbnail from repeating each other: title 1 + thumbnail A (number), or title 3 + thumbnail C (the rules).
 
-## Before going public
+## Go-live checklist (remaining items are manual, in Studio)
 
 - [ ] Sources added to the description (replace the "being verified" line)
 - [ ] Eventbrite link added (Skool link ✅ already in)
 - [ ] "Altered or synthetic content" set to **Yes**
 - [ ] Test & Compare started with A / B / C
 - [ ] End screen: subscribe + Delivery Pilot link; cards at the Base44 (≈4:30) and CTA (≈5:15) moments
-- [ ] Visibility → Public (or schedule)
+- [x] Visibility → Public ✅ published 2026-11-28

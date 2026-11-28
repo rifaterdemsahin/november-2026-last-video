@@ -366,7 +366,7 @@ S.append(dict(
 
 ## 9b. Publishing to YouTube (private first)
 
-**Full guide: [`docs/YOUTUBE_UPLOAD.md`](docs/YOUTUBE_UPLOAD.md)** (parts, one-time setup, what an upload does, the go-public checklist, reuse in future projects, troubleshooting). Proven on 2026-11-28: draft-v6 uploaded privately to the rifaterdemsahin channel.
+**Full guide: [`docs/YOUTUBE_UPLOAD.md`](docs/YOUTUBE_UPLOAD.md)** (parts, one-time setup, what an upload does, the go-public checklist, reuse in future projects, troubleshooting). Proven on 2026-11-28: draft-v7 uploaded privately, then **published** by the creator: https://youtu.be/mJn4_SS80xc. **Metadata A/B testing (thumbnail and title Test & Compare) is always a manual step in Studio**: the API can't start it; the pipeline only prepares the variants ([docs/AB_TEST.md](docs/AB_TEST.md)).
 
 Ported from `live-overlay-video/scripts/publish.py`; tokens come from the Key Vault (§1.4) and are never printed or saved to disk.
 

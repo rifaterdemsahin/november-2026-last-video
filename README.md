@@ -8,7 +8,7 @@
 An English explainer adapted from a Turkish-language video ([source](https://www.youtube.com/watch?v=RxfM8iWtZro)), built with the same pipeline as [junior-dev-pilots](https://github.com/rifaterdemsahin/junior-dev-pilots).
 
 🚀 **Live player (Fly.io):** [november-2026-last-video.fly.dev](https://november-2026-last-video.fly.dev/)
-📺 **YouTube (private):** [studio.youtube.com/video/mJn4_SS80xc](https://studio.youtube.com/video/mJn4_SS80xc/edit) · upload guide: [docs/YOUTUBE_UPLOAD.md](docs/YOUTUBE_UPLOAD.md)
+📺 **YouTube (✅ PUBLISHED, public):** watch [youtu.be/mJn4_SS80xc](https://youtu.be/mJn4_SS80xc) · Studio [studio.youtube.com/video/mJn4_SS80xc](https://studio.youtube.com/video/mJn4_SS80xc/edit) · ⚠️ metadata A/B testing is done by hand in Studio ([docs/AB_TEST.md](docs/AB_TEST.md)) · upload guide: [docs/YOUTUBE_UPLOAD.md](docs/YOUTUBE_UPLOAD.md)
 📝 **Give timecoded feedback:** [/review.html](https://november-2026-last-video.fly.dev/review.html)
 🎬 **Draft MP4:** [/renders/draft-v7.mp4](https://november-2026-last-video.fly.dev/renders/draft-v7.mp4)
 ⏱️ **Length:** ~5:08 · 16 scenes · 1920×1080 · HyperFrames (HTML + GSAP)

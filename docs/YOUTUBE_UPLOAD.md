@@ -10,7 +10,7 @@ python3 -I scripts/publish_youtube.py check                 # read-only: which c
 python3 -I scripts/publish_youtube.py upload --go           # PRIVATE upload of the latest renders/draft-vN.mp4
 ```
 
-Current upload: **draft-v7** → https://studio.youtube.com/video/mJn4_SS80xc/edit (private). The draft-v6 upload (tQmkZvLxY9U) was replaced and deleted under the §9b deletion rule.
+Current upload: **draft-v7**: ✅ **PUBLISHED (public)**, https://youtu.be/mJn4_SS80xc (Studio: https://studio.youtube.com/video/mJn4_SS80xc/edit). Metadata A/B testing (Test & Compare) is a **manual Studio step** for the creator: see [AB_TEST.md](AB_TEST.md). The draft-v6 upload (tQmkZvLxY9U) was replaced and deleted under the §9b deletion rule.
 
 ---
 
