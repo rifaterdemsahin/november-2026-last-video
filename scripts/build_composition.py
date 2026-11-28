@@ -72,6 +72,7 @@ def cue_time(sid, c):
 for _s in S:   # real footage replaces its labelled placeholder
     if _s.get("media") and (root / f"assets/media/{_s['id']}.mp4").exists():
         _s["html"] = re.sub(r'<div class="broll[^"]*"[^>]*>.*?</div>\n?', "", _s["html"], flags=re.S)
+        _s["anims"] = [a for a in _s["anims"] if not a[0].startswith(".broll")]
 sections, audios = [], []
 for i, s in enumerate(S):
     sid = s["id"]

@@ -3,14 +3,14 @@
 > I am getting the video from the google ai > youtube
 > the spec : from https://github.com/rifaterdemsahin/junior-dev-pilots
 
-# 🎬 The New Rules of the AI Economy (Draft v6)
+# 🎬 The New Rules of the AI Economy (Draft v7)
 
 An English explainer adapted from a Turkish-language video ([source](https://www.youtube.com/watch?v=RxfM8iWtZro)), built with the same pipeline as [junior-dev-pilots](https://github.com/rifaterdemsahin/junior-dev-pilots).
 
 🚀 **Live player (Fly.io):** [november-2026-last-video.fly.dev](https://november-2026-last-video.fly.dev/)
 📺 **YouTube (private):** [studio.youtube.com/video/tQmkZvLxY9U](https://studio.youtube.com/video/tQmkZvLxY9U/edit) · upload guide: [docs/YOUTUBE_UPLOAD.md](docs/YOUTUBE_UPLOAD.md)
 📝 **Give timecoded feedback:** [/review.html](https://november-2026-last-video.fly.dev/review.html)
-🎬 **Draft MP4:** [/renders/draft-v6.mp4](https://november-2026-last-video.fly.dev/renders/draft-v6.mp4)
+🎬 **Draft MP4:** [/renders/draft-v7.mp4](https://november-2026-last-video.fly.dev/renders/draft-v7.mp4)
 ⏱️ **Length:** ~5:08 · 16 scenes · 1920×1080 · HyperFrames (HTML + GSAP)
 
 ## 🧭 Core thesis
@@ -45,6 +45,6 @@ An English explainer adapted from a Turkish-language video ([source](https://www
 python3 scripts/make_vo.py            # needs ~/.venvs/kokoro (kokoro-onnx, soundfile)
 python3 scripts/build_composition.py
 npm run check
-npx hyperframes render -q draft -o renders/draft-v6.mp4
+npx hyperframes render -q draft -o renders/draft-v7.mp4
 fly deploy
 ```

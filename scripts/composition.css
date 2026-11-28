@@ -144,3 +144,14 @@ svg{overflow:visible}
 .mission{position:absolute;left:0;width:1920px;text-align:center;top:850px;font:700 52px/1.2 Outfit,sans-serif;color:#0E1626}
 .mission strong{color:#08897C}
 .own-views{position:absolute;left:0;width:1920px;text-align:center;top:960px;font-size:28px;color:#5F6A7D;letter-spacing:.14em}
+
+/* v7: intro with photo + past employers */
+.avatar.photo{box-shadow:0 0 0 12px #fff,0 0 0 18px rgba(11,181,164,.45),0 24px 50px rgba(14,22,38,.25)}
+.intro-card{top:140px}
+.fullname{margin:16px 0 26px}
+.worked{font-size:28px;color:#5F6A7D;letter-spacing:.14em;margin-bottom:14px}
+.cos{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px;max-width:1000px}
+.co{font:700 34px Inter,sans-serif;color:#0E1626;background:#F3F0E8;border:2px solid rgba(14,22,38,.12);border-radius:14px;padding:10px 22px}
+.co.more{background:#0E1626;color:#F3F0E8;border-color:#0E1626}
+.co.more .d{display:inline-block}
+.cta-link{text-transform:none;font-size:34px;color:#0BB5A4;letter-spacing:.04em}

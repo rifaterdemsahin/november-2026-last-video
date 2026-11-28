@@ -378,8 +378,17 @@ Ported from `live-overlay-video/scripts/publish.py`; tokens come from the Key Va
 | Dry run | `python3 -I scripts/publish_youtube.py upload` | prints exactly what would be sent |
 | Upload | `python3 -I scripts/publish_youtube.py upload --go` | **always PRIVATE**, plus `containsSyntheticMedia: true`; thumbnail A and `captions/en.srt` best-effort; logged in `perf/youtube_uploads.jsonl` |
 | Post-upload metadata | `python3 -I scripts/publish_youtube.py update <id> --go [--thumb renders/ab/thumb-B.jpg]` · `verify <id>` | re-push title, description, tags, status (embeddable, AI disclosure); `verify` shows processing, thumbnail, captions |
+| Replace a version | `upload --go` (new) → `verify <new id>` → `delete <old id>` (dry run) → `delete <old id> --go` | **upload the new version first**, delete the old one only after the new one has processed |
 | A/B kit | `renders/ab/thumb-{A,B,C}.jpg` (1280×720 JPG, under 2 MB) + [`docs/AB_TEST.md`](docs/AB_TEST.md) | three thumbnail angles (number · identity · emotion) + three titles; Test & Compare is started **in Studio** (no API) |
 | Go public (**creator**) | YouTube Studio | after the sources and links in the description are final, "Altered or synthetic content: Yes" is set and the A/B test is started; the creator flips visibility |
+
+**Deletion rule:** we only ever delete a video **we created in this session**:
+- it's in `perf/youtube_uploads.jsonl` (uploaded by our tooling),
+- it's still **private** (no audience),
+- it's on the expected channel,
+- it was uploaded **within the last 24 h**; in practice it's the video uploaded that same day.
+
+`publish_youtube.py delete <id>` enforces all four and refuses anything else (public or unlisted videos, videos not in our log, older uploads unless the creator confirms with `--allow-older`). Deletion is permanent, so the creator names the video, the dry run shows exactly which one, and the new version is uploaded and processed first. Every deletion is logged in `perf/youtube_uploads.jsonl`.
 
 Channel guard: the uploader **refuses** any channel whose title doesn't contain `YT_EXPECT_CHANNEL` (default `rifaterdemsahin`). For another channel in a future project, set `YT_EXPECT_CHANNEL` and `YT_TOKEN_SECRET=youtube-token-<channel>`, and run `youtube_auth.py` once for it. All YouTube credentials live in the Key Vault (§1.4); nothing goes in `~/.config` or the repo.
 

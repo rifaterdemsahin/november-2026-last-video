@@ -54,6 +54,36 @@ go = "--go" in sys.argv
 f = sys.argv[sys.argv.index("--file") + 1] if "--file" in sys.argv else sorted(glob.glob(str(root / "renders/draft-v*.mp4")), key=lambda p: int(p.rsplit("-v", 1)[1].split(".")[0]))[-1]
 meta = json.load(open(root / "youtube.json"))
 
+if cmd == "delete":
+    # Guarded delete: ONLY a video we uploaded (in perf/youtube_uploads.jsonl), still PRIVATE, on the expected channel,
+    # and uploaded within the last 24 h (normally: today, this session). Anything else is refused. Needs --go.
+    import datetime as _dt
+    vid = sys.argv[2]
+    log = [json.loads(l) for l in (root / "perf/youtube_uploads.jsonl").read_text().splitlines() if l.strip()]
+    ours = [e for e in log if e["video_id"] == vid]
+    if not ours:
+        sys.exit(f"REFUSING: {vid} is not in perf/youtube_uploads.jsonl (we only delete videos we uploaded)")
+    tok, _ = token(); H = {"Authorization": f"Bearer {tok}"}
+    cid, title = channel(H)
+    if EXPECT not in title.lower().replace(" ", ""):
+        sys.exit(f'REFUSING: token belongs to "{title}"')
+    _, _, v = http("GET", f"https://www.googleapis.com/youtube/v3/videos?part=snippet,status&id={vid}", H)
+    if not v.get("items"):
+        sys.exit(f"{vid} not found on {title} (already deleted?)")
+    sn, st = v["items"][0]["snippet"], v["items"][0]["status"]
+    age_h = (_dt.datetime.now(_dt.timezone.utc) - _dt.datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))).total_seconds() / 3600
+    print(f"candidate: {vid} \"{sn['title']}\" on {title} · privacy={st['privacyStatus']} · uploaded {age_h:.1f} h ago · in our upload log: yes")
+    if st["privacyStatus"] != "private":
+        sys.exit("REFUSING: the video is not private (it may have viewers); delete it yourself in Studio if you really mean to")
+    if age_h > 24 and "--allow-older" not in sys.argv:
+        sys.exit("REFUSING: uploaded more than 24 h ago (pass --allow-older only if the creator confirms)")
+    if "--go" not in sys.argv:
+        print("dry run: nothing deleted (add --go)"); sys.exit(0)
+    http("DELETE", f"https://www.googleapis.com/youtube/v3/videos?id={vid}", H)
+    (root / "perf/youtube_uploads.jsonl").open("a").write(json.dumps({"video_id": vid, "deleted_at": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds")}) + "\n")
+    print(f"deleted {vid} (permanent)")
+    sys.exit(0)
+
 if cmd in ("verify", "update"):
     vid = sys.argv[2]
     tok, _ = token(); H = {"Authorization": f"Bearer {tok}"}
@@ -132,5 +162,7 @@ b = uuid.uuid4().hex
 cap = (f"--{b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n" + json.dumps({"snippet": {"videoId": vid, "language": "en", "name": "English"}}) +
        f"\r\n--{b}\r\nContent-Type: application/octet-stream\r\n\r\n").encode() + open(root / meta["captions"], "rb").read() + f"\r\n--{b}--\r\n".encode()
 http("POST", "https://www.googleapis.com/upload/youtube/v3/captions?uploadType=multipart&part=snippet", {**H, "Content-Type": f"multipart/related; boundary={b}"}, data=cap, soft=True)
-(root / "perf/youtube_uploads.jsonl").open("a").write(json.dumps({"video_id": vid, "file": os.path.relpath(f, root), "privacy": "private", "channel": title}) + "\n")
+import datetime as _dt
+(root / "perf/youtube_uploads.jsonl").open("a").write(json.dumps({"video_id": vid, "file": os.path.relpath(f, root), "privacy": "private", "channel": title,
+    "uploaded_at": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds")}) + "\n")
 print(f"done. Watch (private): https://youtu.be/{vid}")

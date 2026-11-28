@@ -1,5 +1,5 @@
 {
- "total": 331.68,
+ "total": 336.2,
  "scenes": [
   {
    "id": "s01",
@@ -18,77 +18,77 @@
   },
   {
    "id": "s03",
-   "start": 50.86,
+   "start": 55.38,
    "label": "04 \u00b7 2050: still falling"
   },
   {
    "id": "s04",
-   "start": 69.11,
+   "start": 73.63,
    "label": "05 \u00b7 Block: fewer people, more profit"
   },
   {
    "id": "s05",
-   "start": 88.74,
+   "start": 93.26,
    "label": "06 \u00b7 Your price is the cheapest alternative"
   },
   {
    "id": "s06",
-   "start": 103.41,
+   "start": 107.93,
    "label": "07 \u00b7 Rule 1: Own a piece of the work \u00b7 CoolIT"
   },
   {
    "id": "s07",
-   "start": 126.91,
+   "start": 131.43,
    "label": "08 \u00b7 Pattern interrupt: the one number"
   },
   {
    "id": "s08",
-   "start": 144.01,
+   "start": 148.53,
    "label": "09 \u00b7 Who owns it + open loop"
   },
   {
    "id": "s09",
-   "start": 161.61,
+   "start": 166.13,
    "label": "10 \u00b7 Rule 2: Learn to pilot the machine"
   },
   {
    "id": "s10",
-   "start": 180.22,
+   "start": 184.74,
    "label": "11 \u00b7 The market pays pilots"
   },
   {
    "id": "s11",
-   "start": 202.54,
+   "start": 207.06,
    "label": "12 \u00b7 Who trains the next pilot?"
   },
   {
    "id": "s12",
-   "start": 222.15,
+   "start": 226.67,
    "label": "13 \u00b7 Rule 3: Sell outcomes, not hours or code"
   },
   {
    "id": "s13",
-   "start": 244.68,
+   "start": 249.2,
    "label": "14 \u00b7 Building is cheap, customers are expensive"
   },
   {
    "id": "s14",
-   "start": 258.51,
+   "start": 263.03,
    "label": "15 \u00b7 Base44: distribution wins"
   },
   {
    "id": "s15",
-   "start": 279.5,
+   "start": 284.02,
    "label": "16 \u00b7 Rule 4: Chase meaningful things"
   },
   {
    "id": "s16",
-   "start": 302.63,
+   "start": 307.15,
    "label": "17 \u00b7 The four rules: which is yours?"
   },
   {
    "id": "s17",
-   "start": 317.07,
+   "start": 321.59,
    "label": "18 \u00b7 CTA: join Delivery Pilot on Skool"
   }
  ]

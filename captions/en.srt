@@ -67,585 +67,593 @@ Learn them, and this could be the best decade
 of your career.
 
 18
-00:00:33,970 --> 00:00:35,710
+00:00:33,958 --> 00:00:35,722
 Quick intro before we start.
 
 19
-00:00:35,804 --> 00:00:37,684
-I'm Rifat Erdem Şahin.
+00:00:35,816 --> 00:00:37,429
+I'm Rifat Erdem Şahin,
 
 20
-00:00:37,708 --> 00:00:39,392
-I'm based in the United Kingdom,
+00:00:37,429 --> 00:00:39,077
+based in the United Kingdom.
 
 21
-00:00:39,392 --> 00:00:40,946
-and I work at IBM.
+00:00:39,368 --> 00:00:40,727
+I've worked for IBM,
 
 22
-00:00:41,307 --> 00:00:42,573
-My mission is simple:
+00:00:40,727 --> 00:00:43,618
+Microsoft, Goldman Sachs, Accenture and
 
 23
-00:00:42,573 --> 00:00:45,277
-to help people build and fix AI systems,
+00:00:43,618 --> 00:00:45,149
+Capgemini, and more.
 
 24
-00:00:45,301 --> 00:00:47,298
-so they can adapt to this new economy,
+00:00:45,603 --> 00:00:46,880
+My mission is simple:
 
 25
-00:00:47,298 --> 00:00:48,446
-and thrive in it.
+00:00:46,880 --> 00:00:49,573
+to help people build and fix AI systems,
 
 26
-00:00:48,679 --> 00:00:49,793
-Let's get into it.
+00:00:49,597 --> 00:00:51,466
+so they can adapt to this new economy,
 
 27
-00:00:51,295 --> 00:00:52,838
-And it isn't bottoming out.
+00:00:51,466 --> 00:00:52,568
+and thrive in it.
 
 28
-00:00:52,897 --> 00:00:56,067
-Asked about 2050, economists expect labour's
+00:00:52,859 --> 00:00:53,985
+Let's get into it.
 
 29
-00:00:56,067 --> 00:00:58,063
-share to fall to fifty percent.
+00:00:55,815 --> 00:00:57,358
+And it isn't bottoming out.
 
 30
-00:00:58,423 --> 00:00:59,921
-If AI moves fast,
+00:00:57,417 --> 00:01:00,587
+Asked about 2050, economists expect labour's
 
 31
-00:00:59,921 --> 00:01:01,023
-forty five.
+00:01:00,587 --> 00:01:02,583
+share to fall to fifty percent.
 
 32
-00:01:01,256 --> 00:01:04,088
-The AI experts' own fast scenario?
+00:01:02,943 --> 00:01:04,441
+If AI moves fast,
 
 33
-00:01:04,635 --> 00:01:05,458
-Forty.
+00:01:04,441 --> 00:01:05,543
+forty five.
 
 34
-00:01:05,819 --> 00:01:08,012
-Goldman Sachs points the same way.
+00:01:05,776 --> 00:01:08,608
+The AI experts' own fast scenario?
 
 35
-00:01:09,568 --> 00:01:10,867
-You can already see it.
+00:01:09,155 --> 00:01:09,978
+Forty.
 
 36
-00:01:11,043 --> 00:01:13,271
-Block, the company behind Cash App,
+00:01:10,339 --> 00:01:12,532
+Goldman Sachs points the same way.
 
 37
-00:01:13,365 --> 00:01:16,093
-cut staff by about forty percent and pointed
+00:01:14,088 --> 00:01:15,387
+You can already see it.
 
 38
-00:01:16,093 --> 00:01:16,974
-to AI.
+00:01:15,563 --> 00:01:17,791
+Block, the company behind Cash App,
 
 39
-00:01:17,149 --> 00:01:18,182
-Gross profit?
+00:01:17,885 --> 00:01:20,613
+cut staff by about forty percent and pointed
 
 40
-00:01:18,473 --> 00:01:20,016
-Up twenty four percent.
+00:01:20,613 --> 00:01:21,494
+to AI.
 
 41
-00:01:20,377 --> 00:01:22,919
-Some analysts call it plain cost cutting.
+00:01:21,669 --> 00:01:22,702
+Gross profit?
 
 42
-00:01:23,210 --> 00:01:25,299
-Either way, the pattern is clear.
+00:01:22,993 --> 00:01:24,536
+Up twenty four percent.
 
 43
-00:01:25,659 --> 00:01:26,669
-Fewer people.
+00:01:24,897 --> 00:01:27,439
+Some analysts call it plain cost cutting.
 
 44
-00:01:26,693 --> 00:01:27,667
-More profit.
+00:01:27,730 --> 00:01:29,819
+Either way, the pattern is clear.
 
 45
-00:01:29,198 --> 00:01:30,126
-Here's why.
+00:01:30,179 --> 00:01:31,189
+Fewer people.
 
 46
-00:01:30,185 --> 00:01:32,240
-Your pay is set by the cheapest option that
+00:01:31,213 --> 00:01:32,187
+More profit.
 
 47
-00:01:32,240 --> 00:01:33,330
-could do your job.
+00:01:33,718 --> 00:01:34,646
+Here's why.
 
 48
-00:01:33,621 --> 00:01:35,966
-Every year, that option gets cheaper.
+00:01:34,705 --> 00:01:36,760
+Your pay is set by the cheapest option that
 
 49
-00:01:36,025 --> 00:01:38,473
-So every year, your bargaining power melts.
+00:01:36,760 --> 00:01:37,850
+could do your job.
 
 50
-00:01:38,567 --> 00:01:40,088
-Your labour isn't worthless.
+00:01:38,141 --> 00:01:40,486
+Every year, that option gets cheaper.
 
 51
-00:01:40,088 --> 00:01:40,959
-But on its own,
+00:01:40,545 --> 00:01:42,993
+So every year, your bargaining power melts.
 
 52
-00:01:40,959 --> 00:01:42,282
-it's no longer enough.
+00:01:43,087 --> 00:01:44,608
+Your labour isn't worthless.
 
 53
-00:01:43,856 --> 00:01:44,749
-Rule one:
+00:01:44,608 --> 00:01:45,479
+But on its own,
 
 54
-00:01:44,843 --> 00:01:46,236
-own a piece of the work.
+00:01:45,479 --> 00:01:46,802
+it's no longer enough.
 
 55
-00:01:46,689 --> 00:01:49,499
-CoolIT, in Canada, cools data centre chips
+00:01:48,376 --> 00:01:49,269
+Rule one:
 
 56
-00:01:49,499 --> 00:01:50,392
-with liquid.
+00:01:49,363 --> 00:01:50,756
+own a piece of the work.
 
 57
-00:01:50,753 --> 00:01:52,285
-When KKR bought it,
+00:01:51,209 --> 00:01:54,019
+CoolIT, in Canada, cools data centre chips
 
 58
-00:01:52,285 --> 00:01:54,003
-they gave employees a stake.
+00:01:54,019 --> 00:01:54,912
+with liquid.
 
 59
-00:01:54,294 --> 00:01:56,453
-Then Ecolab bought the company for four
+00:01:55,273 --> 00:01:56,805
+When KKR bought it,
 
 60
-00:01:56,453 --> 00:01:58,507
-point seven five billion dollars.
+00:01:56,805 --> 00:01:58,523
+they gave employees a stake.
 
 61
-00:01:58,868 --> 00:02:00,854
-The average worker walked away with about
+00:01:58,814 --> 00:02:00,973
+Then Ecolab bought the company for four
 
 62
-00:02:00,854 --> 00:02:02,606
-two hundred and forty thousand.
+00:02:00,973 --> 00:02:03,027
+point seven five billion dollars.
 
 63
-00:02:02,734 --> 00:02:03,559
-Same job.
+00:02:03,388 --> 00:02:05,374
+The average worker walked away with about
 
 64
-00:02:03,559 --> 00:02:04,417
-The difference?
+00:02:05,374 --> 00:02:07,126
+two hundred and forty thousand.
 
 65
-00:02:04,592 --> 00:02:05,799
-They owned a slice.
+00:02:07,254 --> 00:02:08,079
+Same job.
 
 66
-00:02:07,345 --> 00:02:07,949
-Okay.
+00:02:08,079 --> 00:02:08,937
+The difference?
 
 67
-00:02:07,949 --> 00:02:09,294
-That's a lot of numbers.
+00:02:09,112 --> 00:02:10,319
+They owned a slice.
 
 68
-00:02:09,353 --> 00:02:11,442
-So here's the only one you need to remember.
+00:02:11,865 --> 00:02:12,469
+Okay.
 
 69
-00:02:11,501 --> 00:02:14,485
-Since late 2022, American workers produced
+00:02:12,469 --> 00:02:13,814
+That's a lot of numbers.
 
 70
-00:02:14,485 --> 00:02:16,690
-ten point six percent more per hour.
+00:02:13,873 --> 00:02:15,962
+So here's the only one you need to remember.
 
 71
-00:02:16,865 --> 00:02:19,221
-Company profits rose thirty eight percent.
+00:02:16,021 --> 00:02:19,005
+Since late 2022, American workers produced
 
 72
-00:02:19,512 --> 00:02:21,601
-Median pay, after inflation?
+00:02:19,005 --> 00:02:21,210
+ten point six percent more per hour.
 
 73
-00:02:21,962 --> 00:02:22,901
-Two percent.
+00:02:21,385 --> 00:02:23,741
+Company profits rose thirty eight percent.
 
 74
-00:02:24,480 --> 00:02:26,754
-The AI dividend went to owners.
+00:02:24,032 --> 00:02:26,121
+Median pay, after inflation?
 
 75
-00:02:27,045 --> 00:02:29,286
-The top ten percent hold about eighty eight
+00:02:26,482 --> 00:02:27,421
+Two percent.
 
 76
-00:02:29,286 --> 00:02:30,678
-percent of all stock.
+00:02:29,000 --> 00:02:31,274
+The AI dividend went to owners.
 
 77
-00:02:30,970 --> 00:02:31,979
-The bottom half?
+00:02:31,565 --> 00:02:33,806
+The top ten percent hold about eighty eight
 
 78
-00:02:32,003 --> 00:02:33,349
-Less than one percent.
+00:02:33,806 --> 00:02:35,198
+percent of all stock.
 
 79
-00:02:33,477 --> 00:02:34,939
-So what if you own nothing?
+00:02:35,490 --> 00:02:36,499
+The bottom half?
 
 80
-00:02:35,300 --> 00:02:36,217
-No shares.
+00:02:36,523 --> 00:02:37,869
+Less than one percent.
 
 81
-00:02:36,217 --> 00:02:37,193
-No capital.
+00:02:37,997 --> 00:02:39,459
+So what if you own nothing?
 
 82
-00:02:37,193 --> 00:02:39,165
-You still have one source of leverage.
+00:02:39,820 --> 00:02:40,737
+No shares.
 
 83
-00:02:39,224 --> 00:02:40,512
-And that's rule two.
+00:02:40,737 --> 00:02:41,713
+No capital.
 
 84
-00:02:42,056 --> 00:02:43,019
-Rule two:
+00:02:41,713 --> 00:02:43,685
+You still have one source of leverage.
 
 85
-00:02:43,113 --> 00:02:44,726
-learn to pilot the machine.
+00:02:43,744 --> 00:02:45,032
+And that's rule two.
 
 86
-00:02:44,901 --> 00:02:46,537
-AI is an engine.
+00:02:46,576 --> 00:02:47,539
+Rule two:
 
 87
-00:02:46,561 --> 00:02:49,243
-Powerful, tireless, and completely lost
+00:02:47,633 --> 00:02:49,246
+learn to pilot the machine.
 
 88
-00:02:49,243 --> 00:02:50,368
-without a pilot.
+00:02:49,421 --> 00:02:51,057
+AI is an engine.
 
 89
-00:02:50,659 --> 00:02:52,447
-Put it in the hands of someone who knows
+00:02:51,081 --> 00:02:53,763
+Powerful, tireless, and completely lost
 
 90
-00:02:52,447 --> 00:02:54,966
-the route, and they arrive at light speed.
+00:02:53,763 --> 00:02:54,888
+without a pilot.
 
 91
-00:02:55,327 --> 00:02:57,427
-Put it in the hands of someone who doesn't,
+00:02:55,179 --> 00:02:56,967
+Put it in the hands of someone who knows
 
 92
-00:02:57,486 --> 00:02:59,134
-and it flies in circles.
+00:02:56,967 --> 00:02:59,486
+the route, and they arrive at light speed.
 
 93
-00:03:00,690 --> 00:03:02,953
-The job market already pays pilots.
+00:02:59,847 --> 00:03:01,947
+Put it in the hands of someone who doesn't,
 
 94
-00:03:03,081 --> 00:03:05,427
-Senior postings on Indeed are up nineteen
+00:03:02,006 --> 00:03:03,654
+and it flies in circles.
 
 95
-00:03:05,427 --> 00:03:06,192
-percent.
+00:03:05,210 --> 00:03:07,473
+The job market already pays pilots.
 
 96
-00:03:06,483 --> 00:03:08,665
-Entry level postings are down four.
+00:03:07,601 --> 00:03:09,947
+Senior postings on Indeed are up nineteen
 
 97
-00:03:08,956 --> 00:03:11,139
-Harvard researchers found junior headcount
+00:03:09,947 --> 00:03:10,712
+percent.
 
 98
-00:03:11,139 --> 00:03:13,924
-down about nine percent at firms using AI,
+00:03:11,003 --> 00:03:13,185
+Entry level postings are down four.
 
 99
-00:03:14,099 --> 00:03:15,712
-while seniors held steady.
+00:03:13,476 --> 00:03:15,659
+Harvard researchers found junior headcount
 
 100
-00:03:15,806 --> 00:03:17,954
-And people who blindly trusted AI on the
+00:03:15,659 --> 00:03:18,444
+down about nine percent at firms using AI,
 
 101
-00:03:17,954 --> 00:03:20,473
-wrong task were nineteen points less likely
+00:03:18,619 --> 00:03:20,232
+while seniors held steady.
 
 102
-00:03:20,473 --> 00:03:21,390
-to get it right.
+00:03:20,326 --> 00:03:22,474
+And people who blindly trusted AI on the
 
 103
-00:03:22,986 --> 00:03:25,470
-But every pilot started as a trainee.
+00:03:22,474 --> 00:03:24,993
+wrong task were nineteen points less likely
 
 104
-00:03:25,703 --> 00:03:27,630
-If machines take the trainee work,
+00:03:24,993 --> 00:03:25,910
+to get it right.
 
 105
-00:03:27,630 --> 00:03:29,255
-who becomes the next pilot?
+00:03:27,506 --> 00:03:29,990
+But every pilot started as a trainee.
 
 106
-00:03:29,616 --> 00:03:31,124
-A few companies get it.
+00:03:30,223 --> 00:03:32,150
+If machines take the trainee work,
 
 107
-00:03:31,485 --> 00:03:33,771
-IBM is tripling graduate hiring.
+00:03:32,150 --> 00:03:33,775
+who becomes the next pilot?
 
 108
-00:03:34,225 --> 00:03:36,535
-Shopify went from about a hundred interns
+00:03:34,136 --> 00:03:35,644
+A few companies get it.
 
 109
-00:03:36,535 --> 00:03:37,614
-to a thousand.
+00:03:36,005 --> 00:03:38,291
+IBM is tripling graduate hiring.
 
 110
-00:03:37,975 --> 00:03:40,309
-Stop training juniors, and the well runs
+00:03:38,745 --> 00:03:41,055
+Shopify went from about a hundred interns
 
 111
-00:03:40,309 --> 00:03:41,074
-dry.
+00:03:41,055 --> 00:03:42,134
+to a thousand.
 
 112
-00:03:42,596 --> 00:03:43,571
-Rule three:
+00:03:42,495 --> 00:03:44,829
+Stop training juniors, and the well runs
 
 113
-00:03:43,572 --> 00:03:45,533
-sell outcomes and distribution,
+00:03:44,829 --> 00:03:45,594
+dry.
 
 114
-00:03:45,534 --> 00:03:46,984
-not hours or code.
+00:03:47,116 --> 00:03:48,091
+Rule three:
 
 115
-00:03:47,345 --> 00:03:49,760
-Salesforce charges two dollars when its
+00:03:48,092 --> 00:03:50,053
+sell outcomes and distribution,
 
 116
-00:03:49,760 --> 00:03:51,744
-AI agent resolves a case,
+00:03:50,054 --> 00:03:51,504
+not hours or code.
 
 117
-00:03:51,745 --> 00:03:53,938
-and nothing if a human has to step in.
+00:03:51,865 --> 00:03:54,280
+Salesforce charges two dollars when its
 
 118
-00:03:54,392 --> 00:03:57,410
-Intercom charges ninety nine cents per resolution.
+00:03:54,280 --> 00:03:56,264
+AI agent resolves a case,
 
 119
-00:03:57,701 --> 00:03:59,720
-HubSpot and Zendesk followed.
+00:03:56,265 --> 00:03:58,458
+and nothing if a human has to step in.
 
 120
-00:04:00,011 --> 00:04:01,915
-Only nine percent of buyers still think
+00:03:58,912 --> 00:04:01,930
+Intercom charges ninety nine cents per resolution.
 
 121
-00:04:01,915 --> 00:04:03,540
-paying per seat is fair.
+00:04:02,221 --> 00:04:04,240
+HubSpot and Zendesk followed.
 
 122
-00:04:05,138 --> 00:04:07,122
-Because building is nearly free now.
+00:04:04,531 --> 00:04:06,435
+Only nine percent of buyers still think
 
 123
-00:04:07,483 --> 00:04:09,828
-Lovable sees over a million new projects
+00:04:06,435 --> 00:04:08,060
+paying per seat is fair.
 
 124
-00:04:09,828 --> 00:04:10,733
-every week.
+00:04:09,658 --> 00:04:11,642
+Because building is nearly free now.
 
 125
-00:04:11,024 --> 00:04:12,475
-App launches doubled.
+00:04:12,003 --> 00:04:14,348
+Lovable sees over a million new projects
 
 126
-00:04:12,499 --> 00:04:14,355
-Downloads grew two percent.
+00:04:14,348 --> 00:04:15,253
+every week.
 
 127
-00:04:14,589 --> 00:04:15,819
-The product is cheap.
+00:04:15,544 --> 00:04:16,995
+App launches doubled.
 
 128
-00:04:15,819 --> 00:04:17,432
-The customer is expensive.
+00:04:17,019 --> 00:04:18,875
+Downloads grew two percent.
 
 129
-00:04:18,980 --> 00:04:20,616
-Base44 proves it.
+00:04:19,109 --> 00:04:20,339
+The product is cheap.
 
 130
-00:04:20,907 --> 00:04:21,893
-One founder.
+00:04:20,339 --> 00:04:21,952
+The customer is expensive.
 
 131
-00:04:21,894 --> 00:04:23,228
-No outside money.
+00:04:23,500 --> 00:04:25,136
+Base44 proves it.
 
 132
-00:04:23,403 --> 00:04:25,155
-Up against bigger rivals.
+00:04:25,427 --> 00:04:26,413
+One founder.
 
 133
-00:04:25,446 --> 00:04:27,082
-His edge was distribution.
+00:04:26,414 --> 00:04:27,748
+No outside money.
 
 134
-00:04:27,083 --> 00:04:28,152
-He built in public,
+00:04:27,923 --> 00:04:29,675
+Up against bigger rivals.
 
 135
-00:04:28,152 --> 00:04:30,867
-every single day, on LinkedIn and X.
+00:04:29,966 --> 00:04:31,602
+His edge was distribution.
 
 136
-00:04:31,159 --> 00:04:33,735
-A quarter of a million users in six months.
+00:04:31,603 --> 00:04:32,672
+He built in public,
 
 137
-00:04:34,026 --> 00:04:36,139
-Then Wix bought it for eighty million dollars
+00:04:32,672 --> 00:04:35,387
+every single day, on LinkedIn and X.
 
 138
-00:04:36,139 --> 00:04:36,905
-upfront.
+00:04:35,679 --> 00:04:38,255
+A quarter of a million users in six months.
 
 139
-00:04:36,929 --> 00:04:37,823
-Team size:
+00:04:38,546 --> 00:04:40,659
+Then Wix bought it for eighty million dollars
 
 140
-00:04:37,823 --> 00:04:38,402
-eight.
+00:04:40,659 --> 00:04:41,425
+upfront.
 
 141
-00:04:39,946 --> 00:04:40,863
-Rule four:
+00:04:41,449 --> 00:04:42,343
+Team size:
 
 142
-00:04:40,887 --> 00:04:42,488
-chase meaningful things.
+00:04:42,343 --> 00:04:42,922
+eight.
 
 143
-00:04:42,582 --> 00:04:44,392
-AI makes the known cheap.
+00:04:44,466 --> 00:04:45,383
+Rule four:
 
 144
-00:04:44,567 --> 00:04:46,680
-But there is far more unknown in the universe
+00:04:45,407 --> 00:04:47,008
+chase meaningful things.
 
 145
-00:04:46,680 --> 00:04:49,384
-than known, and reaching it takes pilots.
+00:04:47,102 --> 00:04:48,912
+AI makes the known cheap.
 
 146
-00:04:49,676 --> 00:04:51,905
-Delivery pilots, who direct the machines
+00:04:49,087 --> 00:04:51,200
+But there is far more unknown in the universe
 
 147
-00:04:51,905 --> 00:04:53,460
-toward something that matters.
+00:04:51,200 --> 00:04:53,904
+than known, and reaching it takes pilots.
 
 148
-00:04:53,751 --> 00:04:56,084
-The resources will go to pilots with a mission,
+00:04:54,196 --> 00:04:56,425
+Delivery pilots, who direct the machines
 
 149
-00:04:56,084 --> 00:04:57,511
-who genuinely need them.
+00:04:56,425 --> 00:04:57,980
+toward something that matters.
 
 150
-00:04:57,640 --> 00:04:59,427
-And piloting takes courage.
+00:04:58,271 --> 00:05:00,604
+The resources will go to pilots with a mission,
 
 151
-00:04:59,602 --> 00:05:01,528
-Pilots fly where the map ends.
+00:05:00,604 --> 00:05:02,031
+who genuinely need them.
 
 152
-00:05:03,088 --> 00:05:04,736
-So, the four new rules.
+00:05:02,160 --> 00:05:03,947
+And piloting takes courage.
 
 153
-00:05:04,830 --> 00:05:06,199
-Own a piece of the work.
+00:05:04,122 --> 00:05:06,048
+Pilots fly where the map ends.
 
 154
-00:05:06,292 --> 00:05:07,975
-Learn to pilot the machine.
+00:05:07,608 --> 00:05:09,256
+So, the four new rules.
 
 155
-00:05:08,266 --> 00:05:10,274
-Sell outcomes, not hours.
+00:05:09,350 --> 00:05:10,719
+Own a piece of the work.
 
 156
-00:05:10,635 --> 00:05:12,259
-Chase meaningful things.
+00:05:10,812 --> 00:05:12,495
+Learn to pilot the machine.
 
 157
-00:05:12,550 --> 00:05:14,662
-Which rule are you focusing on this year?
+00:05:12,786 --> 00:05:14,794
+Sell outcomes, not hours.
 
 158
-00:05:14,686 --> 00:05:15,963
-Tell me in the comments.
+00:05:15,155 --> 00:05:16,779
+Chase meaningful things.
 
 159
-00:05:17,505 --> 00:05:19,663
-And if you want to train as a delivery pilot,
+00:05:17,070 --> 00:05:19,182
+Which rule are you focusing on this year?
 
 160
-00:05:19,722 --> 00:05:22,299
-join our Delivery Pilot community on Skool.
+00:05:19,206 --> 00:05:20,483
+Tell me in the comments.
 
 161
-00:05:22,393 --> 00:05:25,063
-Students are free, at our Eventbrite meetups
+00:05:22,025 --> 00:05:24,183
+And if you want to train as a delivery pilot,
 
 162
-00:05:25,063 --> 00:05:26,281
-and in the community.
+00:05:24,242 --> 00:05:26,819
+join our Delivery Pilot community on Skool.
 
 163
-00:05:26,340 --> 00:05:27,535
+00:05:26,913 --> 00:05:29,583
+Students are free, at our Eventbrite meetups
+
+164
+00:05:29,583 --> 00:05:30,801
+and in the community.
+
+165
+00:05:30,860 --> 00:05:32,055
 See you in the cockpit.

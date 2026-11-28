@@ -14,8 +14,8 @@
  {
   "id": "s02i",
   "label": "Hi, I'm Rifat",
-  "visual": "Friendly intro card: monogram badge (or photo), 'Hi, I'm Rifat 👋', three chips (UK · IBM · build & fix AI systems), mission line, 'views are my own'.",
-  "text": "Quick intro before we start. I'm Rifat Erdem Şahin. I'm based in the United Kingdom, and I work at IBM. My mission is simple: to help people build and fix AI systems, so they can adapt to this new economy, and thrive in it. Let's get into it."
+  "visual": "Friendly intro card with Rifat's photo, 'Hi, I'm Rifat 👋', UK chip, a row of past employers popping in as they're named (IBM, Microsoft, Goldman Sachs, Accenture, Capgemini) then an animated '+ more…', and the build-and-fix-AI mission.",
+  "text": "Quick intro before we start. I'm Rifat Erdem Şahin, based in the United Kingdom. I've worked for IBM, Microsoft, Goldman Sachs, Accenture and Capgemini, and more. My mission is simple: to help people build and fix AI systems, so they can adapt to this new economy, and thrive in it. Let's get into it."
  },
  {
   "id": "s03",

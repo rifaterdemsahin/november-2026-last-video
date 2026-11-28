@@ -92,3 +92,13 @@ Use **https://november-2026-last-video.fly.dev/review.html** (now on v3).
 | Image-search + zoom fallback; document strategies | `scripts/kenburns.py` + MASTER_SPEC §10b B-roll ladder (5 rungs, licence rules) |
 | Keys in Key Vault, documented without exposing | MASTER_SPEC §1.4 (vault name, secret names, fetch command) |
 | Upload to YouTube (rifaterdemsahin channel) | `scripts/publish_youtube.py` (private, channel guard) + `youtube_auth.py` (token in Key Vault); MASTER_SPEC §9b |
+
+
+## Round 6 (2026-11-28) → draft-v7
+
+| Request | Change |
+|---|---|
+| Use my picture at 0:40 | `assets/me.jpg` (headshot from Downloads, cropped square) replaces the RES monogram in a ringed badge |
+| Not working at IBM; worked for IBM, Microsoft, Goldman Sachs, Accenture, Capgemini, "animate there is more" | Intro re-voiced; employer pills pop on each spoken name, then "+ more…" with pulsing dots; "views are my own" removed |
+| Skool community link | `skool.com/delivery-pilot-8938` on the CTA card and as the first link in the YouTube description |
+| Delete the old upload; spec rule | Guarded `publish_youtube.py delete` (ours + private + same channel + within 24 h); MASTER_SPEC §9b deletion rule |

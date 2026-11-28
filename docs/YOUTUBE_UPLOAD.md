@@ -72,6 +72,17 @@ The dry run (`upload` without `--go`) prints exactly this payload and sends noth
 3. Same channel: run the TL;DR commands; the token already exists.
 4. Different channel: `YT_EXPECT_CHANNEL=<name> YT_TOKEN_SECRET=youtube-token-<name> uv run --with google-auth-oauthlib python3 scripts/youtube_auth.py` once, then export the same two variables for `publish_youtube.py`.
 
+## Replacing a version and deleting the old upload
+
+```bash
+python3 -I scripts/publish_youtube.py upload --go --file renders/draft-v7.mp4   # 1. new version (private)
+python3 -I scripts/publish_youtube.py verify <new id>                           # 2. processed? thumbnail? captions?
+python3 -I scripts/publish_youtube.py delete <old id>                           # 3. dry run: shows exactly what would go
+python3 -I scripts/publish_youtube.py delete <old id> --go                      # 4. permanent delete
+```
+
+**Rule (MASTER_SPEC §9b): we only delete a video we created this session.** It must be in our upload log, still private, on the expected channel and uploaded within the last 24 h (in practice, the one uploaded that day). The script refuses anything else.
+
 ## Troubleshooting
 
 | Message | Meaning / fix |

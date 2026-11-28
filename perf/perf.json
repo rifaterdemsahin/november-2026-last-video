@@ -59,6 +59,12 @@
  ],
  "historical": [
   {
+   "step": "Render draft-v7 (5:36, photo + past employers + Skool URL)",
+   "seconds": 306,
+   "media_seconds": 336.2,
+   "note": ""
+  },
+  {
    "step": "Render draft-v6 (5:32, + Lovable via Cloudflare Browser Rendering)",
    "seconds": 289,
    "media_seconds": 331.7,

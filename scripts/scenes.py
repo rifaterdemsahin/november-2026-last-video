@@ -66,19 +66,25 @@ S.append(dict(id="s02i", dark=False, rule=0, kick="QUICK INTRO", html=f"""
   {_avatar}
   <div class="intro-text">
     <div class="hi">Hi, I'm <span class="tl">Rifat</span> <span class="wave">👋</span></div>
-    <div class="fullname">Rifat Erdem Sahin</div>
-    <div class="chips">
-      <div class="ichip c1">📍 Based in the United Kingdom</div>
-      <div class="ichip c2">💼 Working at IBM</div>
-      <div class="ichip c3">🛠️ I help people build &amp; fix AI systems</div>
+    <div class="fullname">Rifat Erdem Sahin · 📍 United Kingdom</div>
+    <div class="worked mono">I'VE WORKED FOR</div>
+    <div class="cos">
+      <div class="co k1">IBM</div><div class="co k2">Microsoft</div><div class="co k3">Goldman Sachs</div>
+      <div class="co k4">Accenture</div><div class="co k5">Capgemini</div><div class="co more">+ more<span class="d d1">.</span><span class="d d2">.</span><span class="d d3">.</span></div>
     </div>
+    <div class="ichip c3">🛠️ Now I help people build &amp; fix AI systems</div>
   </div>
 </div>
 <div class="mission">So you can <strong>adapt to the new economy</strong>, and thrive in it.</div>
-<div class="own-views mono">VIEWS ARE MY OWN</div>
-""", anims=[(".intro-card", "rise", 0.02, None), (".avatar", "pop", 0.06, None), (".wave", "to", 0.1, {"rotation": 18, "transformOrigin": "70% 80%", "duration": .25, "yoyo": True, "repeat": 5, "ease": "sine.inOut"}),
-            (".fullname", "fade", 0.12, .6), (".c1", "riseX", 0.3, None), (".c2", "riseX", 0.4, None), (".c3", "riseX", 0.55, None),
-            (".mission", "rise", 0.75, None), (".own-views", "fade", 0.4, .6)]))
+""", anims=[(".intro-card", "rise", 0.02, None), (".avatar", "pop", 0.06, None),
+            (".wave", "to", 0.1, {"rotation": 18, "transformOrigin": "70% 80%", "duration": .25, "yoyo": True, "repeat": 5, "ease": "sine.inOut"}),
+            (".fullname", "fade", 0.12, .6), (".worked", "fade", 0.3, .5),
+            (".k1", "pop", 0.32, None), (".k2", "pop", 0.36, None), (".k3", "pop", 0.4, None), (".k4", "pop", 0.44, None), (".k5", "pop", 0.48, None),
+            (".more", "pop", 0.52, None),
+            (".d1", "to", 0.54, {"opacity": 0.15, "duration": .3, "yoyo": True, "repeat": 7, "ease": "sine.inOut"}),
+            (".d2", "to", 0.56, {"opacity": 0.15, "duration": .3, "yoyo": True, "repeat": 7, "ease": "sine.inOut"}),
+            (".d3", "to", 0.58, {"opacity": 0.15, "duration": .3, "yoyo": True, "repeat": 7, "ease": "sine.inOut"}),
+            (".c3", "riseX", 0.65, None), (".mission", "rise", 0.75, None)]))
 
 # 03 ── 2050 forecasts ──────────────────────────────────────────────────────
 S.append(dict(id="s03", dark=False, rule=0, kick="LABOUR'S SHARE IN 2050 · FORECASTS", html="""
@@ -271,7 +277,7 @@ S.append(dict(id="s17", dark=True, rule=0, kick="JOIN THE COCKPIT", html=f"""
     <div class="cta-pill">🎓 Eventbrite meetups</div>
     <div class="cta-pill">🧑‍✈️ Skool community</div>
   </div>
-  <div class="cta-link mono">LINK IN THE DESCRIPTION</div>
+  <div class="cta-link mono">skool.com/delivery-pilot-8938</div>
 </div>
 <svg width="1920" height="200" viewBox="0 0 1920 200" style="position:absolute;left:0;top:860px">
 <path class="ln route" id="s17route" pathLength="1" d="M-60 150 C500 40 1400 40 1980 120" fill="none" stroke="#0BB5A4" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 18"/>
@@ -286,7 +292,8 @@ WORD_CUES = {
  "s01": {".bill": "w:proof", ".y1": ["w:1947", "w:today#2"], ".c1": ["w:hundred", "w:today#2"], ".c2": ["w:hundred", "w:today#2"],
          ".y2": "w:today#2", ".seg.wk": "w:today#2", ".seg.ow": "w:today#2"},
  "s02": {".split": "w:dead", ".t3": "w:dead", ".stamp": "w:ai", ".la": "w:together", ".lb": "w:together", ".promise": "w:four"},
- "s02i": {".avatar": "w:im", ".fullname": "w:rifat", ".wave": "w:im", ".c1": "w:united", ".c2": "w:ibm", ".c3": "w:build", ".own-views": "w:ibm", ".mission": "w:adapt"},
+ "s02i": {".avatar": "w:im", ".wave": "w:im", ".fullname": "w:united", ".worked": "w:worked", ".k1": "w:ibm", ".k2": "w:microsoft", ".k3": "w:goldman",
+          ".k4": "w:accenture", ".k5": "w:capgemini", ".more": "w:more", ".d1": "w:more", ".d2": "w:more", ".d3": "w:more", ".c3": "w:build", ".mission": "w:adapt"},
  "s03": {".col@0": "w:2050", ".col@1": "w:fifty", ".col@2": "w:forty", ".col@3": "w:forty#2", ".gs": "w:goldman"},
  "s04": {".k1": "w:block", ".c1": "w:cut", ".k2": "w:gross", ".c2": "w:up", ".chip": "w:analysts"},
  "s05": {".ln": "w:every", ".notenough": "w:own"},
