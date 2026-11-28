@@ -10,7 +10,7 @@ python3 -I scripts/publish_youtube.py check                 # read-only: which c
 python3 -I scripts/publish_youtube.py upload --go           # PRIVATE upload of the latest renders/draft-vN.mp4
 ```
 
-First real upload: **draft-v6** on 2026-11-28 → https://studio.youtube.com/video/tQmkZvLxY9U/edit (private).
+Current upload: **draft-v7** → https://studio.youtube.com/video/mJn4_SS80xc/edit (private). The draft-v6 upload (tQmkZvLxY9U) was replaced and deleted under the §9b deletion rule.
 
 ---
 

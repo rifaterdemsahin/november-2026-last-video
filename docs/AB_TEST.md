@@ -1,7 +1,7 @@
 # 🧪 A/B test kit: thumbnails and titles
 
 Part of the master spec ([MASTER_SPEC.md §9b](../MASTER_SPEC.md), [docs/YOUTUBE_UPLOAD.md](YOUTUBE_UPLOAD.md)).
-Video: **The 4 New Rules of the AI Economy**, https://studio.youtube.com/video/tQmkZvLxY9U/edit (private).
+Video: **The 4 New Rules of the AI Economy**, https://studio.youtube.com/video/mJn4_SS80xc/edit (private).
 
 ## What's already done via the API
 
@@ -16,7 +16,7 @@ Video: **The 4 New Rules of the AI Economy**, https://studio.youtube.com/video/t
 | Embedding | on (so the fly.io site can embed it) |
 | Visibility | **private** |
 
-Re-push any metadata change: edit `scripts/make_youtube_meta.py` → `python3 scripts/make_youtube_meta.py` → `python3 -I scripts/publish_youtube.py update tQmkZvLxY9U --go` (add `--thumb renders/ab/thumb-B.jpg` to swap the default thumbnail).
+Re-push any metadata change: edit `scripts/make_youtube_meta.py` → `python3 scripts/make_youtube_meta.py` → `python3 -I scripts/publish_youtube.py update mJn4_SS80xc --go` (add `--thumb renders/ab/thumb-B.jpg` to swap the default thumbnail).
 
 ## Thumbnails ready for Test & Compare
 
