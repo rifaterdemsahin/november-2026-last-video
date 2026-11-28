@@ -22,4 +22,6 @@ Each round: write notes here → update `scripts/vo.json` and/or `scripts/build_
 
 ## Draft v1: your notes
 
+Use **https://november-2026-last-video.fly.dev/review.html**: press **N** at any moment, type the note, **⌘/Ctrl+Enter**, then **📋 Copy for Claude** and paste in chat. Claude logs the pasted notes here.
+
 <!-- Add notes here, e.g. "s05: too fast", "s12: drop HubSpot line" -->

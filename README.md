@@ -8,6 +8,7 @@
 An English explainer adapted from a Turkish-language video ([source](https://www.youtube.com/watch?v=RxfM8iWtZro)), built with the same pipeline as [junior-dev-pilots](https://github.com/rifaterdemsahin/junior-dev-pilots).
 
 🚀 **Live player (Fly.io):** [november-2026-last-video.fly.dev](https://november-2026-last-video.fly.dev/)
+📝 **Give timecoded feedback:** [/review.html](https://november-2026-last-video.fly.dev/review.html)
 🎬 **Draft MP4:** [/renders/draft-v1.mp4](https://november-2026-last-video.fly.dev/renders/draft-v1.mp4)
 ⏱️ **Length:** ~5:42 · 16 scenes · 1920×1080 · HyperFrames (HTML + GSAP)
 
@@ -27,6 +28,7 @@ An English explainer adapted from a Turkish-language video ([source](https://www
 | `scripts/make_vo.py` | 🎙️ Kokoro TTS → `assets/vo-NN.wav` + durations |
 | `scripts/build_composition.py` | 🎞️ Builds `index.html`, `scenes.json`, `player.html` |
 | `index.html` | 🎞️ HyperFrames root composition (generated) |
+| `review.html` | 📝 Timecoded feedback UI on the MP4 (notes in localStorage → 📋 Copy for Claude) |
 | `player.html` | ▶️ Web player with synced audio (generated from `player.template.html`) |
 | `renders/` | 🎬 MP4 renders |
 | `Dockerfile` / `nginx.conf` / `fly.toml` | ☁️ Fly.io deploy |
