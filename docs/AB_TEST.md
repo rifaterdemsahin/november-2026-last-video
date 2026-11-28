@@ -8,8 +8,8 @@ Video: **The 4 New Rules of the AI Economy**, https://studio.youtube.com/video/m
 | Item | State |
 |---|---|
 | Title | **The 4 New Rules of the AI Economy** |
-| Description | 1,635 characters: hook in the first two lines, the 4 rules, case studies, creator intro ("views are my own"), Delivery Pilot link, comment question, **chapters**, sources line, AI disclosure, 3 hashtags |
-| Tags | 16 (AI economy, future of work, AI and jobs, AI careers, new rules of work, labour share, employee ownership, AI agents, outcome-based pricing, build in public, Lovable, Base44, Delivery Pilot, Rifat Erdem Sahin, IBM, UK tech) |
+| Description | 1,745 characters: hook in the first two lines, the 4 rules, case studies, creator intro (UK; worked for IBM, Microsoft, Goldman Sachs, Accenture, Capgemini and more), **Skool link** (skool.com/delivery-pilot-8938) + deliverypilot.net, comment question, **chapters**, sources line, AI disclosure, 3 hashtags |
+| Tags | 15 (AI economy, future of work, AI and jobs, AI careers, new rules of work, labour share, employee ownership, AI agents, outcome-based pricing, build in public, Lovable, Base44, Delivery Pilot, Rifat Erdem Sahin, UK tech) |
 | Category / language | Education (27) · English |
 | Thumbnail | **A** set as the default |
 | Captions | English (`captions/en.srt`) serving |
@@ -50,7 +50,7 @@ Pairing that keeps title and thumbnail from repeating each other: title 1 + thum
 ## Before going public
 
 - [ ] Sources added to the description (replace the "being verified" line)
-- [ ] Eventbrite link added next to the Delivery Pilot link
+- [ ] Eventbrite link added (Skool link ✅ already in)
 - [ ] "Altered or synthetic content" set to **Yes**
 - [ ] Test & Compare started with A / B / C
 - [ ] End screen: subscribe + Delivery Pilot link; cards at the Base44 (≈4:30) and CTA (≈5:15) moments
