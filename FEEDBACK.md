@@ -25,3 +25,34 @@ Each round: write notes here → update `scripts/vo.json` and/or `scripts/build_
 Use **https://november-2026-last-video.fly.dev/review.html**: press **N** at any moment, type the note, **⌘/Ctrl+Enter**, then **📋 Copy for Claude** and paste in chat. Claude logs the pasted notes here.
 
 <!-- Add notes here, e.g. "s05: too fast", "s12: drop HubSpot line" -->
+
+
+## Round 1: your notes on draft-v1 (2026-11-28) → addressed in draft-v2
+
+| # | Time | Note | v2 change |
+|---|---|---|---|
+| 1 | 00:05.6 S01 | Animated rich/poor on the lines, with emoji | 🤑 rides the green "rich" line, 😟 rides the red line (scene 02) |
+| 2 | 00:40.1 S03 | Show the dollar figures with the animation | Hook is now an animated $100 bill: $65/$35 → $53/$47 |
+| 3–5, 7 | various | Remove all "verify" lower thirds | All on-screen source/VERIFY lines removed (sources stay in SPEC.md §5) |
+| 6 | 02:48.0 S09 | Skool promotion at the end; students free at Eventbrite meetups + Skool | CTA card in scene 16 |
+| 8 | 05:13.7 S15 | Pilot → delivery pilot; the director matters more; drop watches/Super Bowl; being a pilot takes courage | Scene 15 rewritten as Rule 4 |
+| 9 | 05:23.3 S16 | More unknown than known; pilots with meaning who genuinely need the resources | Scene 15 narration + star-field visual |
+| 10 | 05:25.1 S16 | Remove "translated from Turkish" | Credit line removed |
+| 11 | 05:30.6 S16 | Rule 2 → "learn to pilot the AI" | "Learn to pilot the machine" (also signposted at scene 09) |
+| 12 | 05:33.7 S16 | Rule 4 → focus on the meaningful | "Chase meaningful things" |
+| 13 | 05:41.4 S16 | Invite to the Delivery Pilot Skool community | CTA card + narration |
+
+### Rewrite brief (retention editor), applied in draft-v2
+
+- [x] Tighter hook: the $65 → $53 split lands within ~12 s; "four new rules" promised in scene 02
+- [x] Each rule signposted when its section starts (RULE n banner + a persistent 1-2-3-4 tracker)
+- [x] Pattern interrupt between CoolIT and the productivity numbers (scene 07, "Too many numbers?")
+- [x] Open loop at the end of scene 08 → Rule 2
+- [x] Piloting/steering language (the workhorse became "pilot the machine")
+- [x] Dynamic visuals: animated $100 bill, emoji riders, plane on motion paths, pricing side by side, B-roll slots for Lovable/Base44
+- [x] Closing CTA: "Which rule is yours this year?" + Delivery Pilot Skool invite
+- [ ] Real screen recordings for the B-roll slots (scenes 13, 14), to capture
+
+## Draft v2: your notes
+
+Use **https://november-2026-last-video.fly.dev/review.html** (now on v2): press **N**, note, **⌘+Enter**, then **📋 Copy for Claude**.

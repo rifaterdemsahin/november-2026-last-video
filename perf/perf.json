@@ -1,0 +1,78 @@
+{
+ "measured_at": "2026-11-28T14:11:23",
+ "machine": {
+  "cpu": "Apple M1 Max",
+  "cores": 10,
+  "ram_gb": 64,
+  "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+ },
+ "video": {
+  "version": "draft-v2",
+  "seconds": 308.37,
+  "scenes": 16,
+  "frames": 9251
+ },
+ "steps": [
+  {
+   "step": "Voiceover (Kokoro TTS)",
+   "what": "16 lines, 763 words, local CPU",
+   "seconds": 111.52,
+   "ok": true,
+   "media_seconds": 283.0,
+   "realtime_factor": 0.394
+  },
+  {
+   "step": "Build composition",
+   "what": "scenes.py + durations → index.html, player.html",
+   "seconds": 0.04,
+   "ok": true
+  },
+  {
+   "step": "Final script",
+   "what": "vo.json → FINAL_SCRIPT.md",
+   "seconds": 0.04,
+   "ok": true
+  },
+  {
+   "step": "HyperFrames check",
+   "what": "lint + runtime + layout + motion + contrast",
+   "seconds": 7.42,
+   "ok": false
+  },
+  {
+   "step": "Snapshot (16 frames)",
+   "what": "one PNG per scene + contact sheets",
+   "seconds": 8.43,
+   "ok": true
+  },
+  {
+   "step": "Render MP4 (draft)",
+   "what": "1920×1080 · 30 fps · H.264 + AAC",
+   "seconds": 267.3,
+   "ok": true,
+   "media_seconds": 308.37,
+   "realtime_factor": 0.867,
+   "output_mb": 29.8,
+   "frames": 9251,
+   "fps_rendered": 34.6
+  }
+ ],
+ "historical": [
+  {
+   "step": "Download audio (yt-dlp)",
+   "seconds": 5,
+   "note": "14.5 MB at ~15 MB/s (from the yt-dlp log)"
+  },
+  {
+   "step": "Transcribe Turkish (Whisper small, CPU)",
+   "seconds": 630,
+   "media_seconds": 933.6,
+   "note": "≈10.5 min for 15.6 min of audio (approx., from the session log)"
+  },
+  {
+   "step": "Render draft-v1 (5:42)",
+   "seconds": null,
+   "note": "not timed"
+  }
+ ]
+}

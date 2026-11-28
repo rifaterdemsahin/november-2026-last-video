@@ -1,4 +1,4 @@
-# 📐 SPEC: The New Rules of the AI Economy (Draft v1)
+# 📐 SPEC: The New Rules of the AI Economy (Draft v2)
 
 > Style, pipeline and rules: see [MASTER_SPEC.md](MASTER_SPEC.md). This file holds only what is specific to this video.
 
@@ -24,7 +24,7 @@ This spec follows the same pipeline as [junior-dev-pilots](https://github.com/ri
 GOAL:    An English-speaking viewer leaves knowing the four new rules: own a piece, steer the AI,
          charge for outcomes, give what machines can't.
 OUTPUT:  HyperFrames, 1920 x 1080, 30 fps
-TIME:    ~341.6 s (5:42) x 30 = ~10,250 frames. Voice-led; no music in v1.
+TIME:    ~308.4 s (5:08) x 30 = ~9,250 frames. Voice-led; no music yet (see IMPROVEMENTS.md).
 LOOK:    Same system as junior-dev-pilots (channel consistency):
          paper #F3F0E8 with a 96 px grid at 5.5% ink; dark scenes #0A1020 with a teal grid at 9%.
          Ink #0E1626. Orange #E5470E = the decline / the loser. Teal #08897C (#0BB5A4 on dark) = the upswing / the winner.
@@ -37,31 +37,31 @@ MOTION:  enter = power3.out 0.8 s (rise 50 px / slide 80 px); pop = back.out(2) 
          every scene: 0.7 s left-to-right wipe in, a 3% slow push for its whole length.
          Reveals are cued as a fraction of each scene's voice line (draft); v2 should use word timings.
 SHOTS:   16 scenes, one per voice line, see SCRIPT.en.md / scenes.json for times.
-BANNED:  emoji on screen, neon/glow, purple gradients, everything appearing at once,
-         profanity, unverified numbers without a "VERIFY" source line.
+BANNED:  neon/glow, purple gradients, everything appearing at once, profanity,
+         on-screen VERIFY/source lines (sources live in §5 + the description).
 QA:      every scene's end frame readable at 28 px+; no overflow; every number has a source line or is in the voice only.
 ```
 
-## 3. Structure (scene → idea)
+## 3. Structure, v2 (scene → idea)
 
-| # | Scene | Idea from the Turkish source |
-|---|---|---|
-| 01 | The middle is disappearing | rich & poor used to grow together; now AI joins the party |
-| 02 | Stop playing the old game | new game, new rules |
-| 03 | $65 → $53 | US labour share of every $100, lowest on record |
-| 04 | 2050 forecasts | economists 50%, fast AI 45%, AI experts 40% |
-| 05 | Block | −40% staff, +24% gross profit (with the cost-cutting caveat) |
-| 06 | Cheapest option | your pay is set by the cheapest substitute |
-| 07 | CoolIT | employees owned a slice: ~$240k each |
-| 08 | AI dividend | productivity +10.6%, profits +38%, median real pay +2%; 88% vs 0.6% ownership |
-| 09 | Workhorse | AI is strong but doesn't know the road |
-| 10 | Seniors up, juniors down | Indeed +19% / −4%, Harvard ≈ −9% juniors, −19 pts when trusting AI wrongly |
-| 11 | The well | who trains the next senior? IBM 3×, Shopify 100 → 1,000 |
-| 12 | Outcomes | Salesforce $2 / $0, Intercom Fin $0.99, HubSpot $0.50, G2: 9% |
-| 13 | Customer is expensive | Lovable 1.2M projects/week, apps 2×, downloads +2% |
-| 14 | Base44 | 1 founder, $0 raised, 250k users, $80M from Wix, 8 people |
-| 15 | Experience economy | Super Bowl $12 → $4,500, luxury goods −2%, experiences growing |
-| 16 | The four rules | close + source credit |
+| # | Scene | Rule | Idea |
+|---|---|---|---|
+| 01 | Hook: $100 split | | $65 → $53 to workers, lowest ever |
+| 02 | The old deal is dead | | rich 🤑 vs everyone else 😟; + AI; 4 new rules promised |
+| 03 | 2050 forecasts | | 50 / 45 / 40%; Goldman Sachs |
+| 04 | Block | | −40% staff, +24% gross profit (+ caveat) |
+| 05 | Cheapest option | | your pay = the cheapest substitute; labour alone isn't enough |
+| 06 | **Rule 1: Own a piece of the work** | 1 | CoolIT: $4.75B, ~$240k per employee |
+| 07 | Pattern interrupt | 1 | productivity +10.6%, profits +38%, real pay +2% |
+| 08 | Who owns it + open loop | 1 | 88% vs 0.6%; "own nothing? → Rule 2" |
+| 09 | **Rule 2: Learn to pilot the machine** | 2 | AI is an engine; pilot vs flying in circles |
+| 10 | The market pays pilots | 2 | Indeed +19% / −4%; Harvard ≈ −9%; −19 points |
+| 11 | Who trains the next pilot? | 2 | IBM 3×; Shopify 100 → 1,000 |
+| 12 | **Rule 3: Sell outcomes, not hours or code** | 3 | Salesforce $2 / $0, Fin $0.99, HubSpot/Zendesk; 9% |
+| 13 | Customer is expensive | 3 | Lovable 1.2M/week; apps 2×, downloads +2% |
+| 14 | Base44 | 3 | distribution: 1 founder, 250k users, $80M, 8 people |
+| 15 | **Rule 4: Chase meaningful things** | 4 | more unknown than known; delivery pilots; courage |
+| 16 | Recap + CTA | all | which rule is yours? Delivery Pilot on Skool (students free) |
 
 ## 4. Translation & adaptation rules
 

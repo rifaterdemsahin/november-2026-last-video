@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>⏱️ Performance · The New Rules of the AI Economy</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#070b14;--panel:#0e1626;--panel2:#121c30;--border:rgba(11,181,164,.25);--teal:#0bb5a4;--orange:#e5470e;--ink:#eaf2f5;--muted:#8fa3b0;--line:rgba(255,255,255,.1)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.5}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;background:rgba(14,22,38,.92);border-bottom:1px solid var(--border);position:sticky;top:0}
+  .brand{font:800 16px Outfit,sans-serif}
+  .links{display:flex;gap:8px;flex-wrap:wrap}
+  .links a{color:var(--ink);text-decoration:none;font:500 12px 'JetBrains Mono',monospace;padding:6px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04)}
+  .links a:hover{border-color:var(--teal)}
+  main{max-width:1100px;margin:0 auto;padding:32px 20px 60px}
+  h1{font:800 40px/1.1 Outfit,sans-serif;letter-spacing:-.02em;margin-bottom:8px}
+  h2{font:800 24px Outfit,sans-serif;margin:40px 0 14px}
+  .meta{color:var(--muted);font:500 13px 'JetBrains Mono',monospace}
+  .answer{margin:28px 0 8px;background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:24px 28px}
+  .answer .big{font:800 56px/1 Outfit,sans-serif;color:var(--teal)}
+  .answer p{color:var(--muted);margin-top:10px;font-size:16px}
+  .answer p b{color:var(--ink)}
+  .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:16px;font:500 14px 'JetBrains Mono',monospace;color:var(--muted)}
+  .facts b{color:var(--ink);font-weight:600}
+  .chart{display:flex;flex-direction:column;gap:10px}
+  .bar-row{display:grid;grid-template-columns:230px 1fr 90px;gap:14px;align-items:center}
+  .bar-row .name{font-size:14px;font-weight:600}
+  .bar-row .name small{display:block;color:var(--muted);font-weight:400;font-size:12px}
+  .track{background:var(--panel2);border-radius:6px;height:26px;overflow:hidden}
+  .fill{height:100%;background:var(--teal);border-radius:6px;min-width:3px}
+  .fill.render{background:var(--orange)}
+  .fill.hist{background:repeating-linear-gradient(45deg,#5f6a7d 0 8px,#4a5568 8px 16px)}
+  .val{font:600 14px 'JetBrains Mono',monospace;text-align:right}
+  table{width:100%;border-collapse:collapse;font-size:14px;background:var(--panel);border-radius:12px;overflow:hidden}
+  th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}
+  th{font:600 12px 'JetBrains Mono',monospace;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;background:var(--panel2)}
+  td.n{font-family:'JetBrains Mono',monospace;text-align:right;white-space:nowrap}
+  .tips li{margin:8px 0 8px 20px;color:var(--muted)}
+  .tips li b{color:var(--ink)}
+  .legend{display:flex;gap:18px;margin:6px 0 14px;font:500 12px 'JetBrains Mono',monospace;color:var(--muted)}
+  .legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+  @media (max-width:700px){.bar-row{grid-template-columns:1fr 70px}.bar-row .track{grid-column:1/-1;order:3}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">⏱️ Performance · The New Rules of the AI Economy</div>
+  <div class="links"><a href="/">▶️ Player</a><a href="/review.html">📝 Review</a><a href="/perf/perf.json" target="_blank">{ } perf.json</a></div>
+</header>
+<main>
+  <h1>How long does it take to make this video?</h1>
+  <div class="meta" id="measured">Loading…</div>
+
+  <div class="answer" id="answer"></div>
+
+  <h2>Every step, measured</h2>
+  <div class="legend"><span style="--c:#0bb5a4">measured now</span><span style="--c:#e5470e">MP4 render</span><span style="--c:#5f6a7d">earlier run (approx.)</span></div>
+  <div class="chart" id="chart"></div>
+
+  <h2>Details</h2>
+  <table id="table"><thead><tr><th>Step</th><th>What</th><th style="text-align:right">Time</th><th style="text-align:right">× realtime</th></tr></thead><tbody></tbody></table>
+
+  <h2>What makes it faster</h2>
+  <ul class="tips">
+    <li><b>Draft renders while reviewing.</b> <code>-q draft</code> is what's timed here; <code>-q delivery</code> (final) is slower and should run only once, after the last review.</li>
+    <li><b>Render only what changed.</b> For a one-scene fix, snapshot that scene (<code>snapshot --at</code>, ~seconds) instead of re-rendering the whole MP4; the web player on Fly needs no render at all.</li>
+    <li><b>Transcribe once.</b> Whisper on CPU is the slowest step but runs once per source video. <code>--model small</code> on the Apple GPU (or a faster-whisper / Parakeet build) cuts it 3–5×.</li>
+    <li><b>Voiceover re-times the film.</b> Changing one line re-voices one scene in ~5 s, then a rebuild takes under a second.</li>
+    <li><b>Cloud render</b> (<code>npx hyperframes publish</code>/cloud) frees the laptop for long, final renders.</li>
+  </ul>
+</main>
+<script>
+const fmt = s => s == null ? "—" : s < 60 ? s.toFixed(1) + " s" : Math.floor(s / 60) + " min " + Math.round(s % 60) + " s";
+const esc = s => String(s ?? "").replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+fetch("/perf/perf.json", {cache: "no-store"}).then(r => r.json()).then(d => {
+  const m = d.machine, v = d.video;
+  document.getElementById("measured").textContent = `Measured ${d.measured_at.replace("T", " ")} · ${m.cpu} · ${m.cores} cores · ${m.ram_gb} GB RAM · video ${v.version}: ${fmt(v.seconds)}, ${v.scenes} scenes, ${v.frames.toLocaleString()} frames`;
+  const render = d.steps.find(s => s.step.startsWith("Render"));
+  const iter = d.steps.filter(s => !s.step.startsWith("Render")).reduce((a, s) => a + s.seconds, 0) + (render ? render.seconds : 0);
+  const hist = d.historical.filter(h => h.seconds).reduce((a, h) => a + h.seconds, 0);
+  document.getElementById("answer").innerHTML = render ? `
+    <div class="big">${fmt(render.seconds)}</div>
+    <p>to render the full <b>${fmt(v.seconds)}</b> video to MP4: about <b>${render.realtime_factor.toFixed(2)}×</b> its running time (${render.fps_rendered} frames/s, ${render.output_mb} MB).</p>
+    <div class="facts">
+      <span>One feedback round, voice → MP4: <b>${fmt(iter)}</b></span>
+      <span>From a new YouTube link (incl. one-off transcription): <b>≈ ${fmt(iter + hist)}</b></span>
+    </div>` : `<p>Render not measured in this run.</p>`;
+  const rows = [...d.steps.map(s => ({...s, kind: s.step.startsWith("Render") ? "render" : ""})),
+                ...d.historical.filter(h => h.seconds).map(h => ({...h, what: h.note, kind: "hist"}))];
+  const max = Math.max(...rows.map(r => r.seconds));
+  document.getElementById("chart").innerHTML = rows.map(r => `
+    <div class="bar-row"><div class="name">${esc(r.step)}<small>${esc(r.what || "")}</small></div>
+    <div class="track"><div class="fill ${r.kind}" style="width:${(r.seconds / max * 100).toFixed(2)}%"></div></div>
+    <div class="val">${fmt(r.seconds)}</div></div>`).join("");
+  document.querySelector("#table tbody").innerHTML = rows.concat(d.historical.filter(h => !h.seconds).map(h => ({...h, what: h.note}))).map(r => `
+    <tr><td>${esc(r.step)}</td><td>${esc(r.what || "")}</td><td class="n">${fmt(r.seconds)}</td><td class="n">${r.realtime_factor ? r.realtime_factor.toFixed(2) + "×" : (r.media_seconds && r.seconds ? (r.seconds / r.media_seconds).toFixed(2) + "×" : "—")}</td></tr>`).join("");
+}).catch(() => { document.getElementById("measured").textContent = "perf.json not found: run python3 scripts/benchmark.py"; });
+</script>
+</body>
+</html>

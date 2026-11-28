@@ -1,85 +1,85 @@
 {
- "total": 341.58,
+ "total": 308.37,
  "scenes": [
   {
    "id": "s01",
    "start": 0.0,
-   "label": "01 \u00b7 Hook: the middle is disappearing"
+   "label": "01 \u00b7 Hook: the $100 split"
   },
   {
    "id": "s02",
-   "start": 16.55,
-   "label": "02 \u00b7 A new game"
+   "start": 18.19,
+   "label": "02 \u00b7 The old deal is dead + four rules"
   },
   {
    "id": "s03",
-   "start": 34.01,
-   "label": "03 \u00b7 Labour's share of every $100"
+   "start": 33.65,
+   "label": "03 \u00b7 2050: still falling"
   },
   {
    "id": "s04",
-   "start": 54.12,
-   "label": "04 \u00b7 2050 forecast"
+   "start": 50.9,
+   "label": "04 \u00b7 Block: fewer people, more profit"
   },
   {
    "id": "s05",
-   "start": 75.06,
-   "label": "05 \u00b7 Fewer people, more profit"
+   "start": 68.62,
+   "label": "05 \u00b7 Your price is the cheapest alternative"
   },
   {
    "id": "s06",
-   "start": 96.17,
-   "label": "06 \u00b7 Your price is the cheapest alternative"
+   "start": 84.1,
+   "label": "06 \u00b7 Rule 1: Own a piece of the work \u00b7 CoolIT"
   },
   {
    "id": "s07",
-   "start": 111.31,
-   "label": "07 \u00b7 CoolIT: own a slice"
+   "start": 106.66,
+   "label": "07 \u00b7 Pattern interrupt: the one number"
   },
   {
    "id": "s08",
-   "start": 135.51,
-   "label": "08 \u00b7 Productivity vs pay"
+   "start": 124.87,
+   "label": "08 \u00b7 Who owns it + open loop"
   },
   {
    "id": "s09",
-   "start": 157.52,
-   "label": "09 \u00b7 The workhorse"
+   "start": 141.99,
+   "label": "09 \u00b7 Rule 2: Learn to pilot the machine"
   },
   {
    "id": "s10",
-   "start": 178.23,
-   "label": "10 \u00b7 Senior up, junior down"
+   "start": 159.97,
+   "label": "10 \u00b7 The market pays pilots"
   },
   {
    "id": "s11",
-   "start": 203.33,
-   "label": "11 \u00b7 Who trains the next senior?"
+   "start": 183.37,
+   "label": "11 \u00b7 Who trains the next pilot?"
   },
   {
    "id": "s12",
-   "start": 225.62,
-   "label": "12 \u00b7 Pay for outcomes"
+   "start": 202.33,
+   "label": "12 \u00b7 Rule 3: Sell outcomes, not hours or code"
   },
   {
    "id": "s13",
-   "start": 251.11,
+   "start": 224.57,
    "label": "13 \u00b7 Building is cheap, customers are expensive"
   },
   {
    "id": "s14",
-   "start": 273.57,
+   "start": 238.41,
    "label": "14 \u00b7 Base44: distribution wins"
   },
   {
    "id": "s15",
-   "start": 296.79,
-   "label": "15 \u00b7 The experience economy"
+   "start": 258.88,
+   "label": "15 \u00b7 Rule 4: Chase meaningful things"
   },
   {
    "id": "s16",
-   "start": 322.72,
-   "label": "16 \u00b7 The four rules"
+   "start": 282.02,
+   "label": "16 \u00b7 The four rules + join Delivery Pilot"
   }
  ]
 }
