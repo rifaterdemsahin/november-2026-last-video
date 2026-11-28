@@ -12,6 +12,12 @@
   "text": "For decades, the rich and everyone else grew together. That deal is dead, and AI just finished it off. But this isn't a funeral. It's a new game, with four new rules. Learn them, and this could be the best decade of your career."
  },
  {
+  "id": "s02i",
+  "label": "Hi, I'm Rifat",
+  "visual": "Friendly intro card: monogram badge (or photo), 'Hi, I'm Rifat 👋', three chips (UK · IBM · build & fix AI systems), mission line, 'views are my own'.",
+  "text": "Quick intro before we start. I'm Rifat Erdem Şahin. I'm based in the United Kingdom, and I work at IBM. My mission is simple: to help people build and fix AI systems, so they can adapt to this new economy, and thrive in it. Let's get into it."
+ },
+ {
   "id": "s03",
   "label": "2050: still falling",
   "visual": "Forecast bars drop one by one as each group is named: today 53 → economists 50 → fast AI 45 → AI experts 40.",

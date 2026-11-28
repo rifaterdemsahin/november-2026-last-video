@@ -75,3 +75,10 @@ Use **https://november-2026-last-video.fly.dev/review.html** (now on v3).
 | Same technique for the Base44 scene (4:11) | Recorded automatically: base44.com, prompt typed (not submitted), scroll to apps built with Base44; promo bar hidden |
 | Last scene: focus on the CTA, centre the Skool part | New s17: centred "Delivery Pilot on Skool" end card; s16 is now a centred recap + "tell me in the comments" |
 | Update the master spec | Screen-recording rules (§10b), media modes, CTA end card, recap/CTA split |
+
+
+## Round 4 (2026-11-28) → draft-v5
+
+| Request | Change |
+|---|---|
+| After the hook, a friendly section introducing who I am: Rifat Erdem Sahin, at IBM, UK-based, helping people build and fix AI systems to adapt to the new economy | New scene **s02i** (after s02): white intro card, RES monogram (drop `assets/me.jpg` to use a photo), "Hi, I'm Rifat 👋" with a waving hand, chips for UK · IBM · build & fix AI systems, mission line, "views are my own". Voiced with George (1 paid call); music act A regenerated for the longer act (1 paid call) |

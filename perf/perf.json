@@ -59,6 +59,12 @@
  ],
  "historical": [
   {
+   "step": "Render draft-v5 (5:32, + creator intro)",
+   "seconds": 289,
+   "media_seconds": 331.7,
+   "note": ""
+  },
+  {
    "step": "Render draft-v4 (5:14, + Base44 recording, CTA scene)",
    "seconds": 279,
    "media_seconds": 314.3,

@@ -3,13 +3,13 @@
 > I am getting the video from the google ai > youtube
 > the spec : from https://github.com/rifaterdemsahin/junior-dev-pilots
 
-# 🎬 The New Rules of the AI Economy (Draft v4)
+# 🎬 The New Rules of the AI Economy (Draft v5)
 
 An English explainer adapted from a Turkish-language video ([source](https://www.youtube.com/watch?v=RxfM8iWtZro)), built with the same pipeline as [junior-dev-pilots](https://github.com/rifaterdemsahin/junior-dev-pilots).
 
 🚀 **Live player (Fly.io):** [november-2026-last-video.fly.dev](https://november-2026-last-video.fly.dev/)
 📝 **Give timecoded feedback:** [/review.html](https://november-2026-last-video.fly.dev/review.html)
-🎬 **Draft MP4:** [/renders/draft-v4.mp4](https://november-2026-last-video.fly.dev/renders/draft-v4.mp4)
+🎬 **Draft MP4:** [/renders/draft-v5.mp4](https://november-2026-last-video.fly.dev/renders/draft-v5.mp4)
 ⏱️ **Length:** ~5:08 · 16 scenes · 1920×1080 · HyperFrames (HTML + GSAP)
 
 ## 🧭 Core thesis
@@ -44,6 +44,6 @@ An English explainer adapted from a Turkish-language video ([source](https://www
 python3 scripts/make_vo.py            # needs ~/.venvs/kokoro (kokoro-onnx, soundfile)
 python3 scripts/build_composition.py
 npm run check
-npx hyperframes render -q draft -o renders/draft-v4.mp4
+npx hyperframes render -q draft -o renders/draft-v5.mp4
 fly deploy
 ```

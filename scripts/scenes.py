@@ -47,7 +47,7 @@ S.append(dict(id="s02", dark=False, rule=0, kick="THE OLD DEAL", html="""
 <line class="split" x1="740" y1="0" x2="740" y2="500" stroke="#5F6A7D" stroke-width="3" stroke-dasharray="10 12"/>
 <text class="t3" x="760" y="490" font-family="JetBrains Mono" font-size="28" fill="#5F6A7D">THE SPLIT</text>
 </svg>
-<div class="emo ea">🤑</div><div class="emo eb">😟</div>
+<div class="emo ea" data-layout-allow-overlap>🤑</div><div class="emo eb" data-layout-allow-overlap>😟</div>
 <div class="lab la tl">THE RICH</div><div class="lab lb org">EVERYONE ELSE</div>
 <div class="stamp">+ AI</div>
 <div class="promise"><span class="num tl">4</span><span>NEW<br>RULES</span></div>
@@ -55,6 +55,30 @@ S.append(dict(id="s02", dark=False, rule=0, kick="THE OLD DEAL", html="""
             (".emo.ea", "ride", 0.04, ["#s02a", 4.5]), (".emo.eb", "ride", 0.04, ["#s02b", 4.5]),
             (".split", "fade", 0.2, 1), (".t3", "fade", 0.2, 1), (".la", "fade", 0.36, .8), (".lb", "fade", 0.36, .8),
             (".stamp", "pop", 0.3, None), (".promise", "pop", 0.62, None)]))
+
+# 02i ── creator intro (friendly) ──────────────────────────────────────────
+import pathlib as _pl
+_photo = next((p for p in ["assets/me.jpg", "assets/me.png"] if (_pl.Path(__file__).resolve().parent.parent / p).exists()), None)
+_avatar = (f'<div class="avatar photo" style="background-image:url({_photo})"></div>' if _photo else
+           '<div class="avatar"><span>RES</span></div>')
+S.append(dict(id="s02i", dark=False, rule=0, kick="QUICK INTRO", html=f"""
+<div class="intro-card">
+  {_avatar}
+  <div class="intro-text">
+    <div class="hi">Hi, I'm <span class="tl">Rifat</span> <span class="wave">👋</span></div>
+    <div class="fullname">Rifat Erdem Sahin</div>
+    <div class="chips">
+      <div class="ichip c1">📍 Based in the United Kingdom</div>
+      <div class="ichip c2">💼 Working at IBM</div>
+      <div class="ichip c3">🛠️ I help people build &amp; fix AI systems</div>
+    </div>
+  </div>
+</div>
+<div class="mission">So you can <strong>adapt to the new economy</strong>, and thrive in it.</div>
+<div class="own-views mono">VIEWS ARE MY OWN</div>
+""", anims=[(".intro-card", "rise", 0.02, None), (".avatar", "pop", 0.06, None), (".wave", "to", 0.1, {"rotation": 18, "transformOrigin": "70% 80%", "duration": .25, "yoyo": True, "repeat": 5, "ease": "sine.inOut"}),
+            (".fullname", "fade", 0.12, .6), (".c1", "riseX", 0.3, None), (".c2", "riseX", 0.4, None), (".c3", "riseX", 0.55, None),
+            (".mission", "rise", 0.75, None), (".own-views", "fade", 0.4, .6)]))
 
 # 03 ── 2050 forecasts ──────────────────────────────────────────────────────
 S.append(dict(id="s03", dark=False, rule=0, kick="LABOUR'S SHARE IN 2050 · FORECASTS", html="""
@@ -262,6 +286,7 @@ WORD_CUES = {
  "s01": {".bill": "w:proof", ".y1": ["w:1947", "w:today#2"], ".c1": ["w:hundred", "w:today#2"], ".c2": ["w:hundred", "w:today#2"],
          ".y2": "w:today#2", ".seg.wk": "w:today#2", ".seg.ow": "w:today#2"},
  "s02": {".split": "w:dead", ".t3": "w:dead", ".stamp": "w:ai", ".la": "w:together", ".lb": "w:together", ".promise": "w:four"},
+ "s02i": {".avatar": "w:im", ".fullname": "w:rifat", ".wave": "w:im", ".c1": "w:united", ".c2": "w:ibm", ".c3": "w:build", ".own-views": "w:ibm", ".mission": "w:adapt"},
  "s03": {".col@0": "w:2050", ".col@1": "w:fifty", ".col@2": "w:forty", ".col@3": "w:forty#2", ".gs": "w:goldman"},
  "s04": {".k1": "w:block", ".c1": "w:cut", ".k2": "w:gross", ".c2": "w:up", ".chip": "w:analysts"},
  "s05": {".ln": "w:every", ".notenough": "w:own"},

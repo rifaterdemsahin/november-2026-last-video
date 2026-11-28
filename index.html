@@ -138,10 +138,26 @@ svg{overflow:visible}
 .cta-pill{font:700 38px Inter,sans-serif;color:#0A1020;background:#0BB5A4;padding:18px 34px;border-radius:999px}
 .cta-link{margin-top:40px;font-size:30px;color:#EAF2F5;letter-spacing:.14em}
 
+/* v5: friendly creator intro */
+.intro-card{position:absolute;left:50%;top:170px;width:1500px;margin-left:-750px;display:flex;align-items:center;gap:72px;background:#fff;border:3px solid rgba(14,22,38,.08);border-radius:48px;padding:64px 72px;box-shadow:0 30px 80px rgba(14,22,38,.10)}
+.avatar{flex:0 0 300px;height:300px;border-radius:50%;background:linear-gradient(135deg,#0BB5A4 0%,#08897C 100%);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 14px rgba(11,181,164,.15),0 20px 40px rgba(8,137,124,.25)}
+.avatar span{font:400 96px 'Archivo Black',sans-serif;color:#F3F0E8;letter-spacing:-.02em}
+.avatar.photo{background-size:cover;background-position:center}
+.intro-text{flex:1;min-width:0}
+.hi{font:800 112px/1 Outfit,sans-serif;letter-spacing:-.03em;color:#0E1626}
+.wave{display:inline-block}
+.fullname{font:600 34px 'JetBrains Mono',monospace;color:#5F6A7D;letter-spacing:.06em;margin:20px 0 34px}
+.chips{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.ichip{font:600 36px Inter,sans-serif;color:#0E1626;background:#F3F0E8;border:2px solid rgba(14,22,38,.10);border-radius:999px;padding:14px 30px}
+.ichip.c3{background:rgba(11,181,164,.12);border-color:rgba(8,137,124,.35);color:#065F56}
+.mission{position:absolute;left:0;width:1920px;text-align:center;top:850px;font:700 52px/1.2 Outfit,sans-serif;color:#0E1626}
+.mission strong{color:#08897C}
+.own-views{position:absolute;left:0;width:1920px;text-align:center;top:960px;font-size:28px;color:#5F6A7D;letter-spacing:.14em}
+
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="314.32" data-width="1920" data-height="1080">
+<div id="root" data-composition-id="main" data-start="0" data-duration="331.68" data-width="1920" data-height="1080">
 <section id="s01" class="scene clip" data-start="0.0" data-duration="18.22" data-track-index="0" data-track-kind="graphics">
 <div class="kick">OF EVERY $100 A US COMPANY EARNS</div><div class="h">Not wealthy today? You may <em>never</em> be.</div>
 <div class="bill">
@@ -162,12 +178,28 @@ svg{overflow:visible}
 <line class="split" x1="740" y1="0" x2="740" y2="500" stroke="#5F6A7D" stroke-width="3" stroke-dasharray="10 12"/>
 <text class="t3" x="760" y="490" font-family="JetBrains Mono" font-size="28" fill="#5F6A7D">THE SPLIT</text>
 </svg>
-<div class="emo ea">🤑</div><div class="emo eb">😟</div>
+<div class="emo ea" data-layout-allow-overlap>🤑</div><div class="emo eb" data-layout-allow-overlap>😟</div>
 <div class="lab la tl">THE RICH</div><div class="lab lb org">EVERYONE ELSE</div>
 <div class="stamp">+ AI</div>
 <div class="promise"><span class="num tl">4</span><span>NEW<br>RULES</span></div>
 </section>
-<section id="s03" class="scene clip" data-start="33.5" data-duration="18.95" data-track-index="0" data-track-kind="graphics">
+<section id="s02i" class="scene clip" data-start="33.5" data-duration="18.06" data-track-index="0" data-track-kind="graphics">
+<div class="kick">QUICK INTRO</div><div class="intro-card">
+  <div class="avatar"><span>RES</span></div>
+  <div class="intro-text">
+    <div class="hi">Hi, I'm <span class="tl">Rifat</span> <span class="wave">👋</span></div>
+    <div class="fullname">Rifat Erdem Sahin</div>
+    <div class="chips">
+      <div class="ichip c1">📍 Based in the United Kingdom</div>
+      <div class="ichip c2">💼 Working at IBM</div>
+      <div class="ichip c3">🛠️ I help people build &amp; fix AI systems</div>
+    </div>
+  </div>
+</div>
+<div class="mission">So you can <strong>adapt to the new economy</strong>, and thrive in it.</div>
+<div class="own-views mono">VIEWS ARE MY OWN</div>
+</section>
+<section id="s03" class="scene clip" data-start="50.86" data-duration="18.95" data-track-index="1" data-track-kind="graphics">
 <div class="kick">LABOUR'S SHARE IN 2050 · FORECASTS</div><div class="h">And it's <em>still falling</em>.</div>
 <div class="bars" style="left:120px;top:330px;height:600px;gap:70px">
   <div class="col"><div class="v num">53%</div><div class="b" style="height:424px;background:#0E1626"></div><div class="lbl">TODAY</div></div>
@@ -177,7 +209,7 @@ svg{overflow:visible}
 </div>
 <div class="card gs" style="left:1340px;top:800px;width:484px;padding:28px 36px"><h3>Goldman Sachs</h3><p>points the same way.</p></div>
 </section>
-<section id="s04" class="scene clip" data-start="51.75" data-duration="20.33" data-track-index="1" data-track-kind="graphics">
+<section id="s04" class="scene clip" data-start="69.11" data-duration="20.33" data-track-index="0" data-track-kind="graphics">
 <div class="kick">BLOCK (CASH APP)</div><div class="h">Fewer people. <strong>More profit.</strong></div>
 <div class="card k1" style="left:96px;top:340px;width:820px;height:440px;border-color:#E5470E">
   <div class="mono org" style="font-size:28px">STAFF</div>
@@ -189,7 +221,7 @@ svg{overflow:visible}
   <p>same period</p></div>
 <div class="chip" style="left:96px;top:840px">Some analysts: this is plain cost-cutting, not AI.</div>
 </section>
-<section id="s05" class="scene clip dark" data-start="71.38" data-duration="15.37" data-track-index="0" data-track-kind="graphics">
+<section id="s05" class="scene clip dark" data-start="88.74" data-duration="15.37" data-track-index="1" data-track-kind="graphics">
 <div class="kick">HOW YOUR SALARY IS SET</div><div class="h" style="max-width:1700px">Your pay = the <strong>cheapest option</strong> that could do your job.</div>
 <svg width="1728" height="430" viewBox="0 0 1728 430" style="position:absolute;left:96px;top:520px">
 <line x1="0" y1="410" x2="1728" y2="410" stroke="#9FB3BD" stroke-width="3"/>
@@ -199,7 +231,7 @@ svg{overflow:visible}
 </svg>
 <div class="sub notenough" style="top:960px;color:#EAF2F5;font-weight:700">On its own, labour is no longer enough.</div>
 </section>
-<section id="s06" class="scene clip" data-start="86.05" data-duration="24.2" data-track-index="1" data-track-kind="graphics">
+<section id="s06" class="scene clip" data-start="103.41" data-duration="24.2" data-track-index="0" data-track-kind="graphics">
 <div class="kick">COOLIT SYSTEMS · CANADA</div><div class="rule-banner"><span class="rn">RULE 1</span><span class="rt">Own a piece of the work.</span></div>
 <svg width="220" height="220" viewBox="-230 -230 460 460" style="position:absolute;left:1590px;top:740px">
 <circle r="200" fill="#0E1626"/>
@@ -210,9 +242,9 @@ svg{overflow:visible}
 <div class="card e2" style="left:1280px;top:360px;width:544px;height:300px;border-color:#08897C"><div class="mono tl" style="font-size:28px">AVG PER EMPLOYEE</div><div class="num tl c1" style="font-size:110px;margin-top:24px">$0k</div></div>
 <div class="sub s1" style="left:700px;top:720px;max-width:1120px">Same job. The difference? <b class="tl">They owned a slice.</b></div><div class="tracker"><span class="pill on">1 OWN</span><span class="pill">2 PILOT</span><span class="pill">3 OUTCOMES</span><span class="pill">4 MEANING</span></div>
 </section>
-<video id="vs06" class="clip media" src="assets/media/s06.mp4" data-start="86.65" data-duration="9.93" data-track-index="41" muted playsinline style="clip-path:inset(330px 1264px 150px 96px round 28px)"></video>
-<div id="hs06" class="clip mediahold" data-start="96.58" data-duration="12.97" data-track-index="43" style="background-image:url(assets/media/s06.last.jpg);clip-path:inset(330px 1264px 150px 96px round 28px)"></div>
-<section id="s07" class="scene clip" data-start="109.55" data-duration="17.8" data-track-index="0" data-track-kind="graphics">
+<video id="vs06" class="clip media" src="assets/media/s06.mp4" data-start="104.01" data-duration="9.93" data-track-index="40" muted playsinline style="clip-path:inset(330px 1264px 150px 96px round 28px)"></video>
+<div id="hs06" class="clip mediahold" data-start="113.94" data-duration="12.97" data-track-index="42" style="background-image:url(assets/media/s06.last.jpg);clip-path:inset(330px 1264px 150px 96px round 28px)"></div>
+<section id="s07" class="scene clip" data-start="126.91" data-duration="17.8" data-track-index="1" data-track-kind="graphics">
 <div class="kick">QUICK BREATH</div><div class="h breath">Too many numbers? <strong>Remember one.</strong></div>
 <div class="hbars" style="left:96px;top:330px;width:1500px;gap:34px">
   <div class="row r1"><span>Output per hour · since late 2022</span><div class="hb" style="width:419px;background:#0E1626"></div><b>+10.6%</b></div>
@@ -220,9 +252,9 @@ svg{overflow:visible}
   <div class="row r3"><span>Median pay, after inflation</span><div class="hb" style="width:79px;background:#E5470E"></div><b class="org">+2%</b></div>
 </div><div class="tracker"><span class="pill on">1 OWN</span><span class="pill">2 PILOT</span><span class="pill">3 OUTCOMES</span><span class="pill">4 MEANING</span></div>
 </section>
-<video id="vs09" class="clip media" src="assets/media/s09.mp4" data-start="144.25" data-duration="9.93" data-track-index="40" muted playsinline></video>
-<div id="hs09" class="clip mediahold" data-start="154.18" data-duration="9.38" data-track-index="42" style="background-image:url(assets/media/s09.last.jpg)"></div>
-<section id="s08" class="scene clip" data-start="126.65" data-duration="18.3" data-track-index="1" data-track-kind="graphics">
+<video id="vs09" class="clip media" src="assets/media/s09.mp4" data-start="161.61" data-duration="9.93" data-track-index="41" muted playsinline></video>
+<div id="hs09" class="clip mediahold" data-start="171.54" data-duration="9.38" data-track-index="43" style="background-image:url(assets/media/s09.last.jpg)"></div>
+<section id="s08" class="scene clip" data-start="144.01" data-duration="18.3" data-track-index="0" data-track-kind="graphics">
 <div class="kick">WHO OWNS THE STOCK · USA</div><div class="h">The AI dividend went to <em>owners</em>.</div>
 <div class="own-bar">
   <div class="ob top"><span class="num">88%</span><span class="ol">TOP 10%</span></div>
@@ -233,7 +265,7 @@ svg{overflow:visible}
   <div class="mono tl" style="font-size:28px">OWN NOTHING?</div>
   <h3 style="margin-top:24px">You still have one lever.</h3><p>→ Rule 2</p></div><div class="tracker"><span class="pill on">1 OWN</span><span class="pill">2 PILOT</span><span class="pill">3 OUTCOMES</span><span class="pill">4 MEANING</span></div>
 </section>
-<section id="s09" class="scene clip dark" data-start="144.25" data-duration="19.31" data-track-index="0" data-track-kind="graphics">
+<section id="s09" class="scene clip dark" data-start="161.61" data-duration="19.31" data-track-index="1" data-track-kind="graphics">
 <div class="kick">AI IS AN ENGINE</div><div class="bgshade"></div><div class="rule-banner"><span class="rn">RULE 2</span><span class="rt">Learn to pilot the machine.</span></div>
 <svg width="1728" height="560" viewBox="0 0 1728 560" style="position:absolute;left:96px;top:380px">
 <path class="ln w" pathLength="1" d="M60 300 C160 120 300 120 300 260 S160 420 260 420 S480 300 420 200 S300 60 520 120 S700 420 600 440 S480 300 640 260" fill="none" stroke="#E5470E" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 18"/>
@@ -245,14 +277,14 @@ svg{overflow:visible}
 </svg>
 <svg class="plane" width="80" height="80" viewBox="0 0 64 64" style="position:absolute;left:0;top:0;color:#0BB5A4"><path d="M32 2 Q35 2 36 8 L37 24 L61 38 L61 44 L37 37 L36 53 L44 58 L44 62 L32 59 L20 62 L20 58 L28 53 L27 37 L3 44 L3 38 L27 24 L28 8 Q29 2 32 2 Z" fill="currentColor"/></svg><div class="tracker"><span class="pill done">1 OWN</span><span class="pill on">2 PILOT</span><span class="pill">3 OUTCOMES</span><span class="pill">4 MEANING</span></div>
 </section>
-<section id="s10" class="scene clip" data-start="162.86" data-duration="23.02" data-track-index="1" data-track-kind="graphics">
+<section id="s10" class="scene clip" data-start="180.22" data-duration="23.02" data-track-index="0" data-track-kind="graphics">
 <div class="kick">THE JOB MARKET SAYS IT</div><div class="h">The market already <strong>pays pilots</strong>.</div>
 <div class="card m1" style="left:96px;top:340px;width:540px;height:400px;border-color:#08897C"><div class="mono tl" style="font-size:28px">SENIOR POSTINGS</div><div class="num tl" style="font-size:150px;margin-top:40px">+19%</div></div>
 <div class="card m2" style="left:690px;top:340px;width:540px;height:400px;border-color:#E5470E"><div class="mono org" style="font-size:28px">ENTRY-LEVEL POSTINGS</div><div class="num org" style="font-size:150px;margin-top:40px">−4%</div></div>
 <div class="card m3" style="left:1284px;top:340px;width:540px;height:400px;border-color:#E5470E"><div class="mono org" style="font-size:28px">JUNIORS AT AI FIRMS</div><div class="num org" style="font-size:150px;margin-top:40px">≈−9%</div></div>
 <div class="sub m4" style="top:800px;max-width:1700px">Blindly trusting AI on the wrong task: <b class="org">19 points</b> less likely to be right.</div><div class="tracker"><span class="pill done">1 OWN</span><span class="pill on">2 PILOT</span><span class="pill">3 OUTCOMES</span><span class="pill">4 MEANING</span></div>
 </section>
-<section id="s11" class="scene clip" data-start="185.18" data-duration="20.31" data-track-index="0" data-track-kind="graphics">
+<section id="s11" class="scene clip" data-start="202.54" data-duration="20.31" data-track-index="1" data-track-kind="graphics">
 <div class="kick">THE PIPELINE PROBLEM</div><div class="h">Who trains the <em>next pilot</em>?</div>
 <svg width="420" height="520" viewBox="0 0 420 520" style="position:absolute;left:96px;top:380px">
 <path d="M60 40 L60 480 Q60 500 80 500 L340 500 Q360 500 360 480 L360 40" fill="none" stroke="#0E1626" stroke-width="10"/>
@@ -263,7 +295,7 @@ svg{overflow:visible}
 <div class="card w2" style="left:1264px;top:380px;width:560px;height:340px;border-color:#08897C"><div class="mono tl" style="font-size:28px">SHOPIFY · INTERNS</div><div class="num tl" style="font-size:84px;margin-top:70px">100→1,000</div></div>
 <div class="sub w3" style="left:640px;top:780px">Stop training juniors, and the well runs dry.</div><div class="tracker"><span class="pill done">1 OWN</span><span class="pill on">2 PILOT</span><span class="pill">3 OUTCOMES</span><span class="pill">4 MEANING</span></div>
 </section>
-<section id="s12" class="scene clip" data-start="204.79" data-duration="23.23" data-track-index="1" data-track-kind="graphics">
+<section id="s12" class="scene clip" data-start="222.15" data-duration="23.23" data-track-index="0" data-track-kind="graphics">
 <div class="kick">WHAT THE CUSTOMER PAYS FOR</div><div class="rule-banner"><span class="rn">RULE 3</span><span class="rt">Sell outcomes, not hours or code.</span></div>
 <div class="cmp old" data-layout-allow-overlap>
   <div class="mono gr" style="font-size:28px">OLD PRICING</div>
@@ -278,14 +310,14 @@ svg{overflow:visible}
   <div class="line l4"><span>HubSpot · Zendesk</span><b class="tl">same model</b></div>
 </div><div class="tracker"><span class="pill done">1 OWN</span><span class="pill done">2 PILOT</span><span class="pill on">3 OUTCOMES</span><span class="pill">4 MEANING</span></div>
 </section>
-<section id="s13" class="scene clip" data-start="227.32" data-duration="14.53" data-track-index="0" data-track-kind="graphics">
+<section id="s13" class="scene clip" data-start="244.68" data-duration="14.53" data-track-index="1" data-track-kind="graphics">
 <div class="kick">BUILDING IS NEARLY FREE</div><div class="h">The product is cheap. <em>The customer</em> is expensive.</div>
 <div class="broll" style="left:96px;top:380px;width:900px;height:506px"><span>B-ROLL · Lovable screen recording</span></div>
 <div class="card v1" style="left:1060px;top:380px;width:764px;height:150px;padding:28px 40px"><div class="mono gr" style="font-size:28px">NEW PROJECTS / WEEK</div><div class="num" style="font-size:72px;margin-top:6px">1.2M</div></div>
 <div class="card v2" style="left:1060px;top:558px;width:764px;height:150px;padding:28px 40px"><div class="mono gr" style="font-size:28px">APP LAUNCHES</div><div class="num" style="font-size:72px;margin-top:6px">2×</div></div>
 <div class="card v3" style="left:1060px;top:736px;width:764px;height:150px;padding:28px 40px;border-color:#E5470E"><div class="mono org" style="font-size:28px">DOWNLOADS</div><div class="num org" style="font-size:72px;margin-top:6px">+2%</div></div><div class="tracker"><span class="pill done">1 OWN</span><span class="pill done">2 PILOT</span><span class="pill on">3 OUTCOMES</span><span class="pill">4 MEANING</span></div>
 </section>
-<section id="s14" class="scene clip dark" data-start="241.15" data-duration="21.69" data-track-index="1" data-track-kind="graphics">
+<section id="s14" class="scene clip dark" data-start="258.51" data-duration="21.69" data-track-index="0" data-track-kind="graphics">
 <div class="kick">BASE44 · BUILT IN PUBLIC</div><div class="h">Distribution <strong>beat</strong> the product.</div>
 <div class="broll dark" style="left:96px;top:330px;width:800px;height:450px"><span>B-ROLL · build-in-public posts (LinkedIn / X)</span></div>
 <div class="stats2">
@@ -296,10 +328,10 @@ svg{overflow:visible}
   <div class="st"><div class="num">8</div><p>people on the team</p></div>
 </div><div class="tracker"><span class="pill done">1 OWN</span><span class="pill done">2 PILOT</span><span class="pill on">3 OUTCOMES</span><span class="pill">4 MEANING</span></div>
 </section>
-<video id="vs15" class="clip media" src="assets/media/s15.mp4" data-start="262.14" data-duration="9.93" data-track-index="40" muted playsinline></video>
-<div id="hs15" class="clip mediahold" data-start="272.07" data-duration="13.9" data-track-index="42" style="background-image:url(assets/media/s15.last.jpg)"></div>
-<video id="vs14" class="clip media" src="assets/media/s14.mp4" data-start="241.75" data-duration="20.39" data-track-index="41" muted playsinline style="transform-origin:0 0;transform:translate(96px,330px) scale(0.41667);border-radius:67px"></video>
-<section id="s15" class="scene clip dark" data-start="262.14" data-duration="23.83" data-track-index="0" data-track-kind="graphics">
+<video id="vs15" class="clip media" src="assets/media/s15.mp4" data-start="279.5" data-duration="9.93" data-track-index="41" muted playsinline></video>
+<div id="hs15" class="clip mediahold" data-start="289.43" data-duration="13.9" data-track-index="43" style="background-image:url(assets/media/s15.last.jpg)"></div>
+<video id="vs14" class="clip media" src="assets/media/s14.mp4" data-start="259.11" data-duration="20.39" data-track-index="40" muted playsinline style="transform-origin:0 0;transform:translate(96px,330px) scale(0.41667);border-radius:67px"></video>
+<section id="s15" class="scene clip dark" data-start="279.5" data-duration="23.83" data-track-index="1" data-track-kind="graphics">
 <div class="kick">THE UNKNOWN IS BIGGER THAN THE KNOWN</div><div class="bgshade light"></div><div class="rule-banner"><span class="rn">RULE 4</span><span class="rt">Chase meaningful things.</span></div>
 <svg class="sky" width="1920" height="760" viewBox="0 0 1920 760" style="position:absolute;left:0;top:320px">
 <circle cx="427" cy="11" r="1.5" fill="#EAF2F5" opacity="0.4"/><circle cx="1869" cy="244" r="1.5" fill="#EAF2F5" opacity="0.25"/><circle cx="1801" cy="697" r="2" fill="#EAF2F5" opacity="0.6"/><circle cx="490" cy="119" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1450" cy="364" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="539" cy="352" r="2" fill="#EAF2F5" opacity="0.4"/><circle cx="1791" cy="363" r="2.5" fill="#EAF2F5" opacity="0.4"/><circle cx="625" cy="744" r="3" fill="#EAF2F5" opacity="0.4"/><circle cx="1182" cy="466" r="3" fill="#EAF2F5" opacity="0.8"/><circle cx="161" cy="472" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1166" cy="322" r="3" fill="#EAF2F5" opacity="0.8"/><circle cx="1591" cy="67" r="3" fill="#EAF2F5" opacity="0.25"/><circle cx="400" cy="143" r="2" fill="#EAF2F5" opacity="0.25"/><circle cx="586" cy="542" r="3" fill="#EAF2F5" opacity="0.4"/><circle cx="1816" cy="102" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="97" cy="75" r="3" fill="#EAF2F5" opacity="0.6"/><circle cx="822" cy="514" r="2" fill="#EAF2F5" opacity="0.4"/><circle cx="1113" cy="512" r="2.5" fill="#EAF2F5" opacity="0.25"/><circle cx="481" cy="317" r="2.5" fill="#EAF2F5" opacity="0.4"/><circle cx="1689" cy="641" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1853" cy="487" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1601" cy="75" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="291" cy="118" r="3" fill="#EAF2F5" opacity="0.8"/><circle cx="770" cy="15" r="2.5" fill="#EAF2F5" opacity="0.25"/><circle cx="588" cy="65" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1830" cy="60" r="2.5" fill="#EAF2F5" opacity="0.4"/><circle cx="1685" cy="511" r="3" fill="#EAF2F5" opacity="0.8"/><circle cx="88" cy="512" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1727" cy="83" r="3" fill="#EAF2F5" opacity="0.4"/><circle cx="1592" cy="607" r="3" fill="#EAF2F5" opacity="0.6"/><circle cx="1389" cy="86" r="1.5" fill="#EAF2F5" opacity="0.25"/><circle cx="682" cy="664" r="3" fill="#EAF2F5" opacity="0.8"/><circle cx="711" cy="57" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="638" cy="561" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1829" cy="394" r="1.5" fill="#EAF2F5" opacity="0.6"/><circle cx="1262" cy="397" r="1.5" fill="#EAF2F5" opacity="0.4"/><circle cx="514" cy="255" r="3" fill="#EAF2F5" opacity="0.6"/><circle cx="665" cy="249" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="652" cy="2" r="2.5" fill="#EAF2F5" opacity="0.4"/><circle cx="696" cy="60" r="2" fill="#EAF2F5" opacity="0.25"/><circle cx="1710" cy="741" r="3" fill="#EAF2F5" opacity="0.6"/><circle cx="1791" cy="131" r="2.5" fill="#EAF2F5" opacity="0.25"/><circle cx="645" cy="351" r="3" fill="#EAF2F5" opacity="0.8"/><circle cx="1171" cy="124" r="3" fill="#EAF2F5" opacity="0.25"/><circle cx="205" cy="159" r="3" fill="#EAF2F5" opacity="0.4"/><circle cx="1342" cy="200" r="2.5" fill="#EAF2F5" opacity="0.6"/><circle cx="830" cy="239" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1202" cy="160" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1772" cy="619" r="3" fill="#EAF2F5" opacity="0.25"/><circle cx="557" cy="345" r="2" fill="#EAF2F5" opacity="0.6"/><circle cx="731" cy="191" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1876" cy="713" r="2" fill="#EAF2F5" opacity="0.25"/><circle cx="137" cy="661" r="2.5" fill="#EAF2F5" opacity="0.4"/><circle cx="1525" cy="693" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1096" cy="165" r="2" fill="#EAF2F5" opacity="0.6"/><circle cx="321" cy="628" r="1.5" fill="#EAF2F5" opacity="0.6"/><circle cx="856" cy="231" r="3" fill="#EAF2F5" opacity="0.4"/><circle cx="762" cy="583" r="2" fill="#EAF2F5" opacity="0.4"/><circle cx="980" cy="484" r="3" fill="#EAF2F5" opacity="0.8"/><circle cx="1221" cy="175" r="3" fill="#EAF2F5" opacity="0.25"/><circle cx="866" cy="280" r="3" fill="#EAF2F5" opacity="0.4"/><circle cx="1362" cy="24" r="3" fill="#EAF2F5" opacity="0.6"/><circle cx="828" cy="667" r="2" fill="#EAF2F5" opacity="0.25"/><circle cx="1370" cy="598" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="911" cy="31" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1815" cy="475" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="930" cy="452" r="3" fill="#EAF2F5" opacity="0.25"/><circle cx="340" cy="684" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1866" cy="491" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1064" cy="86" r="2" fill="#EAF2F5" opacity="0.4"/><circle cx="348" cy="564" r="3" fill="#EAF2F5" opacity="0.25"/><circle cx="1424" cy="408" r="2.5" fill="#EAF2F5" opacity="0.6"/><circle cx="1847" cy="460" r="2.5" fill="#EAF2F5" opacity="0.4"/><circle cx="1912" cy="277" r="3" fill="#EAF2F5" opacity="0.25"/><circle cx="622" cy="705" r="2" fill="#EAF2F5" opacity="0.6"/><circle cx="334" cy="588" r="2.5" fill="#EAF2F5" opacity="0.6"/><circle cx="311" cy="459" r="2" fill="#EAF2F5" opacity="0.4"/><circle cx="986" cy="530" r="1.5" fill="#EAF2F5" opacity="0.4"/><circle cx="1622" cy="221" r="3" fill="#EAF2F5" opacity="0.8"/><circle cx="452" cy="629" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1435" cy="660" r="3" fill="#EAF2F5" opacity="0.8"/><circle cx="1521" cy="481" r="2" fill="#EAF2F5" opacity="0.6"/><circle cx="1645" cy="390" r="2.5" fill="#EAF2F5" opacity="0.6"/><circle cx="774" cy="336" r="2.5" fill="#EAF2F5" opacity="0.25"/><circle cx="1585" cy="134" r="3" fill="#EAF2F5" opacity="0.4"/><circle cx="1378" cy="752" r="2" fill="#EAF2F5" opacity="0.25"/><circle cx="366" cy="708" r="2.5" fill="#EAF2F5" opacity="0.6"/><circle cx="440" cy="244" r="3" fill="#EAF2F5" opacity="0.6"/><circle cx="1011" cy="189" r="2" fill="#EAF2F5" opacity="0.8"/><circle cx="1917" cy="379" r="2" fill="#EAF2F5" opacity="0.4"/><circle cx="1905" cy="573" r="2.5" fill="#EAF2F5" opacity="0.25"/><circle cx="1661" cy="612" r="1.5" fill="#EAF2F5" opacity="0.6"/><circle cx="1571" cy="61" r="2" fill="#EAF2F5" opacity="0.25"/><circle cx="723" cy="403" r="2.5" fill="#EAF2F5" opacity="0.6"/><circle cx="1208" cy="653" r="2.5" fill="#EAF2F5" opacity="0.6"/><circle cx="739" cy="431" r="3" fill="#EAF2F5" opacity="0.25"/><circle cx="1885" cy="486" r="2" fill="#EAF2F5" opacity="0.8"/><circle cx="1426" cy="66" r="2" fill="#EAF2F5" opacity="0.8"/><circle cx="281" cy="125" r="1.5" fill="#EAF2F5" opacity="0.25"/><circle cx="90" cy="646" r="3" fill="#EAF2F5" opacity="0.8"/><circle cx="735" cy="157" r="2" fill="#EAF2F5" opacity="0.6"/><circle cx="1856" cy="93" r="2" fill="#EAF2F5" opacity="0.25"/><circle cx="712" cy="535" r="2.5" fill="#EAF2F5" opacity="0.25"/><circle cx="900" cy="513" r="1.5" fill="#EAF2F5" opacity="0.4"/><circle cx="15" cy="599" r="3" fill="#EAF2F5" opacity="0.8"/><circle cx="453" cy="706" r="2" fill="#EAF2F5" opacity="0.4"/><circle cx="1038" cy="635" r="3" fill="#EAF2F5" opacity="0.4"/><circle cx="1624" cy="737" r="2" fill="#EAF2F5" opacity="0.8"/><circle cx="1736" cy="339" r="3" fill="#EAF2F5" opacity="0.25"/><circle cx="247" cy="559" r="2" fill="#EAF2F5" opacity="0.8"/><circle cx="1905" cy="587" r="2.5" fill="#EAF2F5" opacity="0.6"/><circle cx="1548" cy="643" r="1.5" fill="#EAF2F5" opacity="0.6"/><circle cx="317" cy="529" r="1.5" fill="#EAF2F5" opacity="0.4"/><circle cx="524" cy="454" r="2" fill="#EAF2F5" opacity="0.8"/><circle cx="576" cy="647" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1898" cy="227" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1269" cy="356" r="2" fill="#EAF2F5" opacity="0.4"/><circle cx="1873" cy="201" r="1.5" fill="#EAF2F5" opacity="0.25"/><circle cx="607" cy="376" r="2" fill="#EAF2F5" opacity="0.4"/><circle cx="270" cy="593" r="2.5" fill="#EAF2F5" opacity="0.8"/><circle cx="273" cy="579" r="3" fill="#EAF2F5" opacity="0.4"/><circle cx="1424" cy="22" r="2" fill="#EAF2F5" opacity="0.25"/><circle cx="1613" cy="382" r="3" fill="#EAF2F5" opacity="0.25"/><circle cx="985" cy="341" r="2" fill="#EAF2F5" opacity="0.6"/><circle cx="1612" cy="574" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="114" cy="496" r="2.5" fill="#EAF2F5" opacity="0.4"/><circle cx="1594" cy="246" r="3" fill="#EAF2F5" opacity="0.6"/><circle cx="900" cy="593" r="3" fill="#EAF2F5" opacity="0.6"/><circle cx="775" cy="69" r="2" fill="#EAF2F5" opacity="0.6"/><circle cx="1392" cy="638" r="2" fill="#EAF2F5" opacity="0.25"/><circle cx="195" cy="70" r="2" fill="#EAF2F5" opacity="0.8"/><circle cx="428" cy="322" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="734" cy="223" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="1410" cy="204" r="3" fill="#EAF2F5" opacity="0.8"/><circle cx="36" cy="581" r="1.5" fill="#EAF2F5" opacity="0.25"/><circle cx="291" cy="87" r="1.5" fill="#EAF2F5" opacity="0.8"/><circle cx="654" cy="185" r="3" fill="#EAF2F5" opacity="0.8"/><circle cx="1456" cy="556" r="1.5" fill="#EAF2F5" opacity="0.25"/><circle cx="1451" cy="102" r="3" fill="#EAF2F5" opacity="0.4"/><circle cx="1862" cy="21" r="2" fill="#EAF2F5" opacity="0.8"/>
@@ -311,7 +343,7 @@ svg{overflow:visible}
 <svg class="plane" width="84" height="84" viewBox="0 0 64 64" style="position:absolute;left:0;top:0;color:#EAF2F5"><path d="M32 2 Q35 2 36 8 L37 24 L61 38 L61 44 L37 37 L36 53 L44 58 L44 62 L32 59 L20 62 L20 58 L28 53 L27 37 L3 44 L3 38 L27 24 L28 8 Q29 2 32 2 Z" fill="currentColor"/></svg>
 <div class="chip brave" style="left:1000px;top:964px;background:transparent">Piloting takes courage. Pilots fly where the map ends.</div><div class="tracker"><span class="pill done">1 OWN</span><span class="pill done">2 PILOT</span><span class="pill done">3 OUTCOMES</span><span class="pill on">4 MEANING</span></div>
 </section>
-<section id="s16" class="scene clip dark" data-start="285.27" data-duration="15.14" data-track-index="1" data-track-kind="graphics">
+<section id="s16" class="scene clip dark" data-start="302.63" data-duration="15.14" data-track-index="0" data-track-kind="graphics">
 <div class="kick">THE FOUR NEW RULES</div><div class="h center">Which rule is <strong>yours</strong> this year?</div>
 <div class="rules center">
   <div class="r"><span class="n">1</span>Own a piece of the work.</div>
@@ -321,7 +353,7 @@ svg{overflow:visible}
 </div>
 <div class="sub comments" style="left:0;width:1920px;max-width:none;text-align:center;top:900px">💬 Tell me in the comments.</div><div class="tracker"><span class="pill on">1 OWN</span><span class="pill on">2 PILOT</span><span class="pill on">3 OUTCOMES</span><span class="pill on">4 MEANING</span></div>
 </section>
-<section id="s17" class="scene clip dark" data-start="299.71" data-duration="14.61" data-track-index="0" data-track-kind="graphics">
+<section id="s17" class="scene clip dark" data-start="317.07" data-duration="14.61" data-track-index="1" data-track-kind="graphics">
 <div class="kick">JOIN THE COCKPIT</div><div class="cta">
   <div class="cta-kicker mono">FREE FOR STUDENTS</div>
   <div class="cta-title">Delivery Pilot<br><span class="tl">on Skool</span></div>
@@ -340,21 +372,22 @@ svg{overflow:visible}
 </section>
 <audio id="vo01" class="clip" src="assets/vo-01.wav" data-start="0.4" data-duration="16.12" data-track-index="20" data-volume="0.9"></audio>
 <audio id="vo02" class="clip" src="assets/vo-02.wav" data-start="17.92" data-duration="14.58" data-track-index="21" data-volume="0.9"></audio>
-<audio id="vo03" class="clip" src="assets/vo-03.wav" data-start="33.9" data-duration="16.85" data-track-index="20" data-volume="0.9"></audio>
-<audio id="vo04" class="clip" src="assets/vo-04.wav" data-start="52.15" data-duration="18.23" data-track-index="21" data-volume="0.9"></audio>
-<audio id="vo05" class="clip" src="assets/vo-05.wav" data-start="71.78" data-duration="13.27" data-track-index="20" data-volume="0.9"></audio>
-<audio id="vo06" class="clip" src="assets/vo-06.wav" data-start="86.45" data-duration="22.1" data-track-index="21" data-volume="0.9"></audio>
-<audio id="vo07" class="clip" src="assets/vo-07.wav" data-start="109.95" data-duration="15.7" data-track-index="20" data-volume="0.9"></audio>
-<audio id="vo08" class="clip" src="assets/vo-08.wav" data-start="127.05" data-duration="16.2" data-track-index="21" data-volume="0.9"></audio>
-<audio id="vo09" class="clip" src="assets/vo-09.wav" data-start="144.65" data-duration="17.21" data-track-index="20" data-volume="0.9"></audio>
-<audio id="vo10" class="clip" src="assets/vo-10.wav" data-start="163.26" data-duration="20.92" data-track-index="21" data-volume="0.9"></audio>
-<audio id="vo11" class="clip" src="assets/vo-11.wav" data-start="185.58" data-duration="18.21" data-track-index="20" data-volume="0.9"></audio>
-<audio id="vo12" class="clip" src="assets/vo-12.wav" data-start="205.19" data-duration="21.13" data-track-index="21" data-volume="0.9"></audio>
-<audio id="vo13" class="clip" src="assets/vo-13.wav" data-start="227.72" data-duration="12.43" data-track-index="20" data-volume="0.9"></audio>
-<audio id="vo14" class="clip" src="assets/vo-14.wav" data-start="241.55" data-duration="19.59" data-track-index="21" data-volume="0.9"></audio>
-<audio id="vo15" class="clip" src="assets/vo-15.wav" data-start="262.54" data-duration="21.73" data-track-index="20" data-volume="0.9"></audio>
-<audio id="vo16" class="clip" src="assets/vo-16.wav" data-start="285.67" data-duration="13.04" data-track-index="21" data-volume="0.9"></audio>
-<audio id="vo17" class="clip" src="assets/vo-17.wav" data-start="300.11" data-duration="10.21" data-track-index="20" data-volume="0.9"></audio>
+<audio id="vo02i" class="clip" src="assets/vo-02i.wav" data-start="33.9" data-duration="15.96" data-track-index="20" data-volume="0.9"></audio>
+<audio id="vo03" class="clip" src="assets/vo-03.wav" data-start="51.26" data-duration="16.85" data-track-index="21" data-volume="0.9"></audio>
+<audio id="vo04" class="clip" src="assets/vo-04.wav" data-start="69.51" data-duration="18.23" data-track-index="20" data-volume="0.9"></audio>
+<audio id="vo05" class="clip" src="assets/vo-05.wav" data-start="89.14" data-duration="13.27" data-track-index="21" data-volume="0.9"></audio>
+<audio id="vo06" class="clip" src="assets/vo-06.wav" data-start="103.81" data-duration="22.1" data-track-index="20" data-volume="0.9"></audio>
+<audio id="vo07" class="clip" src="assets/vo-07.wav" data-start="127.31" data-duration="15.7" data-track-index="21" data-volume="0.9"></audio>
+<audio id="vo08" class="clip" src="assets/vo-08.wav" data-start="144.41" data-duration="16.2" data-track-index="20" data-volume="0.9"></audio>
+<audio id="vo09" class="clip" src="assets/vo-09.wav" data-start="162.01" data-duration="17.21" data-track-index="21" data-volume="0.9"></audio>
+<audio id="vo10" class="clip" src="assets/vo-10.wav" data-start="180.62" data-duration="20.92" data-track-index="20" data-volume="0.9"></audio>
+<audio id="vo11" class="clip" src="assets/vo-11.wav" data-start="202.94" data-duration="18.21" data-track-index="21" data-volume="0.9"></audio>
+<audio id="vo12" class="clip" src="assets/vo-12.wav" data-start="222.55" data-duration="21.13" data-track-index="20" data-volume="0.9"></audio>
+<audio id="vo13" class="clip" src="assets/vo-13.wav" data-start="245.08" data-duration="12.43" data-track-index="21" data-volume="0.9"></audio>
+<audio id="vo14" class="clip" src="assets/vo-14.wav" data-start="258.91" data-duration="19.59" data-track-index="20" data-volume="0.9"></audio>
+<audio id="vo15" class="clip" src="assets/vo-15.wav" data-start="279.9" data-duration="21.73" data-track-index="21" data-volume="0.9"></audio>
+<audio id="vo16" class="clip" src="assets/vo-16.wav" data-start="303.03" data-duration="13.04" data-track-index="20" data-volume="0.9"></audio>
+<audio id="vo17" class="clip" src="assets/vo-17.wav" data-start="317.47" data-duration="10.21" data-track-index="21" data-volume="0.9"></audio>
 <audio id="sfx000" class="clip" src="assets/sfx/thud.wav" data-start="4.38" data-duration="0.8" data-track-index="30" data-volume="0.32"></audio>
 <audio id="sfx001" class="clip" src="assets/sfx/tick.wav" data-start="7.05" data-duration="1.48" data-track-index="31" data-volume="0.22"></audio>
 <audio id="sfx002" class="clip" src="assets/sfx/tick.wav" data-start="12.93" data-duration="1.48" data-track-index="32" data-volume="0.22"></audio>
@@ -362,42 +395,44 @@ svg{overflow:visible}
 <audio id="sfx004" class="clip" src="assets/sfx/thud.wav" data-start="22.55" data-duration="0.8" data-track-index="31" data-volume="0.32"></audio>
 <audio id="sfx005" class="clip" src="assets/sfx/thud.wav" data-start="27.48" data-duration="0.8" data-track-index="32" data-volume="0.32"></audio>
 <audio id="sfx006" class="clip" src="assets/sfx/whoosh.wav" data-start="33.5" data-duration="1.2" data-track-index="30" data-volume="0.18"></audio>
-<audio id="sfx007" class="clip" src="assets/sfx/whoosh.wav" data-start="51.75" data-duration="1.2" data-track-index="31" data-volume="0.18"></audio>
-<audio id="sfx008" class="clip" src="assets/sfx/tick.wav" data-start="56.0" data-duration="1.48" data-track-index="32" data-volume="0.22"></audio>
-<audio id="sfx009" class="clip" src="assets/sfx/tick.wav" data-start="61.11" data-duration="1.48" data-track-index="30" data-volume="0.22"></audio>
-<audio id="sfx010" class="clip" src="assets/sfx/whoosh.wav" data-start="71.38" data-duration="1.2" data-track-index="31" data-volume="0.18"></audio>
-<audio id="sfx011" class="clip" src="assets/sfx/whoosh.wav" data-start="86.05" data-duration="1.2" data-track-index="32" data-volume="0.18"></audio>
-<audio id="sfx012" class="clip" src="assets/sfx/chime.wav" data-start="86.55" data-duration="1.6" data-track-index="30" data-volume="0.3"></audio>
-<audio id="sfx013" class="clip" src="assets/sfx/tick.wav" data-start="102.48" data-duration="1.48" data-track-index="31" data-volume="0.22"></audio>
-<audio id="sfx014" class="clip" src="assets/sfx/whoosh.wav" data-start="109.55" data-duration="1.2" data-track-index="32" data-volume="0.18"></audio>
-<audio id="sfx015" class="clip" src="assets/sfx/swell.wav" data-start="116.66" data-duration="1.36" data-track-index="30" data-volume="0.2"></audio>
-<audio id="sfx016" class="clip" src="assets/sfx/swell.wav" data-start="120.35" data-duration="1.36" data-track-index="31" data-volume="0.2"></audio>
-<audio id="sfx017" class="clip" src="assets/sfx/swell.wav" data-start="124.6" data-duration="1.36" data-track-index="32" data-volume="0.2"></audio>
-<audio id="sfx018" class="clip" src="assets/sfx/whoosh.wav" data-start="126.65" data-duration="1.2" data-track-index="30" data-volume="0.18"></audio>
-<audio id="sfx019" class="clip" src="assets/sfx/swell.wav" data-start="129.85" data-duration="1.36" data-track-index="31" data-volume="0.2"></audio>
-<audio id="sfx020" class="clip" src="assets/sfx/swell.wav" data-start="131.47" data-duration="1.36" data-track-index="32" data-volume="0.2"></audio>
-<audio id="sfx021" class="clip" src="assets/sfx/whoosh.wav" data-start="144.25" data-duration="1.2" data-track-index="30" data-volume="0.18"></audio>
-<audio id="sfx022" class="clip" src="assets/sfx/chime.wav" data-start="144.75" data-duration="1.6" data-track-index="31" data-volume="0.3"></audio>
-<audio id="sfx023" class="clip" src="assets/sfx/jet.wav" data-start="154.79" data-duration="3.0" data-track-index="32" data-volume="0.28"></audio>
-<audio id="sfx024" class="clip" src="assets/sfx/thud.wav" data-start="156.11" data-duration="0.8" data-track-index="30" data-volume="0.32"></audio>
-<audio id="sfx025" class="clip" src="assets/sfx/whoosh.wav" data-start="162.86" data-duration="1.2" data-track-index="31" data-volume="0.18"></audio>
-<audio id="sfx026" class="clip" src="assets/sfx/whoosh.wav" data-start="185.18" data-duration="1.2" data-track-index="32" data-volume="0.18"></audio>
-<audio id="sfx027" class="clip" src="assets/sfx/swell.wav" data-start="188.56" data-duration="1.36" data-track-index="30" data-volume="0.2"></audio>
-<audio id="sfx028" class="clip" src="assets/sfx/whoosh.wav" data-start="204.79" data-duration="1.2" data-track-index="31" data-volume="0.18"></audio>
-<audio id="sfx029" class="clip" src="assets/sfx/chime.wav" data-start="205.29" data-duration="1.6" data-track-index="32" data-volume="0.3"></audio>
-<audio id="sfx030" class="clip" src="assets/sfx/marker.wav" data-start="208.42" data-duration="0.88" data-track-index="30" data-volume="0.3"></audio>
-<audio id="sfx031" class="clip" src="assets/sfx/whoosh.wav" data-start="227.32" data-duration="1.2" data-track-index="31" data-volume="0.18"></audio>
-<audio id="sfx032" class="clip" src="assets/sfx/whoosh.wav" data-start="241.15" data-duration="1.2" data-track-index="32" data-volume="0.18"></audio>
-<audio id="sfx033" class="clip" src="assets/sfx/whoosh.wav" data-start="262.14" data-duration="1.2" data-track-index="30" data-volume="0.18"></audio>
-<audio id="sfx034" class="clip" src="assets/sfx/chime.wav" data-start="262.64" data-duration="1.6" data-track-index="31" data-volume="0.3"></audio>
-<audio id="sfx035" class="clip" src="assets/sfx/thud.wav" data-start="266.07" data-duration="0.8" data-track-index="32" data-volume="0.32"></audio>
-<audio id="sfx036" class="clip" src="assets/sfx/jet.wav" data-start="270.46" data-duration="3.0" data-track-index="30" data-volume="0.28"></audio>
-<audio id="sfx037" class="clip" src="assets/sfx/whoosh.wav" data-start="285.27" data-duration="1.2" data-track-index="31" data-volume="0.18"></audio>
-<audio id="sfx038" class="clip" src="assets/sfx/rise.wav" data-start="285.46999999999997" data-duration="2.48" data-track-index="32" data-volume="0.22"></audio>
-<audio id="sfx039" class="clip" src="assets/sfx/whoosh.wav" data-start="299.71" data-duration="1.2" data-track-index="30" data-volume="0.18"></audio>
-<audio id="sfx040" class="clip" src="assets/sfx/thud.wav" data-start="300.31" data-duration="0.8" data-track-index="31" data-volume="0.32"></audio>
-<audio id="sfx041" class="clip" src="assets/sfx/jet.wav" data-start="308.98" data-duration="3.0" data-track-index="32" data-volume="0.28"></audio>
-<audio id="music" class="clip" src="assets/music.mp3" data-start="0" data-duration="314.32" data-track-index="19" data-volume="1"></audio>
+<audio id="sfx007" class="clip" src="assets/sfx/thud.wav" data-start="35.8" data-duration="0.8" data-track-index="31" data-volume="0.32"></audio>
+<audio id="sfx008" class="clip" src="assets/sfx/whoosh.wav" data-start="50.86" data-duration="1.2" data-track-index="32" data-volume="0.18"></audio>
+<audio id="sfx009" class="clip" src="assets/sfx/whoosh.wav" data-start="69.11" data-duration="1.2" data-track-index="30" data-volume="0.18"></audio>
+<audio id="sfx010" class="clip" src="assets/sfx/tick.wav" data-start="73.36" data-duration="1.48" data-track-index="31" data-volume="0.22"></audio>
+<audio id="sfx011" class="clip" src="assets/sfx/tick.wav" data-start="78.47" data-duration="1.48" data-track-index="32" data-volume="0.22"></audio>
+<audio id="sfx012" class="clip" src="assets/sfx/whoosh.wav" data-start="88.74" data-duration="1.2" data-track-index="30" data-volume="0.18"></audio>
+<audio id="sfx013" class="clip" src="assets/sfx/whoosh.wav" data-start="103.41" data-duration="1.2" data-track-index="31" data-volume="0.18"></audio>
+<audio id="sfx014" class="clip" src="assets/sfx/chime.wav" data-start="103.91" data-duration="1.6" data-track-index="32" data-volume="0.3"></audio>
+<audio id="sfx015" class="clip" src="assets/sfx/tick.wav" data-start="119.84" data-duration="1.48" data-track-index="30" data-volume="0.22"></audio>
+<audio id="sfx016" class="clip" src="assets/sfx/whoosh.wav" data-start="126.91" data-duration="1.2" data-track-index="31" data-volume="0.18"></audio>
+<audio id="sfx017" class="clip" src="assets/sfx/swell.wav" data-start="134.02" data-duration="1.36" data-track-index="32" data-volume="0.2"></audio>
+<audio id="sfx018" class="clip" src="assets/sfx/swell.wav" data-start="137.71" data-duration="1.36" data-track-index="30" data-volume="0.2"></audio>
+<audio id="sfx019" class="clip" src="assets/sfx/swell.wav" data-start="141.96" data-duration="1.36" data-track-index="31" data-volume="0.2"></audio>
+<audio id="sfx020" class="clip" src="assets/sfx/whoosh.wav" data-start="144.01" data-duration="1.2" data-track-index="32" data-volume="0.18"></audio>
+<audio id="sfx021" class="clip" src="assets/sfx/swell.wav" data-start="147.21" data-duration="1.36" data-track-index="30" data-volume="0.2"></audio>
+<audio id="sfx022" class="clip" src="assets/sfx/swell.wav" data-start="148.83" data-duration="1.36" data-track-index="31" data-volume="0.2"></audio>
+<audio id="sfx023" class="clip" src="assets/sfx/whoosh.wav" data-start="161.61" data-duration="1.2" data-track-index="32" data-volume="0.18"></audio>
+<audio id="sfx024" class="clip" src="assets/sfx/chime.wav" data-start="162.11" data-duration="1.6" data-track-index="30" data-volume="0.3"></audio>
+<audio id="sfx025" class="clip" src="assets/sfx/jet.wav" data-start="172.15" data-duration="3.0" data-track-index="31" data-volume="0.28"></audio>
+<audio id="sfx026" class="clip" src="assets/sfx/thud.wav" data-start="173.47" data-duration="0.8" data-track-index="32" data-volume="0.32"></audio>
+<audio id="sfx027" class="clip" src="assets/sfx/whoosh.wav" data-start="180.22" data-duration="1.2" data-track-index="30" data-volume="0.18"></audio>
+<audio id="sfx028" class="clip" src="assets/sfx/whoosh.wav" data-start="202.54" data-duration="1.2" data-track-index="31" data-volume="0.18"></audio>
+<audio id="sfx029" class="clip" src="assets/sfx/swell.wav" data-start="205.92" data-duration="1.36" data-track-index="32" data-volume="0.2"></audio>
+<audio id="sfx030" class="clip" src="assets/sfx/whoosh.wav" data-start="222.15" data-duration="1.2" data-track-index="30" data-volume="0.18"></audio>
+<audio id="sfx031" class="clip" src="assets/sfx/chime.wav" data-start="222.65" data-duration="1.6" data-track-index="31" data-volume="0.3"></audio>
+<audio id="sfx032" class="clip" src="assets/sfx/marker.wav" data-start="225.78" data-duration="0.88" data-track-index="32" data-volume="0.3"></audio>
+<audio id="sfx033" class="clip" src="assets/sfx/whoosh.wav" data-start="244.68" data-duration="1.2" data-track-index="30" data-volume="0.18"></audio>
+<audio id="sfx034" class="clip" src="assets/sfx/whoosh.wav" data-start="258.51" data-duration="1.2" data-track-index="31" data-volume="0.18"></audio>
+<audio id="sfx035" class="clip" src="assets/sfx/whoosh.wav" data-start="279.5" data-duration="1.2" data-track-index="32" data-volume="0.18"></audio>
+<audio id="sfx036" class="clip" src="assets/sfx/chime.wav" data-start="280.0" data-duration="1.6" data-track-index="30" data-volume="0.3"></audio>
+<audio id="sfx037" class="clip" src="assets/sfx/thud.wav" data-start="283.43" data-duration="0.8" data-track-index="31" data-volume="0.32"></audio>
+<audio id="sfx038" class="clip" src="assets/sfx/jet.wav" data-start="287.82" data-duration="3.0" data-track-index="32" data-volume="0.28"></audio>
+<audio id="sfx039" class="clip" src="assets/sfx/whoosh.wav" data-start="302.63" data-duration="1.2" data-track-index="30" data-volume="0.18"></audio>
+<audio id="sfx040" class="clip" src="assets/sfx/rise.wav" data-start="302.83" data-duration="2.48" data-track-index="31" data-volume="0.22"></audio>
+<audio id="sfx041" class="clip" src="assets/sfx/whoosh.wav" data-start="317.07" data-duration="1.2" data-track-index="32" data-volume="0.18"></audio>
+<audio id="sfx042" class="clip" src="assets/sfx/thud.wav" data-start="317.67" data-duration="0.8" data-track-index="30" data-volume="0.32"></audio>
+<audio id="sfx043" class="clip" src="assets/sfx/jet.wav" data-start="326.34" data-duration="3.0" data-track-index="31" data-volume="0.28"></audio>
+<audio id="music" class="clip" src="assets/music.mp3" data-start="0" data-duration="331.68" data-track-index="19" data-volume="1"></audio>
 </div>
 <script>
 gsap.registerPlugin(MotionPathPlugin);
@@ -405,9 +440,9 @@ window.__timelines=window.__timelines||{};
 const master=gsap.timeline({paused:true});
 let tl=master;
 const q=s=>{const m=s.split("@");const a=Array.from(document.querySelectorAll(m[0]));return m.length>1?[a[+m[1]]]:a};
-const T={"s01": 0.0, "s02": 17.52, "s03": 33.5, "s04": 51.75, "s05": 71.38, "s06": 86.05, "s07": 109.55, "s08": 126.65, "s09": 144.25, "s10": 162.86, "s11": 185.18, "s12": 204.79, "s13": 227.32, "s14": 241.15, "s15": 262.14, "s16": 285.27, "s17": 299.71};
-const N={"s01": 16.12, "s02": 14.58, "s03": 16.85, "s04": 18.23, "s05": 13.27, "s06": 22.1, "s07": 15.7, "s08": 16.2, "s09": 17.21, "s10": 20.92, "s11": 18.21, "s12": 21.13, "s13": 12.43, "s14": 19.59, "s15": 21.73, "s16": 13.04, "s17": 10.21};
-const D={"s01": 18.22, "s02": 16.68, "s03": 18.95, "s04": 20.33, "s05": 15.37, "s06": 24.2, "s07": 17.8, "s08": 18.3, "s09": 19.31, "s10": 23.02, "s11": 20.31, "s12": 23.23, "s13": 14.53, "s14": 21.69, "s15": 23.83, "s16": 15.14, "s17": 14.61};
+const T={"s01": 0.0, "s02": 17.52, "s02i": 33.5, "s03": 50.86, "s04": 69.11, "s05": 88.74, "s06": 103.41, "s07": 126.91, "s08": 144.01, "s09": 161.61, "s10": 180.22, "s11": 202.54, "s12": 222.15, "s13": 244.68, "s14": 258.51, "s15": 279.5, "s16": 302.63, "s17": 317.07};
+const N={"s01": 16.12, "s02": 14.58, "s02i": 15.96, "s03": 16.85, "s04": 18.23, "s05": 13.27, "s06": 22.1, "s07": 15.7, "s08": 16.2, "s09": 17.21, "s10": 20.92, "s11": 18.21, "s12": 21.13, "s13": 12.43, "s14": 19.59, "s15": 21.73, "s16": 13.04, "s17": 10.21};
+const D={"s01": 18.22, "s02": 16.68, "s02i": 18.06, "s03": 18.95, "s04": 20.33, "s05": 15.37, "s06": 24.2, "s07": 17.8, "s08": 18.3, "s09": 19.31, "s10": 23.02, "s11": 20.31, "s12": 23.23, "s13": 14.53, "s14": 21.69, "s15": 23.83, "s16": 15.14, "s17": 14.61};
 const ids=Object.keys(T);
 const SC={};
 ids.forEach(id=>{SC[id]=gsap.timeline()});
@@ -460,6 +495,16 @@ fade("#s02 .la",2.64,0.8);
 fade("#s02 .lb",2.64,0.8);
 pop("#s02 .stamp",5.03);
 pop("#s02 .promise",9.96);
+tl=SC.s02i;
+rise("#s02i .intro-card",0.72);
+pop("#s02i .avatar",2.3);
+tl.to(q("#s02i .wave"),{"rotation": 18, "transformOrigin": "70% 80%", "duration": 0.25, "yoyo": true, "repeat": 5, "ease": "sine.inOut"},2.3);
+fade("#s02i .fullname",2.58,0.6);
+riseX("#s02i .c1",4.97);
+riseX("#s02i .c2",6.6);
+riseX("#s02i .c3",9.79);
+rise("#s02i .mission",12.29);
+fade("#s02i .own-views",6.6,0.6);
 tl=SC.s03;
 rise("#s03 .col@0",2.7);
 rise("#s03 .col@1",6.07);

@@ -190,6 +190,7 @@ Headline emphasis: `<em>` = orange word, `<strong>` = teal word. One emphasised 
 | **Hero / B-roll media** | `media={"kind": "bg"}` · `{"kind": "frame", "rect": [x,y,w,h]}` · `{"kind": "frame", "fit": "contain", "rect": …}` on the scene | `bg`: full-bleed behind a dark scene (scene background transparent). `frame`: a window onto full-frame footage. `frame` + `contain`: a whole screen recording shrunk into a 16:9 rect. The generator puts media at the root (never inside a timed scene) and adds a last-frame hold |
 | **CTA end card** | `.cta` (centred card: kicker, `.cta-title`, `.cta-sub`, `.cta-pill`s, `.cta-link`) + plane on a route | the final scene: one centred call to action, nothing else competing |
 | **Centred recap** | `.h.center` + `.rules.center` | the rules recap and the comment question, before the CTA |
+| **Creator intro card** | `.intro-card` (`.avatar` monogram, or a photo at `assets/me.jpg`) + `.hi` + `.fullname` + `.ichip`s + `.mission` + `.own-views` | right **after the hook**: who's talking (name, base, employer, mission), friendly and warm, about 15 s, with "views are my own" when an employer is named |
 | **Star field** | `stars(seed, n, w, h)` (deterministic) | the unknown / scale / ambition |
 | **CTA card** | `.skool` | community invite in the final scene |
 
@@ -219,6 +220,7 @@ Allowed **as characters** (riders on a chart, a 🎓 in a CTA) when they carry m
 10. **Retention structure:**
     - **Hook (scene 1):** the bold line plus the headline number within ~12 s.
     - **Scene 2:** the old deal is dead; promise the N rules.
+    - **Creator intro (right after the hook):** "Quick intro before we start. I'm Rifat Erdem Şahin, based in the UK, working at IBM. My mission: help people build and fix AI systems so they can adapt to the new economy." Friendly light card, with no AI-generated face: a monogram or a real photo. In the voice text, write the name as **Şahin** so TTS pronounces it the Turkish way.
     - **Signpost every rule** as its section starts ("Rule two: …").
     - **A pattern interrupt** every ~60 s or after 3+ data scenes ("Too many numbers? Remember one.").
     - **An open loop** at the end of a section that bridges into the next rule.

@@ -22,6 +22,7 @@ Status after **draft-v3** (2026-11-28). Done items are listed so the gap is clea
 | 4 | **Skool + Eventbrite links** | The CTA and description point to them | Paste them into the description's `[ADD LINK]` lines |
 | 5 | **Pick the thumbnail and title** | Packaging drives click-through | Recommended: thumbnail **A** + title "The 4 New Rules of the AI Economy"; A/B test with B |
 | 6 | **Personal story (10 s) in Rule 2** | The one thing an AI-made channel can't copy | Record one Delivery Pilot / onboarding anecdote → insert after scene 09 |
+| 6b | **Intro in your own voice and photo** | The intro (s02i, ~0:35) is in George's voice saying "I'm Rifat"; your real voice and face make it authentic | Record the line, or clone your voice; drop a photo at `assets/me.jpg` and I'll rebuild |
 | 7 | **Voice: your own clone?** | George is good; your voice builds the channel | ElevenLabs Professional Voice Clone → set `VOICE` in `scripts/make_vo.py`, re-run, and everything re-times |
 | 8 | **Listen-through on headphones** | Generated music can have odd moments; SFX levels are first guesses | Note anything on `/review.html` (type: voice/other) |
 

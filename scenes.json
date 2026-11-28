@@ -1,5 +1,5 @@
 {
- "total": 314.32,
+ "total": 331.68,
  "scenes": [
   {
    "id": "s01",
@@ -12,79 +12,84 @@
    "label": "02 \u00b7 The old deal is dead + four rules"
   },
   {
-   "id": "s03",
+   "id": "s02i",
    "start": 33.5,
-   "label": "03 \u00b7 2050: still falling"
+   "label": "03 \u00b7 Hi, I'm Rifat"
+  },
+  {
+   "id": "s03",
+   "start": 50.86,
+   "label": "04 \u00b7 2050: still falling"
   },
   {
    "id": "s04",
-   "start": 51.75,
-   "label": "04 \u00b7 Block: fewer people, more profit"
+   "start": 69.11,
+   "label": "05 \u00b7 Block: fewer people, more profit"
   },
   {
    "id": "s05",
-   "start": 71.38,
-   "label": "05 \u00b7 Your price is the cheapest alternative"
+   "start": 88.74,
+   "label": "06 \u00b7 Your price is the cheapest alternative"
   },
   {
    "id": "s06",
-   "start": 86.05,
-   "label": "06 \u00b7 Rule 1: Own a piece of the work \u00b7 CoolIT"
+   "start": 103.41,
+   "label": "07 \u00b7 Rule 1: Own a piece of the work \u00b7 CoolIT"
   },
   {
    "id": "s07",
-   "start": 109.55,
-   "label": "07 \u00b7 Pattern interrupt: the one number"
+   "start": 126.91,
+   "label": "08 \u00b7 Pattern interrupt: the one number"
   },
   {
    "id": "s08",
-   "start": 126.65,
-   "label": "08 \u00b7 Who owns it + open loop"
+   "start": 144.01,
+   "label": "09 \u00b7 Who owns it + open loop"
   },
   {
    "id": "s09",
-   "start": 144.25,
-   "label": "09 \u00b7 Rule 2: Learn to pilot the machine"
+   "start": 161.61,
+   "label": "10 \u00b7 Rule 2: Learn to pilot the machine"
   },
   {
    "id": "s10",
-   "start": 162.86,
-   "label": "10 \u00b7 The market pays pilots"
+   "start": 180.22,
+   "label": "11 \u00b7 The market pays pilots"
   },
   {
    "id": "s11",
-   "start": 185.18,
-   "label": "11 \u00b7 Who trains the next pilot?"
+   "start": 202.54,
+   "label": "12 \u00b7 Who trains the next pilot?"
   },
   {
    "id": "s12",
-   "start": 204.79,
-   "label": "12 \u00b7 Rule 3: Sell outcomes, not hours or code"
+   "start": 222.15,
+   "label": "13 \u00b7 Rule 3: Sell outcomes, not hours or code"
   },
   {
    "id": "s13",
-   "start": 227.32,
-   "label": "13 \u00b7 Building is cheap, customers are expensive"
+   "start": 244.68,
+   "label": "14 \u00b7 Building is cheap, customers are expensive"
   },
   {
    "id": "s14",
-   "start": 241.15,
-   "label": "14 \u00b7 Base44: distribution wins"
+   "start": 258.51,
+   "label": "15 \u00b7 Base44: distribution wins"
   },
   {
    "id": "s15",
-   "start": 262.14,
-   "label": "15 \u00b7 Rule 4: Chase meaningful things"
+   "start": 279.5,
+   "label": "16 \u00b7 Rule 4: Chase meaningful things"
   },
   {
    "id": "s16",
-   "start": 285.27,
-   "label": "16 \u00b7 The four rules: which is yours?"
+   "start": 302.63,
+   "label": "17 \u00b7 The four rules: which is yours?"
   },
   {
    "id": "s17",
-   "start": 299.71,
-   "label": "17 \u00b7 CTA: join Delivery Pilot on Skool"
+   "start": 317.07,
+   "label": "18 \u00b7 CTA: join Delivery Pilot on Skool"
   }
  ]
 }

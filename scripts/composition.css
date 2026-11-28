@@ -128,3 +128,19 @@ svg{overflow:visible}
 .cta-row{display:flex;justify-content:center;gap:28px;margin-top:40px}
 .cta-pill{font:700 38px Inter,sans-serif;color:#0A1020;background:#0BB5A4;padding:18px 34px;border-radius:999px}
 .cta-link{margin-top:40px;font-size:30px;color:#EAF2F5;letter-spacing:.14em}
+
+/* v5: friendly creator intro */
+.intro-card{position:absolute;left:50%;top:170px;width:1500px;margin-left:-750px;display:flex;align-items:center;gap:72px;background:#fff;border:3px solid rgba(14,22,38,.08);border-radius:48px;padding:64px 72px;box-shadow:0 30px 80px rgba(14,22,38,.10)}
+.avatar{flex:0 0 300px;height:300px;border-radius:50%;background:linear-gradient(135deg,#0BB5A4 0%,#08897C 100%);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 14px rgba(11,181,164,.15),0 20px 40px rgba(8,137,124,.25)}
+.avatar span{font:400 96px 'Archivo Black',sans-serif;color:#F3F0E8;letter-spacing:-.02em}
+.avatar.photo{background-size:cover;background-position:center}
+.intro-text{flex:1;min-width:0}
+.hi{font:800 112px/1 Outfit,sans-serif;letter-spacing:-.03em;color:#0E1626}
+.wave{display:inline-block}
+.fullname{font:600 34px 'JetBrains Mono',monospace;color:#5F6A7D;letter-spacing:.06em;margin:20px 0 34px}
+.chips{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.ichip{font:600 36px Inter,sans-serif;color:#0E1626;background:#F3F0E8;border:2px solid rgba(14,22,38,.10);border-radius:999px;padding:14px 30px}
+.ichip.c3{background:rgba(11,181,164,.12);border-color:rgba(8,137,124,.35);color:#065F56}
+.mission{position:absolute;left:0;width:1920px;text-align:center;top:850px;font:700 52px/1.2 Outfit,sans-serif;color:#0E1626}
+.mission strong{color:#08897C}
+.own-views{position:absolute;left:0;width:1920px;text-align:center;top:960px;font-size:28px;color:#5F6A7D;letter-spacing:.14em}
