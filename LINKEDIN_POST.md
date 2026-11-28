@@ -13,13 +13,13 @@ AI didn't start this. But it's finishing off the old deal: work hard, get paid m
 So I made a 5-minute video on the 4 new rules I think matter for your career in the AI economy:
 
 1️⃣ Own a piece of the work
-When KKR bought CoolIT, employees owned part of the company, and the frontline staff shared in the payout.
+When KKR bought CoolIT, it gave employees a stake. Ecolab later bought the company for $4.75B, and the average worker walked away with about $240K. Same job; they owned a slice.
 
 2️⃣ Learn to pilot the machine
-AI is an engine: powerful, tireless, and lost without a pilot. Senior job postings are up while entry-level postings are falling.
+AI is an engine: powerful, tireless, and lost without a pilot. Senior postings on Indeed are up 19%; entry-level postings are down 4%.
 
 3️⃣ Sell outcomes, not hours or code
-Building is nearly free now. Distribution and results are what customers pay for. Base44 shows it: one founder, no outside money, sold to Wix.
+Building is nearly free now. Distribution and results are what customers pay for. Base44 shows it: one founder, no outside money, built in public, 250K users in 6 months, bought by Wix for $80M upfront. Team size: 8.
 
 4️⃣ Chase meaningful things
 AI makes what we already know cheap. The value is in the unknown, and you need courage to go where the map ends.
