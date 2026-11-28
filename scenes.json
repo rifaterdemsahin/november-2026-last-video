@@ -1,0 +1,85 @@
+{
+ "total": 341.58,
+ "scenes": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "label": "01 \u00b7 Hook: the middle is disappearing"
+  },
+  {
+   "id": "s02",
+   "start": 16.55,
+   "label": "02 \u00b7 A new game"
+  },
+  {
+   "id": "s03",
+   "start": 34.01,
+   "label": "03 \u00b7 Labour's share of every $100"
+  },
+  {
+   "id": "s04",
+   "start": 54.12,
+   "label": "04 \u00b7 2050 forecast"
+  },
+  {
+   "id": "s05",
+   "start": 75.06,
+   "label": "05 \u00b7 Fewer people, more profit"
+  },
+  {
+   "id": "s06",
+   "start": 96.17,
+   "label": "06 \u00b7 Your price is the cheapest alternative"
+  },
+  {
+   "id": "s07",
+   "start": 111.31,
+   "label": "07 \u00b7 CoolIT: own a slice"
+  },
+  {
+   "id": "s08",
+   "start": 135.51,
+   "label": "08 \u00b7 Productivity vs pay"
+  },
+  {
+   "id": "s09",
+   "start": 157.52,
+   "label": "09 \u00b7 The workhorse"
+  },
+  {
+   "id": "s10",
+   "start": 178.23,
+   "label": "10 \u00b7 Senior up, junior down"
+  },
+  {
+   "id": "s11",
+   "start": 203.33,
+   "label": "11 \u00b7 Who trains the next senior?"
+  },
+  {
+   "id": "s12",
+   "start": 225.62,
+   "label": "12 \u00b7 Pay for outcomes"
+  },
+  {
+   "id": "s13",
+   "start": 251.11,
+   "label": "13 \u00b7 Building is cheap, customers are expensive"
+  },
+  {
+   "id": "s14",
+   "start": 273.57,
+   "label": "14 \u00b7 Base44: distribution wins"
+  },
+  {
+   "id": "s15",
+   "start": 296.79,
+   "label": "15 \u00b7 The experience economy"
+  },
+  {
+   "id": "s16",
+   "start": 322.72,
+   "label": "16 \u00b7 The four rules"
+  }
+ ]
+}

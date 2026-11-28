@@ -1,0 +1,6 @@
+transcripts/*.mp3
+.DS_Store
+.hyperframes/
+.thumbnails/
+player.template.html.bak
+renders/.*

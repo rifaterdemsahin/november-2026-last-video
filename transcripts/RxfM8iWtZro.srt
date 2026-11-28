@@ -1,0 +1,1428 @@
+1
+00:00:00,000 --> 00:00:03,640
+Eğer şu an zengin değilsem muhtemelen ölene karı alt kesim olacaksın.
+
+2
+00:00:03,640 --> 00:00:06,460
+Şu grafiye bak, bu toplumdaki varlık dağılımının grafiği.
+
+3
+00:00:06,460 --> 00:00:09,760
+Yıllar boyunca zenginle fakir beraber kazanmış, beraber büyümüş.
+
+4
+00:00:09,760 --> 00:00:12,520
+Ama bu dönem yakın zamanda bitti ve geri gelmeyecek.
+
+5
+00:00:12,520 --> 00:00:15,000
+Artık zengin çok zengin fakir çok fakir olacak.
+
+6
+00:00:15,000 --> 00:00:15,920
+Sonuç ne peki?
+
+7
+00:00:15,920 --> 00:00:17,960
+Bütün ülkelerde hayvan gibi enflasyon var.
+
+8
+00:00:17,960 --> 00:00:19,840
+Batu ülkelerinde bile her şey aşırı pahalı.
+
+9
+00:00:19,840 --> 00:00:21,080
+Çalışma hayatı bok gibi.
+
+10
+00:00:21,080 --> 00:00:22,280
+Ev almak imkansız.
+
+11
+00:00:22,280 --> 00:00:23,560
+Aile kurmak imkansız.
+
+12
+00:00:23,560 --> 00:00:24,640
+Yalnızlık krizi var.
+
+13
+00:00:24,640 --> 00:00:26,480
+Kimse çocuk yapmıyor falan falan.
+
+14
+00:00:26,480 --> 00:00:28,160
+Yani böyle sabaha kadar anlatırsın.
+
+15
+00:00:28,240 --> 00:00:31,480
+Tam da her şey zaten bok gibi gidiyor derken partiye bir de EI katıldı.
+
+16
+00:00:31,480 --> 00:00:33,480
+Ekonominin dengilerini alt üst etti.
+
+17
+00:00:33,480 --> 00:00:35,040
+Senin iş gücünde deyersiz oldu.
+
+18
+00:00:35,040 --> 00:00:36,720
+EI sağ olsun artık bir şey kesin.
+
+19
+00:00:36,720 --> 00:00:38,560
+Gelecekte orta sınıf diye bir şey olmayacak.
+
+20
+00:00:38,560 --> 00:00:39,680
+E, peki ne yapacağız?
+
+21
+00:00:39,680 --> 00:00:41,600
+Yapay zekanın yapamayacağı iş mi yapalım?
+
+22
+00:00:41,600 --> 00:00:43,200
+Okul okumak hala mantıklı mı?
+
+23
+00:00:43,200 --> 00:00:45,560
+Yapay zekar bütün işleri alırsa nasıl para kazanacağız?
+
+24
+00:00:45,560 --> 00:00:46,840
+Abi önce bir sakin oluyorsun.
+
+25
+00:00:46,840 --> 00:00:48,000
+Ortada yeni bir oyun var.
+
+26
+00:00:48,000 --> 00:00:49,200
+Eski oyuna oynamayı bırak.
+
+27
+00:00:49,200 --> 00:00:50,920
+Yeni oyunun kurallarını öğrenmen lazım.
+
+28
+00:00:50,920 --> 00:00:53,760
+Bu dönem senin akıl olmaz paralar yaptığım bir dönem de olabilir.
+
+29
+00:00:53,760 --> 00:00:55,320
+Fakirlikten kırıldığım bir dönem de.
+
+30
+00:00:55,320 --> 00:00:56,200
+Ama dediğim gibi.
+
+31
+00:00:56,280 --> 00:00:58,200
+Yeni oyunun kurallarını öğrenmek zorundasın.
+
+32
+00:00:58,200 --> 00:01:02,120
+Bugün bu videoda dünyanın yuvarlanarak içine gittiği yeni ekonomik düzeni konuşacağız.
+
+33
+00:01:02,120 --> 00:01:03,560
+Çalışmak hala mantıklı mı?
+
+34
+00:01:03,560 --> 00:01:06,120
+Her şeyin bol olduğu bir düzende ne satarak zengin olunur?
+
+35
+00:01:06,120 --> 00:01:08,600
+Ve EI gerçekten de çalışmayı anlamsız mı yapacak?
+
+36
+00:01:08,600 --> 00:01:11,560
+Hepsini güncelar arttırmalar ve veriler üzerinden cevaplayacağız.
+
+37
+00:01:11,560 --> 00:01:12,440
+Hadi başlayalım.
+
+38
+00:01:14,760 --> 00:01:16,840
+Bu sene 100 dolar kazanmış bir şirket düşün.
+
+39
+00:01:16,840 --> 00:01:19,080
+O 100 doların kaçı çalışanlara gidiyor sence?
+
+40
+00:01:19,080 --> 00:01:22,680
+Bunun Amerika'da cevabı 1947'de aşağı yukarı 65 dolardı.
+
+41
+00:01:22,680 --> 00:01:23,840
+Bugün ise 53 dolar.
+
+42
+00:01:23,840 --> 00:01:27,760
+Ve bu adamların bunu ölçmeye başladığı günden beri gördüğü en düşük rakam.
+
+43
+00:01:27,760 --> 00:01:30,400
+Yani yaklaşık 80 yıllık ağır bir çöküş var.
+
+44
+00:01:30,400 --> 00:01:32,720
+Çalışan olmak giderek daha değersiz olmuş.
+
+45
+00:01:32,720 --> 00:01:34,720
+Patan olmaksa giderek daha değerli olmuş.
+
+46
+00:01:34,720 --> 00:01:39,200
+Yani işin yapılması için para vermek, işi yapmakla neredeyse aynı değeri gelmiş.
+
+47
+00:01:39,200 --> 00:01:41,120
+Paranın gücünde ciddi bir artış olmuş.
+
+48
+00:01:41,120 --> 00:01:45,680
+Bu arada Türkiye'de de çalışanlara giden pay 2025'te 36.6.
+
+49
+00:01:45,680 --> 00:01:47,520
+Yani oldukça tatsız bir sayı.
+
+50
+00:01:47,520 --> 00:01:49,280
+Ama Türk başka şekilde ölçüyor.
+
+51
+00:01:49,280 --> 00:01:51,120
+O yüzden Amerika'yla yan yana koymuyorum.
+
+52
+00:01:51,120 --> 00:01:53,440
+Ama o da bir önceki yılı göre biraz daha aşağıda.
+
+53
+00:01:53,440 --> 00:01:54,880
+Peki buradan sonra ne olacak?
+
+54
+00:01:54,880 --> 00:01:56,320
+Bunu ekonomistlere sormuşlar.
+
+55
+00:01:56,320 --> 00:02:01,840
+Yani yaklaşık 60 ekonomiste, 45 yapay zeka uzmanına ve bir grup profesyonel tahminciye aynı soruyu sormuşlar.
+
+56
+00:02:01,840 --> 00:02:03,440
+2050'de bu pay kaç olur?
+
+57
+00:02:03,440 --> 00:02:05,760
+Ekonomistlerin haber harcabı %50 olmuş.
+
+58
+00:02:05,760 --> 00:02:08,000
+Yapay zeka hızlı ilerlerse %45.
+
+59
+00:02:08,000 --> 00:02:11,600
+Bir de bunu bizzat işi yapan adamlara yani yapay zeka uzmanlarını sormuşlar.
+
+60
+00:02:11,600 --> 00:02:14,480
+Onların hızlı senaryosu da %40 olmuş.
+
+61
+00:02:14,480 --> 00:02:17,600
+Golden Sachs'ta evlilde yazdığı bir not da aynı yöne bakıyor.
+
+62
+00:02:17,600 --> 00:02:22,560
+Yapay zeka daha fazla işi otomatikleştirmeye devam ederse bu pay büyük ihtimalle düşmeye devam edecek.
+
+63
+00:02:22,640 --> 00:02:23,840
+Yani sana bir örnek vereyim.
+
+64
+00:02:23,840 --> 00:02:25,120
+Block diye bir şirket var.
+
+65
+00:02:25,120 --> 00:02:26,400
+Cash up yapan şirket.
+
+66
+00:02:26,400 --> 00:02:28,160
+Amerika'nın paparası gibi düşünebilirsin.
+
+67
+00:02:28,160 --> 00:02:32,160
+Şubat'ta çalışan sayısını 10.000 civarından 6.000'in biraz altına indirdi.
+
+68
+00:02:32,160 --> 00:02:34,480
+Yani koca şirketin %40'ını kesip attı.
+
+69
+00:02:34,480 --> 00:02:36,480
+Gerekçi olarak da yapay zeka gösterdiler.
+
+70
+00:02:36,480 --> 00:02:39,200
+Aynı dönemde bürüt karları %24 arttı.
+
+71
+00:02:39,200 --> 00:02:43,760
+Yani dürüst olayım, analistlerin bir kısmı bu yapay zeka falan değil, direkt masraf kısmı diyor.
+
+72
+00:02:43,760 --> 00:02:46,080
+Hani enflasyonla mücadeleler ya altında falan.
+
+73
+00:02:46,080 --> 00:02:49,360
+Ve olabilir yani, şirket karının birden fazla etkeni var sonuçta.
+
+74
+00:02:49,360 --> 00:02:52,400
+Sadece yapay zeka yüzünden böyle oldu demek biraz salakçı olur.
+
+75
+00:02:52,400 --> 00:02:54,800
+Ama işin muhakemesini siz de yapabilirsiniz bence.
+
+76
+00:02:54,800 --> 00:02:56,560
+Daha az insan, daha çok para.
+
+77
+00:02:56,560 --> 00:02:59,040
+Yani yapay zeka çağının trendi genel olarak bu.
+
+78
+00:02:59,040 --> 00:03:01,680
+Şimdi tek şirketten genelleme yapamazsın diyeceksin.
+
+79
+00:03:01,680 --> 00:03:03,840
+Amerika'nın en büyük beysuz şirketine bakalım.
+
+80
+00:03:03,840 --> 00:03:06,160
+Bu yıl kiliste de karları %12 arttı.
+
+81
+00:03:06,160 --> 00:03:08,000
+Çalışan sayıları %1 azaldı.
+
+82
+00:03:08,000 --> 00:03:09,440
+300.000 kişiye eksildi.
+
+83
+00:03:09,440 --> 00:03:10,640
+Üst üste 2 yıl endi.
+
+84
+00:03:10,640 --> 00:03:14,640
+Ha bu arada normalde işe alımlar, kazançlar beraber artar, beraber inar.
+
+85
+00:03:14,640 --> 00:03:17,840
+Şimdi ise eşi benzeri görmemiş, saçma bir şeyler oluyor dediğim gibi.
+
+86
+00:03:17,840 --> 00:03:19,200
+Şimdi bunları üst üste koy.
+
+87
+00:03:19,200 --> 00:03:22,000
+Bu düşüş daha çatçip izi orada da yokken başlamıştı.
+
+88
+00:03:22,080 --> 00:03:25,280
+Şimdi elimizi aynı işe her yıl daha ucuza yapan bir makine geçti.
+
+89
+00:03:25,280 --> 00:03:29,920
+Tahminler tutarsa 2050'de o 100 doların 45'i belki 40 çalışana kalacak.
+
+90
+00:03:29,920 --> 00:03:32,880
+1947'de çalışanlar göre kabaca 3'te bir daha az.
+
+91
+00:03:32,880 --> 00:03:34,880
+Senin maaşın neye göre belirleniyor peki?
+
+92
+00:03:34,880 --> 00:03:37,440
+Senin yerine o işi yapabilecek en ucuz seçeneğe göre.
+
+93
+00:03:37,440 --> 00:03:42,480
+O seçenek her yıl biraz daha ucuzlaşıyorsa senin pazarlık gücünde her yıl biraz daha eriyor demek.
+
+94
+00:03:42,480 --> 00:03:45,040
+Yani emek 5 para etmez olacak demek istemiyorum.
+
+95
+00:03:45,040 --> 00:03:47,040
+Ama çıtırındanda demek istiyorum yani.
+
+96
+00:03:47,040 --> 00:03:48,720
+Nasıl tarz bir emek olduğuna bağlı.
+
+97
+00:03:48,720 --> 00:03:50,080
+Peki bu durumda ne yapılmalı?
+
+98
+00:03:50,080 --> 00:03:53,280
+Yani size bu işi manyak iyi çözmüş bir şirketin hikayesini anlatayım.
+
+99
+00:03:53,280 --> 00:03:55,440
+Kanada da Cool IT diye bir şirket var.
+
+100
+00:03:55,440 --> 00:03:58,800
+Verim erkezlerindeki çipleri sıvı ile soğutan bir sistem yapıyor.
+
+101
+00:03:58,800 --> 00:04:02,560
+Verim erkezlerinin talepler patlayınca bu adamlarda yansanay diye patlıyorlar.
+
+102
+00:04:02,560 --> 00:04:06,160
+21.03'te KKR diye dev bir yatırım şirketi bunun satın alıyor.
+
+103
+00:04:06,160 --> 00:04:07,600
+Alırken de tuhaf bir şey yapıyor.
+
+104
+00:04:07,600 --> 00:04:10,000
+Şirketin bir parçasını çalışanlara veriyor.
+
+105
+00:04:10,000 --> 00:04:14,880
+20.26'da EcoLab şirketi 4.75 milyar dolara alıyor bir şirketi.
+
+106
+00:04:14,880 --> 00:04:18,960
+650'li çalışanın her birine ortalama 240.000 dolar civarı düşüyor.
+
+107
+00:04:19,040 --> 00:04:21,520
+Şirkete bu yıl giren bir yıllık maaşı kadar alıyor.
+
+108
+00:04:21,520 --> 00:04:24,560
+2016'dan önce girenler 8 yıllık maaşı kadar.
+
+109
+00:04:24,560 --> 00:04:25,600
+Sağlam para yani.
+
+110
+00:04:25,600 --> 00:04:27,840
+Adamlar yine aynı işi yaptılar, tek farklı.
+
+111
+00:04:27,840 --> 00:04:29,600
+Şirketin bir parçası da onlarındı.
+
+112
+00:04:29,600 --> 00:04:33,280
+KKR'da bu planların arkasındaki adam Pete Straubos şöyle diyor.
+
+113
+00:04:33,280 --> 00:04:35,280
+Sadece emeğinle zengin olmak zor.
+
+114
+00:04:35,280 --> 00:04:38,400
+Bu ülkede insanlar servetin bir şeylere sahip olarak kuruyorlar.
+
+115
+00:04:38,400 --> 00:04:41,120
+Büyük tek şirketleri bunun bayağı da farkındalardı zaten.
+
+116
+00:04:41,120 --> 00:04:44,000
+Dünyada çalışanına en fazla parayı veren o şirketlerde,
+
+117
+00:04:44,000 --> 00:04:46,880
+aslında o deli maaşların büyük bir bölümü düz para değil.
+
+118
+00:04:46,880 --> 00:04:47,760
+Şirket istesi.
+
+119
+00:04:47,760 --> 00:04:50,400
+Yani adamlar çalışanların da minik ortaklar yapıyorlar.
+
+120
+00:04:50,400 --> 00:04:51,520
+Tabii çoğu şirketi yok.
+
+121
+00:04:51,520 --> 00:04:53,840
+Charged Cpt Kasım 2022'de çıktı.
+
+122
+00:04:53,840 --> 00:04:57,680
+2022'den beri Amerika'da üretkenlik adeta sıçraya geçti.
+
+123
+00:04:57,680 --> 00:04:59,360
+Tabii bunun da gelirler takip etti.
+
+124
+00:04:59,360 --> 00:05:02,160
+O zaman dersin ki süper yani ekonomi büyümüş,
+
+125
+00:05:02,160 --> 00:05:05,040
+daha çok varlık üretilmiş, herkesin iyi kazanıyor olması lazım.
+
+126
+00:05:05,040 --> 00:05:05,920
+Ama rakam şu.
+
+127
+00:05:05,920 --> 00:05:09,840
+2022'nin sonundan beri Amerika'da bir çalışanın saatte ürettiği şey,
+
+128
+00:05:09,840 --> 00:05:11,680
+%10.6 arttı.
+
+129
+00:05:11,680 --> 00:05:14,080
+Bu son 20 yılın temposundan çok daha hızlı.
+
+130
+00:05:14,080 --> 00:05:17,280
+Şirketkârları da aynı sürede %38 arttı.
+
+131
+00:05:17,360 --> 00:05:18,320
+Ama şöyle bir şey var.
+
+132
+00:05:18,320 --> 00:05:23,200
+Aynı sürede tam ortadaki Amerikalı çalışanın maaşı enflasyonun çıkarınca %2 arttı.
+
+133
+00:05:23,200 --> 00:05:26,000
+Yani onun 1000 doları 10-22 dolar olmuş.
+
+134
+00:05:26,000 --> 00:05:30,320
+Yani adam saatte %10 daha fazla üretiyor, cebine %2 daha fazla giriyor.
+
+135
+00:05:30,320 --> 00:05:34,400
+Yapay zekanı getirdiği para geldi, sadece hisse sahibinin cebine girdi.
+
+136
+00:05:34,400 --> 00:05:35,600
+Peki o hisseler kimde?
+
+137
+00:05:35,600 --> 00:05:39,200
+Amerika'da hisselerin %88'i en zengin %10'un elinde.
+
+138
+00:05:39,200 --> 00:05:42,560
+Nüfus'un alt yarısının elindeki pay %0.6.
+
+139
+00:05:42,560 --> 00:05:45,040
+Ülkenin yarısı hisselerin binde altısına sahip.
+
+140
+00:05:45,040 --> 00:05:46,560
+Yani varlık koruyor evet.
+
+141
+00:05:46,640 --> 00:05:48,960
+Ama çoğu insanın koruyacak varlığı yok zaten.
+
+142
+00:05:48,960 --> 00:05:51,360
+Hulu IT'deki adamları kurtaranda buydu.
+
+143
+00:05:51,360 --> 00:05:54,480
+Bir anda pastanın sahip tarafında bir dilimler oldu.
+
+144
+00:05:54,480 --> 00:05:55,680
+O yüzden şunu net söyleyeyim.
+
+145
+00:05:55,680 --> 00:05:59,840
+Önümüzdeki yıllarda sadece emekle para kazanmayı bekliyorsan çok beklersin.
+
+146
+00:05:59,840 --> 00:06:02,080
+Bu arada bunlar benim görüşlerim değil, bana kızmayın.
+
+147
+00:06:02,080 --> 00:06:04,480
+Bütün AR sektörün liderleri aynı şey söylüyorlar.
+
+148
+00:06:17,520 --> 00:06:22,480
+Bu arada ilginç bir yanı daha var.
+
+149
+00:06:22,480 --> 00:06:25,200
+Herkesin emeği de eşit derecede değer sizleşmiyor.
+
+150
+00:06:25,200 --> 00:06:28,480
+Eğer hali hazırda tecrübeli biriyseniz tecrübeniz daha değerli olacak.
+
+151
+00:06:28,480 --> 00:06:29,600
+Hayat size güzel yani.
+
+152
+00:06:29,600 --> 00:06:32,000
+Ama eğer yeni mezunsanız sıçtınız.
+
+153
+00:06:32,000 --> 00:06:34,000
+Sizi kimse eğitmekle uğraşmak istemeyecek.
+
+154
+00:06:34,000 --> 00:06:35,920
+Onun yerine EY'e verecekler halledecek.
+
+155
+00:06:35,920 --> 00:06:37,760
+Ya da istiyorsa kafa yapısı şu an bu.
+
+156
+00:06:37,760 --> 00:06:40,000
+EYP'ki bu tepedekiler ölümsüz mü kardeşim?
+
+157
+00:06:40,000 --> 00:06:42,480
+Alttan yeni adam gelmesi gerekmeyecek mi sonunda?
+
+158
+00:06:42,480 --> 00:06:45,280
+İşte yapay zekanı modern ekonomiyi de çakıştığı yerde burası.
+
+159
+00:06:45,440 --> 00:06:47,280
+Ekonomiye gençler alınmayacaksa
+
+160
+00:06:47,280 --> 00:06:49,760
+ve herkes tecrübeli adamı istiyorsa nasıl olacak bu iş?
+
+161
+00:06:52,080 --> 00:06:55,040
+Şimdi yapay zekayı bir iş beygeri gibi düşünmemiz lazım.
+
+162
+00:06:55,040 --> 00:06:56,640
+Onu koşmayı bilen kazanacak.
+
+163
+00:06:56,640 --> 00:06:59,120
+Ve şu an iş piyasası bunu çok açık gösteriyor.
+
+164
+00:06:59,120 --> 00:07:01,040
+Indi'yi geçen hafta bir rapor yayınladı.
+
+165
+00:07:01,040 --> 00:07:01,840
+Başlığı şu.
+
+166
+00:07:01,840 --> 00:07:02,800
+Tecrübe öğreniyor.
+
+167
+00:07:02,800 --> 00:07:04,000
+Ama nerden edenecek?
+
+168
+00:07:04,000 --> 00:07:04,960
+İçinde de şu var.
+
+169
+00:07:04,960 --> 00:07:07,120
+Kıdemli ilanlar %19 artmış.
+
+170
+00:07:07,120 --> 00:07:09,360
+Giriş seviyesi ilanlar %4 düşmüş.
+
+171
+00:07:09,360 --> 00:07:12,560
+Harvard'dan 2 araştırmacı 280 bin şirkete bakmış.
+
+172
+00:07:12,640 --> 00:07:17,280
+Yapay zekayı işine sokan şirketlerde gençlerin sayısı %9 civarı geride kalmış.
+
+173
+00:07:17,280 --> 00:07:18,960
+Kıdemli'nin kılı bile kıpırdamamış.
+
+174
+00:07:18,960 --> 00:07:21,280
+Yani gencin yaptığı işi artık makine yapıyor.
+
+175
+00:07:21,280 --> 00:07:23,200
+Peki kıdemli'ye neden hala ihtiyaç var?
+
+176
+00:07:23,200 --> 00:07:26,240
+Çünkü beygir güçlü, yorulmuyor, gece gündüz çekiyor.
+
+177
+00:07:26,240 --> 00:07:28,000
+Ama nereye gideceğini tam da bilmiyor.
+
+178
+00:07:28,000 --> 00:07:30,160
+Yolu bilen o işi yıllarca yapmış adam.
+
+179
+00:07:30,160 --> 00:07:33,520
+İşi bilmeyen adam beygir deli gibi bir yerden bir yere çekiştirir.
+
+180
+00:07:33,520 --> 00:07:34,880
+Çocuk nerede olduğunu bilemez.
+
+181
+00:07:34,880 --> 00:07:38,400
+İşi bilen adam beygiri yönlendirir, gidilecek yere ışık hızında varır.
+
+182
+00:07:38,400 --> 00:07:39,680
+Maaşlarda bunu söylüyor.
+
+183
+00:07:39,760 --> 00:07:44,000
+Amerika'da bilgisayar sistemleri tasarımında maaşlar %16.7'de artmış.
+
+184
+00:07:44,000 --> 00:07:46,000
+Çalışan sayısı %5 azalmış.
+
+185
+00:07:46,000 --> 00:07:47,840
+Daha az adam, daha çok maaş.
+
+186
+00:07:47,840 --> 00:07:48,400
+Ne demek?
+
+187
+00:07:48,400 --> 00:07:50,400
+Bir adamın aldığı maaş acayip artmış.
+
+188
+00:07:50,400 --> 00:07:54,000
+Ama o adam normalde girecek adamların maaşlarına da çökmüş demek.
+
+189
+00:07:54,000 --> 00:07:58,240
+Bu arada bu işi bilen ve bilmeyen adam karşılaştırmasını araştırmacılar da yapmış.
+
+190
+00:07:58,240 --> 00:08:00,640
+Yapay zekanın beceremediği bir iş vermişler.
+
+191
+00:08:00,640 --> 00:08:05,200
+Yapay zekayı güvenenlerin doğru cevabı bulma ihtimali %19 düşmüş.
+
+192
+00:08:05,200 --> 00:08:08,720
+At yanlış yere gitmiş, onlarda peşinden gitmiş gibi olmuş yani.
+
+193
+00:08:08,720 --> 00:08:10,240
+Bunun en pahalı örneği meta.
+
+194
+00:08:10,240 --> 00:08:12,560
+Hocak 2025'de Zuckerberg şunu diyor.
+
+195
+00:08:23,200 --> 00:08:26,720
+Bir buçuk yıl sonra Reuters, şirketin iç yazışmalarını görüyor.
+
+196
+00:08:26,720 --> 00:08:29,920
+Şirketin içinde yazılan kod %220 artmış.
+
+197
+00:08:29,920 --> 00:08:32,880
+Kullanıncının gördüğü yeni özellikler %36.
+
+198
+00:08:32,880 --> 00:08:36,320
+Kasım'a planlamanın ikinci işten çıkarmadığı algısı da iptal olmuş.
+
+199
+00:08:36,400 --> 00:08:39,280
+Tabi Şemsiye gülte girdikten sonra bari açmayalım demişler.
+
+200
+00:08:39,280 --> 00:08:42,960
+At koşmuş koşmuş, adamları da arkasından yangın söndürmüş adeta.
+
+201
+00:08:42,960 --> 00:08:44,160
+Ama bu arada bir sorun var.
+
+202
+00:08:44,160 --> 00:08:46,080
+Yolu bilen adam o yolu nasıl öğrendi?
+
+203
+00:08:46,080 --> 00:08:46,960
+June irken.
+
+204
+00:08:46,960 --> 00:08:48,240
+O sıkıcı işleri yaparak.
+
+205
+00:08:48,240 --> 00:08:52,320
+O işleri artık makine yapıyorsa 10 yıl sonra yolu bilen adam nereden gelecek?
+
+206
+00:08:52,320 --> 00:08:54,160
+Yani çoğu şirket bu soruyu sormuyor bile.
+
+207
+00:08:54,160 --> 00:08:55,040
+Az önce gördük.
+
+208
+00:08:55,040 --> 00:08:56,720
+Giriş seviyesi ilanlar düşüyor.
+
+209
+00:08:56,720 --> 00:08:59,760
+Yapay zekayı geçen şirketlerde genç sayısı geride kalıyor.
+
+210
+00:08:59,760 --> 00:09:02,080
+Akıntıya karşı yüzen birkaç istisna var ama.
+
+211
+00:09:02,080 --> 00:09:05,280
+IBM bu sene Amerika'da yeni mezun alımını 3'e katlıyor.
+
+212
+00:09:05,280 --> 00:09:07,440
+Neden diye sorunca İK şefi şunu diyor.
+
+213
+00:09:07,440 --> 00:09:10,000
+Gence yatırımı bırakırsak 3-5 yıl sonra ne olacak?
+
+214
+00:09:10,000 --> 00:09:10,720
+Kuyu kurur.
+
+215
+00:09:10,720 --> 00:09:14,080
+Shopify'da stajiyar sayısını yılda 100'den bine çıkardı.
+
+216
+00:09:14,080 --> 00:09:15,440
+Ama bunlar istisna tabii.
+
+217
+00:09:15,440 --> 00:09:18,000
+Geri kalan çoğu şirket şu an o kuyu kurutuyor.
+
+218
+00:09:18,000 --> 00:09:20,880
+Üstelik genç işi yapay zeka yaptığınızı da öğrenmiyor.
+
+219
+00:09:20,880 --> 00:09:22,240
+Antropik bunu test etti.
+
+220
+00:09:22,240 --> 00:09:25,600
+Yapay zekayla çalışanlar sonraki sınavdan %50 aldı.
+
+221
+00:09:25,600 --> 00:09:27,280
+50 yazanlar %67.
+
+222
+00:09:27,280 --> 00:09:29,120
+En büyük farkta hata ayaklamadı.
+
+223
+00:09:29,120 --> 00:09:30,480
+İstistanlar bunu da biliyor.
+
+224
+00:09:30,480 --> 00:09:34,480
+PWC'ye yeni giren ilk günden yapay zekanın yaptığı işi kontrol ediyor.
+
+225
+00:09:34,480 --> 00:09:36,960
+Yani belgiri koşturmayı en baştan öğreniyorlar.
+
+226
+00:09:36,960 --> 00:09:39,440
+Yani belgir işi yapıyor, yolu bilen kazanıyor.
+
+227
+00:09:39,440 --> 00:09:40,800
+Ama bu arada bir soru daha var.
+
+228
+00:09:40,800 --> 00:09:43,840
+İş bu kadar ucuzladıysa, işi yapan artık makine ise.
+
+229
+00:09:43,840 --> 00:09:45,600
+Müşteri tam olarak ne yapar ödüyor?
+
+230
+00:09:45,600 --> 00:09:48,080
+Harcanan saate mi, çalışan adama mı?
+
+231
+00:09:48,080 --> 00:09:49,120
+Başka bir şey mi?
+
+232
+00:09:52,000 --> 00:09:53,040
+Cevap veriyorum.
+
+233
+00:09:53,040 --> 00:09:53,760
+Sonuca.
+
+234
+00:09:53,760 --> 00:09:56,160
+Çünkü artık bir şey üretmek neredeyse bedava.
+
+235
+00:09:56,160 --> 00:09:58,160
+Üretmek bedava müşteri pahalı.
+
+236
+00:09:58,160 --> 00:10:00,960
+Salesforce'ın yapay zeka destek botuna bak mesela.
+
+237
+00:10:00,960 --> 00:10:03,440
+Senin müşterinin sorununu çözerse 2 dolar alıyor.
+
+238
+00:10:03,520 --> 00:10:05,680
+Çözemeyip bir insana devrederse sıfır.
+
+239
+00:10:05,680 --> 00:10:08,400
+Arcadığın saate, açtığın koltuğa para yok.
+
+240
+00:10:08,400 --> 00:10:09,600
+İşbittiyse para var.
+
+241
+00:10:09,600 --> 00:10:11,600
+Bunu en sert yapan şirket Intercom.
+
+242
+00:10:11,600 --> 00:10:12,960
+Müşteri destek yazılımı.
+
+243
+00:10:12,960 --> 00:10:15,360
+Adamlar kendi yapay zeka botlarını çıkarıyor.
+
+244
+00:10:15,360 --> 00:10:16,080
+Adı da FIN.
+
+245
+00:10:16,080 --> 00:10:18,800
+Fiyatı, çözdüğü her sorun için 99'dan.
+
+246
+00:10:18,800 --> 00:10:21,520
+Bunun için de eski işlerini kendi elleriyle öldürüyorlar.
+
+247
+00:10:21,520 --> 00:10:24,400
+60 milyon dolarlık yıllık gelir gözden çıkarıyorlar.
+
+248
+00:10:24,400 --> 00:10:26,560
+Argenin %80'ini FIN'e koyuyorlar.
+
+249
+00:10:26,560 --> 00:10:29,040
+FIN daha gelirin %1 kaçı iken hem de.
+
+250
+00:10:29,040 --> 00:10:29,760
+Sonuç.
+
+251
+00:10:29,760 --> 00:10:31,920
+Yıllık gelir 400 milyon dolar oluyor.
+
+252
+00:10:31,920 --> 00:10:35,600
+Eylül'de Salesforce şirketi 3.6 milyar dolara satın oluyor.
+
+253
+00:10:35,600 --> 00:10:37,120
+Şirketin adı da Artık FIN.
+
+254
+00:10:37,120 --> 00:10:38,800
+Ve bu tek şirketin hikayesi değil.
+
+255
+00:10:38,800 --> 00:10:44,160
+Müşteri destek yazılımının büyük oyuncuları Salesforce, HubSpot, Zendesk, Intercom.
+
+256
+00:10:44,160 --> 00:10:46,160
+Son 2 yılda hepsi aynı şeye geçti.
+
+257
+00:10:46,160 --> 00:10:47,680
+Çözülen sorun başına para.
+
+258
+00:10:47,680 --> 00:10:50,400
+HubSpot çözülen konuşma başına 50 cent alıyor.
+
+259
+00:10:50,400 --> 00:10:54,960
+Zendesk'da kasımda kişi başı fiyatı bırakıp çözülen iş başına fiyata geçtiğini duyurdu.
+
+260
+00:10:54,960 --> 00:10:56,960
+Müşteri tarafı da aynısını istiyor bu arada.
+
+261
+00:10:56,960 --> 00:10:59,680
+G2 bu yaz bin şirket yöneticisine sordu.
+
+262
+00:10:59,680 --> 00:11:04,560
+Yapay zeka için kişi başı, koltuk başı fiyatı, adil bulanlar sadece %9.
+
+263
+00:11:04,560 --> 00:11:07,520
+Yapılan iş kadar ödemek isteyenler %57.
+
+264
+00:11:07,520 --> 00:11:09,520
+Bir yıl önce %38'di bu arada.
+
+265
+00:11:09,520 --> 00:11:13,200
+Sadece sonucu ödemek isteyenler de %11'den %19'a çıktı.
+
+266
+00:11:13,200 --> 00:11:14,560
+Danışmanlık bile değişiyor.
+
+267
+00:11:14,560 --> 00:11:18,720
+McKinseyi artık gelirin 4'te biriyle 3'te biri arasının sonuca bağlıyor.
+
+268
+00:11:18,720 --> 00:11:19,920
+İş tutarsa para alıyor.
+
+269
+00:11:19,920 --> 00:11:21,920
+Peki üretmek ucuzlayınca ne değişti?
+
+270
+00:11:21,920 --> 00:11:24,080
+Bir fikrik denemek neredeyse bedava oldu.
+
+271
+00:11:24,080 --> 00:11:25,600
+Branching diye bir adam var.
+
+272
+00:11:25,600 --> 00:11:29,920
+Düğün doğum günü gibi etkinlikler için tek kullanımlı kamera uygulaması yapmak istiyor.
+
+273
+00:11:29,920 --> 00:11:32,960
+Ama tek satır kod yazmadan önce kendine bir sayı koyuyor.
+
+274
+00:11:32,960 --> 00:11:34,560
+Tarihi belli 10 etkinli.
+
+275
+00:11:34,560 --> 00:11:36,560
+250-300 kişiye mesaj atıyor.
+
+276
+00:11:36,560 --> 00:11:39,120
+15 kişi dönüyor, 12 etkinlik bağlanıyor.
+
+277
+00:11:39,120 --> 00:11:41,440
+Ondan sonra yapay zekerle uygulamayı kuruyor.
+
+278
+00:11:41,440 --> 00:11:44,480
+80.üncüncü günü de ayda 20.000 dolar kazanıyor.
+
+279
+00:11:44,480 --> 00:11:45,840
+Ama işin ters tarafı şu.
+
+280
+00:11:45,840 --> 00:11:47,120
+Bunu artık herkes yapabiliyor.
+
+281
+00:11:47,120 --> 00:11:48,480
+Lovable diye bir site var.
+
+282
+00:11:48,480 --> 00:11:50,000
+Yazıyla uygulama yaptırıyorsun.
+
+283
+00:11:50,000 --> 00:11:52,560
+Haftada 1.2 milyon yeni proje açılıyor.
+
+284
+00:11:52,560 --> 00:11:56,880
+App Store'a bu yılın ilk yarısından geçen yılın 2 katı kadar yeni uygulama geldi.
+
+285
+00:11:56,880 --> 00:11:57,760
+İndirmeler?
+
+286
+00:11:57,760 --> 00:11:58,960
+Sadece %2 arttı.
+
+287
+00:11:58,960 --> 00:12:00,880
+Yani bir boktan app patlaması var.
+
+288
+00:12:00,880 --> 00:12:02,480
+Bu kadar epey kullanacak adam yok.
+
+289
+00:12:02,480 --> 00:12:04,880
+Türkiye'den bunun çok farkında olamıyor olabilirsiniz.
+
+290
+00:12:04,880 --> 00:12:09,200
+Ama Amerika'da 1000 tane ZART için AI, ZORT için AI tarzı şirket var.
+
+291
+00:12:09,200 --> 00:12:11,120
+Ve hepsi direkt bomboş şirket.
+
+292
+00:12:11,120 --> 00:12:17,040
+MIT'nin yaptığı bir araştırma göre bu ZART ZORT için AI şirketlerinin %95'i para kazanmıyor zaten.
+
+293
+00:12:17,040 --> 00:12:19,440
+Yani ürün patlıyor, müşteri aynı kalıyor.
+
+294
+00:12:19,440 --> 00:12:20,960
+Pahalı olan artık müşteri.
+
+295
+00:12:20,960 --> 00:12:23,920
+Marshmallow'a base 44'ün kurucusu, tek kurucu.
+
+296
+00:12:23,920 --> 00:12:25,600
+Dışarıdan bir kuruş para almış.
+
+297
+00:12:25,600 --> 00:12:28,000
+Lovable gibi rakiplerin arkasından geliyor.
+
+298
+00:12:28,000 --> 00:12:28,720
+Farkı şu.
+
+299
+00:12:28,720 --> 00:12:33,440
+Ne yaptığını her gün LinkedIn'de, X'de herkesin gözü önüne koyuyor.
+
+300
+00:12:33,440 --> 00:12:35,200
+Müşteri ağzıdan ağza geliyor.
+
+301
+00:12:35,200 --> 00:12:37,840
+Altı ayda 250.000 kullanıcı yol açtığını söylüyor.
+
+302
+00:12:37,840 --> 00:12:39,600
+Sonra VIX'te çıkıp şirketi alıyor.
+
+303
+00:12:39,600 --> 00:12:41,200
+Peşin 80 milyon dolar.
+
+304
+00:12:41,200 --> 00:12:43,760
+Üstüne 2029'a kadar performans pirimi.
+
+305
+00:12:43,760 --> 00:12:46,320
+Satıldığında şirkette sekiz kişi çalışıyor hem de.
+
+306
+00:12:46,320 --> 00:12:47,280
+Yani ne anladık?
+
+307
+00:12:47,280 --> 00:12:50,240
+Angariye mühendislik artık eskisi kadar önemli değil.
+
+308
+00:12:50,320 --> 00:12:53,520
+Senior VP seviyesi mühendislik hala baya değerli.
+
+309
+00:12:53,520 --> 00:12:54,880
+Yolu bilen adam o çünkü.
+
+310
+00:12:54,880 --> 00:12:57,440
+Ama sıradan kod yazmak artık herkesin elinde.
+
+311
+00:12:57,440 --> 00:13:00,640
+Base 44'un lovable'dan açıkca spek bir farkı yoktu.
+
+312
+00:13:00,640 --> 00:13:02,640
+Ama adam ürünün dağıtımını çözdü.
+
+313
+00:13:02,640 --> 00:13:05,760
+E-Yay'ın yapamadığını yaptı ve cömertçi ödüllendirildi.
+
+314
+00:13:05,760 --> 00:13:07,360
+Bu da beni son maddeme getiriyor.
+
+315
+00:13:07,360 --> 00:13:10,400
+Ki o da E-Yay'ın yapamadığı şeylere odaklanmıyor.
+
+316
+00:13:10,400 --> 00:13:12,720
+Yani çok da beyin gerektirmeyen bir mevzu bu.
+
+317
+00:13:12,720 --> 00:13:14,720
+E-Yay'ın yapamadığı şeyleri yapacaksın.
+
+318
+00:13:14,720 --> 00:13:16,960
+O da aşağı yukarı insan insan ilişkilerinde.
+
+319
+00:13:16,960 --> 00:13:18,400
+Yani deneyim ekonomisi.
+
+320
+00:13:18,480 --> 00:13:22,160
+Elon Musk bir interview'de dedi ki kimsenin para ihtiyacı olmayacak.
+
+321
+00:13:31,600 --> 00:13:34,480
+Ya anladık, bolluk dönemi olacak, sonsuz ürün falan.
+
+322
+00:13:34,480 --> 00:13:36,880
+Ama bazı şeylerin arıza harbiden artmıyor.
+
+323
+00:13:36,880 --> 00:13:39,360
+Mesela e-yay istediği kadar g***ini yırtsın.
+
+324
+00:13:39,360 --> 00:13:42,640
+Herkese boğaz kenarında her gün yemek yeme deneyimini vermeyecek.
+
+325
+00:13:42,640 --> 00:13:44,320
+Lan bir tane İstanbul boğazı var.
+
+326
+00:13:44,320 --> 00:13:47,120
+Ne yapacak boğaz, GTRLC, GTRLV mi yapacak?
+
+327
+00:13:48,080 --> 00:13:51,440
+O yüzden deneyim ekonomisi denen yeni bir market çıka geldi.
+
+328
+00:13:51,440 --> 00:13:57,600
+Eskiden zenginler yaptıkları kıyafet, araba falan tarzı harcamalarla kendini fakirden fukaradan ayırt ederdiler.
+
+329
+00:13:57,600 --> 00:14:02,240
+Artık istatistiklere bakarsanız erişmesi zor deneyimlerle kendilerini ayırt ediyorlar.
+
+330
+00:14:02,240 --> 00:14:07,680
+Amerika'nın en büyük spor eventi olan Super Bowl biletlerinin fiyatları aşırı uçuş gösterdi mesela.
+
+331
+00:14:07,680 --> 00:14:08,480
+Rakam da var.
+
+332
+00:14:08,480 --> 00:14:15,120
+Lüks pazarına bakan beyinin araştırmasına göre geçen yıl çanta, saat gibi lüks ürünlerde harcama %2 düştü.
+
+333
+00:14:15,200 --> 00:14:19,280
+Ama lüks otel, gemiye, restoran gibi deneyimlerde büyüme devam etti.
+
+334
+00:14:19,280 --> 00:14:20,640
+Super Bowl'a bak mesela.
+
+335
+00:14:20,640 --> 00:14:24,080
+1967'de Super Bowl'da en pahalı bilet 12 dolardı.
+
+336
+00:14:24,080 --> 00:14:25,120
+Start da olmadı bile.
+
+337
+00:14:25,120 --> 00:14:29,920
+2015'te Patriot Seahawk finalinde ortalama bilet 2600 dolardı.
+
+338
+00:14:29,920 --> 00:14:34,320
+Bu sene aynı iki takım yarı finalde en ucuz koltuk 4500 dolar.
+
+339
+00:14:34,320 --> 00:14:36,240
+Ortadaki bilet 7500 dolar.
+
+340
+00:14:36,240 --> 00:14:41,200
+Bu arada 1967'deki doların şu anki dolarla aynı olmadığını biliyorum ama yine de pahalı kalıyor.
+
+341
+00:14:41,200 --> 00:14:43,440
+Zenginlerin yeni oyuncakları da bunlar.
+
+342
+00:14:43,520 --> 00:14:48,320
+Antartica'da İmparator penguenlerini görmeye 8 günlük tur, kişi başı 70000 dolar.
+
+343
+00:14:48,320 --> 00:14:51,920
+Maldivler'de koca bir adayı kiralamak, gecesi 46000 dolar.
+
+344
+00:14:51,920 --> 00:14:55,520
+Özel jet ile 3 haftada dünya turu, 219000 dolar.
+
+345
+00:14:55,520 --> 00:14:59,760
+Uzaya dünyanın yörüngesine çıkmak, koltuk başı 55 milyon dolar.
+
+346
+00:14:59,760 --> 00:15:01,680
+Bunların hiçbiri fabrikada çoğu olmuyor.
+
+347
+00:15:01,680 --> 00:15:04,240
+Boğaz bir tane, o stat'taki koltuk o kadar.
+
+348
+00:15:04,240 --> 00:15:05,360
+Penguenler orada.
+
+349
+00:15:05,360 --> 00:15:09,200
+Yani yapay zeki her şeyi ucuzlattıkça ucuzlamayan her şeyin fiyatı uçuyor.
+
+350
+00:15:09,200 --> 00:15:11,200
+Ve bu işin içinde insanı iş var.
+
+351
+00:15:11,200 --> 00:15:15,200
+O yemeği hazırlayan, o turu yöneten, o geceyi unutulmaz yapan bir insan.
+
+352
+00:15:15,200 --> 00:15:18,960
+Makine sana ürünü verir, biri bunu benim için düşünmüş hissini veremez.
+
+353
+00:15:18,960 --> 00:15:20,640
+Toparlarsak şöyle diyebiliriz.
+
+354
+00:15:20,640 --> 00:15:22,080
+Emeğin tek başına yetmiyor.
+
+355
+00:15:22,080 --> 00:15:24,480
+Bir şeylerin parçasına sahip olmak zorundasın.
+
+356
+00:15:24,480 --> 00:15:28,960
+Begir koşturmayı öğrenmek zorundasın, ürüne değil, sonuca para isteyeceksin.
+
+357
+00:15:28,960 --> 00:15:33,520
+Ve makinenin yapamadığı şeyin, insanın insana verdiği şeyin peşine düşmen lazım.
+
