@@ -61,7 +61,7 @@ The previous video (november-2026-last-video) cost ≈ $3.45 in fal.ai, mostly K
 4. **Fact-check everything**, creator notes included: a claim without a primary source is reworded to what can be verified and raised as an open question.
 5. **Money:** nothing paid before the spend gate. After it: live prices → estimate → stay inside the cap → log every call → `/cost.html`. Keys only from Azure Key Vault into a session-only env file; never in git, docs, logs, prompts or chat. A key pasted in chat is used session-only and should be rotated.
 6. **Long jobs** run in the background with `set -o pipefail`; the creator is told what is running and what it costs.
-7. **After the fal.ai content generation, auto upload in private mode and check content claims** (creator's rule, 2026-11-29). Once the paid build passes QA: re-check every claim against its source (§9b step 0), render the delivery file, then upload it **private** without waiting for another go-ahead. **Going public, or scheduling a release, needs the creator's explicit say-so**; space releases at least **2 days** after the channel's last public video (`publish_youtube.py recent`).
+7. **After the fal.ai content generation, auto upload in private mode and check content claims** (before upload: every claim on `/claims.html`; after upload: the Studio claims page must say no claims) (creator's rule, 2026-11-29). Once the paid build passes QA: re-check every claim against its source (§9b step 0), render the delivery file, then upload it **private** without waiting for another go-ahead. **Going public, or scheduling a release, needs the creator's explicit say-so**; space releases at least **2 days** after the channel's last public video (`publish_youtube.py recent`).
 8. **Every round ends with a report:** live URL, version, runtime, scene count, spend so far (paid stages), what changed, claims dropped or fixed, open questions. Then wait for review.
 9. **Update this MASTER_SPEC at the end of every task** with what was learned (§13), in this repo, and copy it into the video's repo.
 
@@ -74,7 +74,8 @@ The previous video (november-2026-last-video) cost ≈ $3.45 in fal.ai, mostly K
 | Draft MP4s, all versions kept | `/renders/draft-vN.mp4` | every round |
 | Versions, stages, prompts | `/versions.json` | every round |
 | Spec, script, feedback log | `/SPEC.md`, `/FINAL_SCRIPT.md`, `/FEEDBACK.md` | every round |
-| Cost page (spend vs cap, by model, vs previous video, every call) | `/cost.html`, `/cost.json` | from stage 3 |
+| Cost page (time and money per stage, spend vs cap, every call) | `/cost.html`, `/cost.json` | always, from the first draft |
+| Claims page (content claims + sources, YouTube copyright check, link to Studio claims) | `/claims.html`, `/claims.json` | always; YouTube check after upload |
 | Delivery MP4 + captions | `/renders/final.mp4`, `captions/en.srt` | stage 5 |
 | Private YouTube upload + metadata (sources and credits in the description) | YouTube Studio | stage 6, after approval |
 | Source code, history | `github.com/rifaterdemsahin/<repo>` | always |
@@ -448,6 +449,8 @@ Ported from `live-overlay-video/scripts/publish.py`; tokens come from the Key Va
 | Step | Command | Notes |
 |---|---|---|
 | 0. Claims check (**before every upload**) | re-fetch every source in `SPEC.md §5`; each claim SUPPORTED / PARTLY / NOT FOUND; replace sources that block bots (403) with another primary source (e.g. the administrator's own notice); paraphrase anything the source doesn't say word for word; log the table in `SPEC.md` | transformers: 10 claims re-checked; two 403 sources replaced (Interpath), a misquote-prone line paraphrased in the description |
+| Claims page (**always**) | `perf/claims.json` → `python3 scripts/make_claims.py` (the build runs it) → **`/claims.html`** + `/claims.json`, in every menu (review tool, player, cost page) | every content claim with result, scenes and source links; what was left out; the YouTube copyright check |
+| YouTube copyright check (**after every upload, must PASS**) | open `https://studio.youtube.com/video/<id>/claims` in the creator's signed-in Chrome (read-only; the Data API doesn't expose Content ID claims) and record what it says in `perf/claims.json` → `youtube_check` | PASS = "No claims were found in this video". Anything else: stop, tell the creator, don't schedule or publish. transformers: PASS on 2026-11-29 |
 | Captions (free) | `python3 scripts/make_captions.py` | `captions/en.srt` from the ElevenLabs word timings |
 | Thumbnail (free) | `thumbnail.html` (1280×720, headline over a keyframe already paid for) → `"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --window-size=1280,720 --virtual-time-budget=4000 --screenshot=renders/thumb.png file://$PWD/thumbnail.html` | no new fal spend; no faces of real people |
 | Release slot (read-only) | `python3 -I scripts/publish_youtube.py recent` | last 10 uploads with privacy, upload and `publishAt` times; schedule ≥ 2 days after the last public video, in the UK evening (the channel's usual 19:00–23:00) |
@@ -569,4 +572,4 @@ Lessons from later videos built on this kit. Each entry says whether this repo's
 - The YouTube API doesn't echo `containsSyntheticMedia`: tick "Altered or synthetic content" in Studio.
 
 **transformers (2026-11-29, stage costs)**: measured time and money per stage (§0b). The cost page is now built on every build from the first draft, with time next to money per stage; the review tool remembers previous changes.
-
+- **Claims page** (`/claims.html`, in every menu): 10/10 content claims supported; YouTube Studio claims check PASS ("No claims were found in this video"), linked to https://studio.youtube.com/video/ClPn5a1IfP8/claims.
