@@ -21,6 +21,53 @@ Follow it top to bottom for a new video. A per-video `SPEC.md` only records what
 
 ---
 
+## 0b. Expected cost, ways of working and delivery
+
+### Expected cost structure (per 5–6 min explainer, fal.ai prices 2026-11-29)
+
+| Stage | What runs | Typical units | Expected cost |
+|---|---|---|---|
+| 1 · Draft rounds (as many as needed) | Kokoro voice (local), HyperFrames build + draft renders, Fly.io review site | n rounds | **$0** |
+| 2 · Spend gate | creator approves a cap and the key; Claude checks live prices and gives an estimate per step | none | **$0** |
+| 3 · Paid build: voice | ElevenLabs multilingual-v2, one pass, numbers as words | ~4.5–5k characters × $0.10/1k | **≈ $0.50** |
+| 3 · Paid build: music | CassetteAI, ONE track (max 180 s, looped to the edit) | 3 min × $0.02 | **≈ $0.06** |
+| 3 · Paid build: stills | nano-banana-2 keyframes, checked before any video | 2–4 × $0.08 | **$0.16–0.32** |
+| 3 · Paid build: motion | Kling v2.5 turbo pro, 5 s clips on 2–3 scenes, free `--extend` to scene length | 10–15 s × $0.07 | **$0.70–1.05** |
+| 4 · Polish round | re-voice changed scenes only (`--only`), free music remix, no new media unless asked | a few hundred characters | **≈ $0.05–0.20** |
+| 5 · Delivery render | `render -q delivery`, captions from word timings | none | **$0** |
+| 6 · YouTube (private) | metadata, thumbnails (optional: 3 × $0.08) | | **$0–0.24** |
+| **Total** | | | **≈ $1.40–2.40**, cap $4 (transformers v3: ≈ $1.40; the previous video ≈ $3.45, mostly Kling) |
+
+The biggest lever is Kling seconds: every 5 s clip is $0.35, a 10 s clip $0.70, and a re-roll doubles it. Reused clips from earlier videos are free. Fly.io review apps auto-stop (min 0 machines), so hosting is effectively free; the org is near its machine limit, so destroy old review apps.
+
+### Ways of working
+
+1. **One repo per video, one Fly app per video**, built from this kit; `SPEC.md` holds only what is specific to the video, this file holds the rest.
+2. **Every change is committed, pushed and deployed**, both phases. No local-only states. Commit messages end with the co-author line.
+3. **Review loop:** the creator watches on the review site (`/`), leaves timecoded notes, then uses **📋 Copy prompt** on the stage in 🗺️ Stages (or 📋 Copy for Claude) and pastes it in the chat. Each round becomes `draft-vN+1` in the version picker; notes are logged in `FEEDBACK.md`.
+4. **Fact-check everything**, creator notes included: a claim without a primary source is reworded to what can be verified and raised as an open question.
+5. **Money:** nothing paid before the spend gate. After it: live prices → estimate → stay inside the cap → log every call → `/cost.html`. Keys only from Azure Key Vault into a session-only env file; never in git, docs, logs, prompts or chat. A key pasted in chat is used session-only and should be rotated.
+6. **Long jobs** run in the background with `set -o pipefail`; the creator is told what is running and what it costs.
+7. **Never publish to YouTube without a separate approval**, and then only as private.
+8. **Every round ends with a report:** live URL, version, runtime, scene count, spend so far (paid stages), what changed, claims dropped or fixed, open questions. Then wait for review.
+9. **Update this MASTER_SPEC at the end of every task** with what was learned (§13), in this repo, and copy it into the video's repo.
+
+### Delivery (what the creator gets, at which URL)
+
+| What | Where | When |
+|---|---|---|
+| Review tool (home page): version picker, timecoded notes, 🗺️ Stages with copy prompts | `https://<app>.fly.dev/` | every round |
+| Player (composition + synced audio, scene menu) | `/player.html` | every round |
+| Draft MP4s, all versions kept | `/renders/draft-vN.mp4` | every round |
+| Versions, stages, prompts | `/versions.json` | every round |
+| Spec, script, feedback log | `/SPEC.md`, `/FINAL_SCRIPT.md`, `/FEEDBACK.md` | every round |
+| Cost page (spend vs cap, by model, vs previous video, every call) | `/cost.html`, `/cost.json` | from stage 3 |
+| Delivery MP4 + captions | `/renders/final.mp4`, `captions/en.srt` | stage 5 |
+| Private YouTube upload + metadata (sources and credits in the description) | YouTube Studio | stage 6, after approval |
+| Source code, history | `github.com/rifaterdemsahin/<repo>` | always |
+
+---
+
 ## 1. Pipeline: free first, then pay
 
 **Principle: no money is spent until the words, the structure and the layout are approved.** Every change in Phase 1 costs nothing, so iterate there as much as needed. Paid assets (voice, music, footage) are expensive to throw away: a script change after Phase 2 means paying again for the voice of every changed scene, plus a music remix.
