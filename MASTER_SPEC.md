@@ -76,6 +76,18 @@ Every paid script **refuses to run without `--paid`**, and every fal call is app
 | 16 | Render, ship, review | as steps 6–9, **one** review round on the polish (levels, music, media) | 0 | `draft-vN.mp4` |
 | 17 | Delivery | `npx hyperframes render -q delivery -o renders/final.mp4` | 0 | publishable MP4 |
 
+### 1.3b Cost controls (creator's rules, transformers v3)
+
+1. **Lock before you spend:** script and pacing are final before the voice; keyframe stills are generated and *looked at* before any video call (`make_media.py --images` → check → `--video`). No full-length video retries.
+2. **Animate only what benefits:** Kling clips are **5 s** and only on scenes where motion adds something (an opening, a "picture this" moment, the CTA). Everything else stays a diagram, or a still with a free slow zoom. `make_media.py --extend` (free) stretches a 5 s clip to its scene with a slow push on the last frame.
+3. **Reuse before you generate:** a clip or still already paid for in another video is copied (`"reuse": "<path>"` in `scripts/media.json`) instead of regenerated. Deduplicate prompts.
+4. **Trim narration** before TTS (35–60 words per scene, numbers as words); one voice pass, then `--only sNN` for changes.
+5. **One music track** sized to the final edit: `make_audio.py --paid --single` (CassetteAI caps at 180 s; the track is looped with a 6 s crossfade to the edit length). No trial tracks; SFX only if asked.
+6. **Estimate before every paid batch** (`make_media.py --estimate`, live prices from `https://api.fal.ai/v1/models/pricing?endpoint_id=…`), state it to the creator, stay inside the approved cap.
+7. **Log and publish the spend:** every call goes to `perf/fal_calls.jsonl` from the very first call; `python3 scripts/make_cost.py` builds **`/cost.html`** + `cost.json` (spend vs cap, by model, vs the previous video, what kept it down, every call), linked from the review tool and player.
+
+Reference prices (fal, 2026-11-29): nano-banana-2 $0.08/image · Kling v2.5 turbo pro i2v $0.07/s · ElevenLabs multilingual-v2 $0.10 per 1k characters · CassetteAI $0.02/min · ElevenLabs SFX v2 $0.002/s. A 5–6 min explainer with 2 new clips came to about $1.40 (transformers v3) vs about $3.45 for the previous video.
+
 **Re-spend rules in Phase 2:** a wording change re-voices only the changed scenes (`--only`), then `make_audio.py --remix` (free). A layout change is free. A new hero clip costs one still plus one clip. Never regenerate cached SFX or music (`--force`) unless the creator asks.
 
 ### 1.4 Where the keys are
@@ -268,9 +280,9 @@ Headline emphasis: `<em>` = orange word, `<strong>` = teal word. One emphasised 
 |---|---|---|
 | Voice | `fal-ai/elevenlabs/tts/multilingual-v2`, voice `George`, `timestamps: true` | character timestamps → word timings → `w:` cues + SRT |
 | SFX | `fal-ai/elevenlabs/sound-effects/v2` | ~4 s per effect; `fal-ai/elevenlabs/sound-effects` (v1) failed |
-| Music | `cassetteai/music-generator` (`prompt`, `duration` s) | one cue per act, 15–35 s generation each |
+| Music | `cassetteai/music-generator` (`prompt`, `duration` s, **max 180**) | one track for the whole edit (`--single`), looped with a crossfade past 180 s |
 | Stills | `fal-ai/nano-banana-2` (`aspect_ratio: 16:9`) | never ask for text inside images |
-| Motion | `fal-ai/kling-video/v2.1/standard/image-to-video` (`duration: "10"`) | animate an approved still; slow camera moves hold well on the last frame |
+| Motion | `fal-ai/kling-video/v2.5-turbo/pro/image-to-video` (`duration: "5"`) | animate an approved still only; slow camera moves; `--extend` covers the rest of the scene for free (v2.1 standard was used before transformers v3) |
 
 Client: `scripts/fal_client.py` (stdlib queue client: submit → poll → download).
 
@@ -397,7 +409,7 @@ Channel guard: the uploader **refuses** any channel whose title doesn't contain 
 
 ## 10. Review loop
 
-0. **Versions and stages.** `versions.json` lists every draft (`id`, date, runtime, MP4, a per-version scene map and script in `renders/<id>.scenes.json` / `renders/<id>.vo.json`, and what changed), plus `current` and the `stage` the video is at. The review tool reads it: a **version picker** (`?v=draft-v1` opens an older one; notes are stored per version, and old notes stay aligned because each version keeps its own scene map) and a **🗺️ Stages** button that opens a modal of the expected stages of updates: 1 Draft rounds (free) → 2 Spend gate 💳 → 3 Paid build → 4 Polish review → 5 Delivery render → 6 YouTube (private), with "you are here". It also opens once on a reviewer's first visit. Reference implementation: [transformers `review.html`](https://github.com/rifaterdemsahin/transformers/blob/main/review.html) + [`versions.json`](https://github.com/rifaterdemsahin/transformers/blob/main/versions.json); copy both for a new video.
+0. **Versions and stages.** `versions.json` lists every draft (`id`, date, runtime, MP4, a per-version scene map and script in `renders/<id>.scenes.json` / `renders/<id>.vo.json`, and what changed), plus `current` and the `stage` the video is at. The review tool reads it: a **version picker** (`?v=draft-v1` opens an older one; notes are stored per version, and old notes stay aligned because each version keeps its own scene map) and a **🗺️ Stages** button that opens a modal of the expected stages of updates: 1 Draft rounds (free) → 2 Spend gate 💳 → 3 Paid build → 4 Polish review → 5 Delivery render → 6 YouTube (private), with "you are here". It also opens once on a reviewer's first visit. Each stage has a **📋 Copy prompt** button: `stages[].prompt` in `versions.json`, with `{current}`, `{next}`, `{site}` and `{notes}` filled in (notes = the reviewer's notes on the latest version), so the creator can paste a ready prompt to drive the next iteration. Prompts never contain keys; they point at the Key Vault. Reference implementation: [transformers `review.html`](https://github.com/rifaterdemsahin/transformers/blob/main/review.html) + [`versions.json`](https://github.com/rifaterdemsahin/transformers/blob/main/versions.json); copy both for a new video.
 1. Reviewer opens the site (`/` = the review tool), plays the MP4, presses **N** at a moment, picks a type (visual / voice / script / timing / fact / other) and a priority (must / should / nice), writes the note, then **⌘+Enter**.
 2. **📋 Copy for Claude** produces `N. **[mm:ss.s] SNN · type · PRIORITY**: note`, followed by that scene's voice line → paste in chat.
 3. Log the notes in `FEEDBACK.md` under "Draft vN: your notes" and act on them by type:
@@ -479,4 +491,10 @@ Lessons from later videos built on this kit. Each entry says whether this repo's
 - **Big numbers in cards:** a 120 px quote ("Not yet.") wrapped and pushed its caption out of the card, and `check` didn't flag it. Use `white-space:nowrap` and size to the card, and look at every changed card in the 90% snapshot *and* one frame pulled from the MP4.
 - **Class names in `review.html`:** `.now` is the now-playing bar; a new `.stage.now` picked up its `flex-wrap`. Prefix new UI classes.
 - **Fact-check creator notes too:** a note's claim ("Stone said the script was cut in half") had no source; the director's own making-of gave a verifiable version ("the last ten pages"). Use that and ask.
+
+**transformers (2026-11-29, draft-v3, first paid build)**:
+- **Total ≈ $1.40 of a $4 cap** (see the cost page): one voice pass, 2 stills, 2 × 5 s Kling, one music track; the CTA reused the previous video's cockpit clip.
+- **Log from the first call:** the previous video's `perf/fal_calls.jsonl` started late, so its cost could only be read off the fal dashboard.
+- **CassetteAI max is 180 s**: a single track must be looped (crossfade) for longer edits.
+- **A key pasted in chat** goes into a session-only env file (`umask 077`, scratchpad) and nowhere else; ask the creator to rotate it after (or use short-lived keys).
 
